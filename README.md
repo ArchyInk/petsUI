@@ -1,11 +1,25 @@
 # PetsUI · 悦宠岛
 
+[在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载两个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.2.0)
+
 一个 npm workspaces 仓库，包含 React H5、原生微信小程序、共享设计资源、组件文档和可交互预览。两端共用 5 套主题、演示时间线和 132 个图标的 792 份 SVG 原稿。仓库根包是私有工作区，两个运行时包可分别安装。
 
 | npm 包 | 源码 | 预览 |
 | --- | --- | --- |
 | joypets-ui-h5 | [React H5](packages/h5) | [H5 离线预览](docs/paw-preview.html) |
 | joypets-ui-wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
+
+## 从 GitHub Release 安装
+
+按项目平台选择对应的一条命令。两个安装包来自同一个版本，均含离线文档。
+
+```sh
+# React H5
+npm install https://github.com/ArchyInk/petsUI/releases/download/v0.2.0/joypets-ui-h5-0.2.0.tgz
+
+# 微信小程序
+npm install https://github.com/ArchyInk/petsUI/releases/download/v0.2.0/joypets-ui-wechat-0.2.0.tgz
+```
 
 ## 直接体验
 
