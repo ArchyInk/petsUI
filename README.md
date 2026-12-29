@@ -1,0 +1,36 @@
+# PetsUI · 悦宠岛
+
+一个 npm workspaces 仓库，包含 React H5、原生微信小程序、共享设计资源、组件文档和可交互预览。两端共用 5 套主题、演示时间线和 132 个图标的 792 份 SVG 原稿。仓库根包是私有工作区，两个运行时包可分别安装。
+
+| npm 包 | 源码 | 预览 |
+| --- | --- | --- |
+| joypets-ui-h5 | [React H5](packages/h5) | [H5 离线预览](docs/paw-preview.html) |
+| joypets-ui-wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
+
+## 直接体验
+
+下载或克隆后，双击 [docs/index.html](docs/index.html) 查看 69 个 H5 示例，筛选「微信小程序」可以查看 24 个原生组件的注册路径、事件、属性和 WXML。打开 [docs/paw-preview.html](docs/paw-preview.html) 查看应用与动效。两个文件均可离线使用，请放在相同目录。
+
+使用微信开发者工具导入仓库根目录，配置文件指向 examples/wechat/，首页为 pages/motion/index。预览使用游客模式，无需商城后端。H5 播放原始 SVG 动画，小程序用同源静态图形和 WXSS 轻弹效果。
+
+## 开发
+
+推荐 Node.js 22 或 24，npm 10 或更高版本。从仓库根目录执行以下命令。
+
+```sh
+npm ci
+npm run verify
+npm run packages
+```
+
+verify 会构建两端并检查主题、组件映射、图标、事件与文档示例类型。packages 在检查通过后生成两个独立的 tgz 包。npm 发布只针对工作区包，根目录不会发布。可分别使用 npm publish 加对应 tgz 文件名和 --access public。
+
+## 维护
+
+- [design/controls.json](design/controls.json) 管理组件映射、主题、尺寸和演示步骤。[design/motion.json](design/motion.json) 管理动效参数。
+- [design/pet-icons/motion](design/pet-icons/motion) 保存原始 SVG 和图标索引。构建生成 H5 与微信的图标数据。
+- [packages/h5/kit](packages/h5/kit) 包含 React 组件、预览和文档站源码。[packages/wechat/native](packages/wechat/native) 包含原生组件。
+- [examples/wechat/pages/motion](examples/wechat/pages/motion) 是原生演示页面。修改 TS 源文件后重新构建。docs 下的 HTML 及 examples/wechat/ui 是生成文件。
+- 从同一个仓库根目录执行 npm run verify 后提交源码和更新的预览。新增跨端组件时同时更新映射、原生注册表和两个示例。
+
+本项目沿用原有 UNLICENSED 标记，第三方代码按各自许可证使用。shadcn/ui 的上游来源和 [MIT 授权](packages/h5/LICENSE.shadcn.md) 保留在 H5 包中。
