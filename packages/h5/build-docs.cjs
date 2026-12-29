@@ -142,6 +142,6 @@ module.exports = (css, notices) => {
   const escape = (s) => s.replace(/<\/script/gi, '<\\/script')
   fs.writeFileSync(
     dir + '/index.html',
-    `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>悦宠岛 UI · 组件文档</title><style>${css}</style></head><body><div id="root"></div><script type="application/json" id="examples">${escape(JSON.stringify(data))}</script><script type="text/plain" id="licenses">${escape([...notices].join('\n'))}</script><script>${escape(js)}</script></body></html>`,
+    `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PetsUI · 组件文档</title><style>${css}</style></head><body><div id="root"></div><script type="application/json" id="examples">${escape(JSON.stringify(data))}</script><script type="text/plain" id="licenses">${escape([...notices].join('\n'))}</script><script>${escape(js)}</script></body></html>`,
   )
 }

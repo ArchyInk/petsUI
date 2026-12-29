@@ -1,4 +1,4 @@
-# PetsUI · 悦宠岛
+# PetsUI
 
 [在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载三个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.3.0)
 

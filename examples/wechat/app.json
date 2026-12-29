@@ -3,7 +3,7 @@
     "pages/motion/index"
   ],
   "window": {
-    "navigationBarTitleText": "悦宠岛 UI",
+    "navigationBarTitleText": "PetsUI",
     "navigationBarBackgroundColor": "#fffefa"
   },
   "style": "v2",

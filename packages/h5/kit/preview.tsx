@@ -1084,7 +1084,7 @@ export function Preview() {
                 <U.Paw size={25} />
               </div>
               <div>
-                <b className="text-xl">悦宠岛</b>{' '}
+                <b className="text-xl">PetsUI</b>{' '}
                 <a
                   href="./index.html"
                   className="ml-1 text-xs text-muted-foreground hover:underline"
@@ -1092,7 +1092,7 @@ export function Preview() {
                   组件文档 ↗
                 </a>
                 <div className="text-[10px] font-bold tracking-[.2em]">
-                  PAW PRINTS
+                  COMPONENT PREVIEW
                 </div>
               </div>
             </div>
@@ -1142,7 +1142,7 @@ export function Preview() {
           )}
           {view === 'kit' && <Catalog />}
           <footer className="mt-8 flex flex-wrap justify-between gap-2 text-xs text-muted-foreground">
-            <a href="./index.html">悦宠岛 UI · 组件文档 ↗</a>
+            <a href="./index.html">PetsUI · 组件文档 ↗</a>
             <span>本地预览 · 仅保存配色偏好</span>
           </footer>
         </main>

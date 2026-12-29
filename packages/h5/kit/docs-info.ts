@@ -1,7 +1,7 @@
 // Description, visual cue and common public properties for each example.
 const rows = `Button|触发保存、签到等操作。提交期间可显示进度，成功后给出确认。|paw|variant:按钮外观,size:尺寸,loading:加载并阻止重复提交,success:显示成功标记,disabled:禁用操作,onClick:点击回调
 ButtonGroup|把一组相关操作放在一起，例如调整喂食份数。|minus|orientation:排列方向,children:按钮和说明
-PetIcon|展示悦宠岛原创图标。支持标准线条、细线条与无线条，以及单色和多色。|cat|name:图标英文名,size:基准像素尺寸,variant:standard 或 thin 或 solid,mono:使用单色,animated:播放动效,label:读屏名称
+PetIcon|展示 PetsUI 原创图标。支持标准线条、细线条与无线条，以及单色和多色。|cat|name:图标英文名,size:基准像素尺寸,variant:standard 或 thin 或 solid,mono:使用单色,animated:播放动效,label:读屏名称
 Badge|用短标签标注宠物状态、订单阶段或新消息。|tag|variant:标签外观,children:简短文字
 Avatar|标识用户或宠物。图片加载失败时，用 AvatarFallback 展示备用内容。|dog|className:尺寸和形状,children:头像图片与备用内容
 Switch|在两个状态之间切换，适合立即生效的提醒设置。|toggle|checked:受控状态,defaultChecked:初始状态,onCheckedChange:状态变化,size:控件尺寸

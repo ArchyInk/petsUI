@@ -669,17 +669,13 @@ function Guide() {
     <article className="dc-detail">
       <h1>快速上手</h1>
       <p>
-        悦宠岛 UI 是项目内的双端组件库。H5 使用本地维护的 shadcn/ui
+        PetsUI 为 React H5 和微信小程序提供统一的组件、主题与动效。H5 使用本地维护的 shadcn/ui
         源码，微信端使用原生自定义组件。
       </p>
-      <h2>1　构建组件</h2>
+      <h2>1　H5 接入</h2>
+      <Code title="Shell" code="npm install @petsui/h5" />
       <p>
-        在仓库根目录安装依赖并生成两端资源。更新图标原稿或共享主题后，重新执行最后一行。
-      </p>
-      <Code title="Shell" code={'npm ci\nnpm run build'} />
-      <h2>2　H5 接入</h2>
-      <p>
-        在 React 项目中执行 npm install @petsui/h5。入口引入样式，使用
+        在 React 项目入口引入样式，使用
         ThemeProvider 同步弹窗和页面配色。
       </p>
       <Code
@@ -698,11 +694,10 @@ export function App() {
   </ThemeProvider>
 }`}
       />
-      <h2>3　微信小程序接入</h2>
+      <h2>2　微信小程序接入</h2>
+      <Code title="Shell" code="npm install @petsui/wechat" />
       <p>
-        在微信开发者工具中导入 petsUI 仓库根目录，切换到 pages/motion/index
-        预览。独立项目执行 npm install @petsui/wechat，使用微信开发者工具构建
-        npm 后注册组件。
+        在微信开发者工具中选择「工具 → 构建 npm」，然后在页面 JSON 中注册组件。
       </p>
       <Code
         title="页面 JSON"
@@ -723,10 +718,10 @@ export function App() {
           '<jp-icon name="cat" size="32" animated />\n<jp-button theme="honey" paw>签到</jp-button>'
         }
       />
-      <h2>4　独立图标包</h2>
+      <h2>3　独立图标包</h2>
+      <Code title="Shell" code="npm install @petsui/icons" />
       <p>
-        执行 npm install @petsui/icons 即可单独使用图标。H5
-        组件库已经包含图标样式。微信小程序可单独注册 @petsui/icons/icon/index。
+        PetsUI 的 H5 组件库已包含图标样式。微信小程序可单独注册 @petsui/icons/icon/index。
       </p>
       <Code
         title="React · TSX"
@@ -740,6 +735,9 @@ export function App() {
           "import { iconSvg } from '@petsui/icons/svg'\nconst svg = iconSvg({ name: 'cat', variant: 'thin' })"
         }
       />
+      <h2>从源码运行预览</h2>
+      <p>在 PetsUI 仓库根目录执行以下命令。打开 docs/index.html 查看文档，或用微信开发者工具导入仓库根目录，进入 pages/motion/index 查看小程序预览。</p>
+      <Code title="Shell" code={'npm ci\nnpm run build'} />
       <h2>主题与动效</h2>
       <p>
         点击顶部调色板试用主题。H5 的 ThemeProvider 使用 motion={'{false}'}{' '}
@@ -817,7 +815,7 @@ function App() {
   React.useEffect(() => {
     document.title =
       (item?.cn ?? (icons ? '图标库' : guide ? '快速上手' : '组件总览')) +
-      ' · 悦宠岛 UI'
+      ' · PetsUI'
     document
       .querySelector('.dc-side [aria-current=page]')
       ?.scrollIntoView({ block: 'nearest' })
@@ -844,7 +842,7 @@ function App() {
             <a className="dc-logo" href="#overview" onClick={reset}>
               <U.PetIcon name="cat" size={35} />
               <strong>
-                悦宠岛 <span>UI</span>
+                Pets<span>UI</span>
               </strong>
             </a>
             <div className="dc-search">

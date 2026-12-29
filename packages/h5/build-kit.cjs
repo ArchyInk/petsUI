@@ -53,7 +53,7 @@ const out = '../../docs/paw-preview.html'
 fs.mkdirSync('../../docs', { recursive: true })
 fs.writeFileSync(
   out,
-  `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>悦宠岛 · Paw Prints</title><style>${css}</style><body><div id="root"></div><script type="text/plain" id="licenses">${[...notices].join('\n').replace(/<\/script/gi, '<\\/script')}</script><script>${js}</script></body></html>`,
+  `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PetsUI · 组件预览</title><style>${css}</style><body><div id="root"></div><script type="text/plain" id="licenses">${[...notices].join('\n').replace(/<\/script/gi, '<\\/script')}</script><script>${js}</script></body></html>`,
 )
 
 require('./build-docs.cjs')(css,notices)
