@@ -1,0 +1,7 @@
+<view wx:if="{{mounted}}" class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} layer drawer {{open?'show':'hide'}}" catchtouchmove="swallow">
+ <view class="mask" catchtap="dismiss"></view>
+ <view class="panel" aria-role="dialog" aria-label="{{title}}">
+ <view class="title">{{title}}</view><view class="body"><slot/></view>
+ <view class="actions"><button class="cancel" catchtap="dismiss">{{cancelText}}</button><button class="confirm" catchtap="accept">{{confirmText}}</button></view>
+ </view>
+</view>

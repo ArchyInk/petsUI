@@ -1,0 +1,2 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} code"><view wx:for="{{cells}}" wx:key="id" style="animation-delay:calc({{index}} * var(--ui-otp-time))" class="cell {{value.length===6?'filled':''}} {{focused&&index===value.length?'current':''}}"><text class="num">{{item.digit}}</text></view>
+<input class="native" aria-label="六位数字" type="number" disabled="{{disabled}}" value="{{value}}" maxlength="6" bindinput="input" bindfocus="focus" bindblur="blur"/></view>

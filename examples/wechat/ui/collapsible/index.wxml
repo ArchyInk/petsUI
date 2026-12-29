@@ -1,0 +1,6 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}}">
+ <view class="title" bindtap="flip" aria-role="button" aria-expanded="{{open}}">{{title}}<text class="arrow {{open?'turned':''}}">›</text></view>
+ <view class="viewport {{animate?'animated':''}}" style="height:{{height}}" aria-hidden="{{!open}}">
+  <view class="content {{open?'revealed':''}}" wx:if="{{mounted}}"><slot/></view>
+ </view>
+</view>

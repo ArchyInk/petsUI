@@ -1,0 +1,37 @@
+{
+  "name": "joypets-ui-wechat",
+  "description": "PetsUI · Native WeChat Mini Program components and pet icons",
+  "version": "0.2.0",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArchyInk/petsUI.git",
+    "directory": "packages/wechat"
+  },
+  "bugs": {
+    "url": "https://github.com/ArchyInk/petsUI/issues"
+  },
+  "homepage": "https://github.com/ArchyInk/petsUI#readme",
+  "keywords": [
+    "petsui",
+    "ui",
+    "pet-icons",
+    "miniprogram"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "prepack": "node ../../scripts/check.cjs"
+  },
+  "miniprogram": "dist",
+  "files": [
+    "dist",
+    "docs",
+    "preview",
+    "project.config.json",
+    "NOTICE.md",
+    "LICENSE.shadcn.md"
+  ]
+}

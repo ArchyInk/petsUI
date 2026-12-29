@@ -1,0 +1,11 @@
+@import "../theme.wxss";
+.jp-root{position:fixed;left:0;right:0;bottom:15vh;z-index:600;pointer-events:none;display:flex;justify-content:center}
+.notice{display:flex;gap:16rpx;align-items:center;padding:22rpx 38rpx;background:var(--jp-surface);max-width:80%;box-shadow:0 10rpx 46rpx rgba(42,25,13,.18);border-radius:50rpx;animation:jp-enter .25s var(--jp-ease)}
+.paw{width:38rpx;height:38rpx;background:var(--jp-paw) center/contain no-repeat;animation:jp-stamp .4s ease-out}
+
+.notice{position:relative;overflow:hidden}
+.notice.leaving{animation:away .19s ease-in forwards}
+.time{position:absolute;left:0;bottom:0;width:100%;height:5rpx;background:var(--jp-brand);transform-origin:left;animation:time-left 1.8s linear forwards}
+@keyframes time-left{to{transform:scaleX(0)}}
+@keyframes away{to{opacity:0;transform:translateY(-12rpx) scale(.96)}}
+@media(prefers-reduced-motion:reduce){.time{display:none}}

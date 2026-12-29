@@ -1,0 +1,2 @@
+@import "../theme.wxss";
+.avatar{width:104rpx;height:104rpx;border-radius:50%;background:var(--jp-soft);display:flex;align-items:center;justify-content:center}.pet{width:92rpx;height:82rpx;background:var(--jp-cat) center/contain no-repeat;animation:jp-stamp .42s ease-out}.dog{background-image:var(--jp-dog)}.jp-down .pet{transform:rotate(-10deg)}

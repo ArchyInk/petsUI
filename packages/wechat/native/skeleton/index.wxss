@@ -1,0 +1,7 @@
+@import "../theme.wxss";
+.bones{padding:24rpx 0}
+.bone{height:54rpx;margin:16rpx 0;border-radius:20rpx;background:linear-gradient(105deg,var(--jp-soft) 30%,white 50%,var(--jp-soft) 70%);background-size:280% 100%;animation:shine 1.45s linear infinite}
+.short{width:66%}
+@keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
+
+.short{animation-delay:.14s}.jp-berry .bone{background-image:linear-gradient(105deg,#413752 30%,#564a68 50%,#413752 70%)}

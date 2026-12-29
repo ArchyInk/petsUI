@@ -1,0 +1,8 @@
+@import "../theme.wxss";
+.title{min-height:88rpx;font-weight:600;display:flex;align-items:center;justify-content:space-between}
+.arrow{font-size:44rpx;transform:rotate(90deg);transition:transform .3s var(--jp-spring)}
+.turned{transform:rotate(-90deg)}
+.viewport{overflow:hidden}
+.animated{transition:height var(--ui-fold-time) var(--jp-ease)}
+.content{padding:14rpx 0 24rpx;color:var(--jp-subtle);font-size:26rpx;opacity:0;transform:translateY(-12rpx);transition:opacity .2s,transform .26s var(--jp-ease)}
+.revealed{opacity:1;transform:translateY(0);animation:jp-enter .26s var(--jp-ease)}

@@ -1,0 +1,37 @@
+Component({
+  properties: {
+    theme: String,
+    reduced: Boolean,
+    values: Array,
+    labels: Array,
+    label: String,
+  },
+  data: { columns: [], active: -1 },
+  methods: {
+    select(e) {
+      const index = Number(e.currentTarget.dataset.index)
+      if (!this.data.columns[index]) return
+      const active = this.data.active === index ? -1 : index
+      this.setData({ active })
+      this.triggerEvent('select', {
+        index: active,
+        item: this.data.columns[active] || null,
+      })
+    },
+  },
+  observers: {
+    'values,labels'(values, labels) {
+      const nums = (values || []).map((x) => Math.max(0, Number(x) || 0))
+      const max = Math.max(1, ...nums)
+      this.setData({
+        active: -1,
+        columns: nums.map((value, i) => ({
+          id: i + '-' + value,
+          value,
+          height: Math.round((value / max) * 152),
+          label: (labels || [])[i] || i + 1,
+        })),
+      })
+    },
+  },
+})

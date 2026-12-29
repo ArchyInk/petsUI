@@ -1,0 +1,5 @@
+<view class="jp-root jp-{{theme}} count {{reduced?'jp-still':''}}">
+  <button aria-label="减少数量" class="key minus" disabled="{{disabled || value<=min}}" data-delta="-1" bindtap="step" hover-class="{{reduced||disabled||value<=min?'none':'down'}}" hover-start-time="0" hover-stay-time="85"><view class="symbol">−</view></button>
+  <view class="window"><view class="digit {{direction}}" wx:for="{{[value]}}" wx:key="*this">{{item}}</view></view>
+  <button aria-label="增加数量" class="key plus" disabled="{{disabled || value>=max}}" data-delta="1" bindtap="step" hover-class="{{reduced||disabled||value>=max?'none':'down'}}" hover-start-time="0" hover-stay-time="85"><view class="symbol">＋</view></button>
+</view>

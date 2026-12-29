@@ -1,0 +1,1 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} bones" aria-label="{{label}}"><view class="bone"></view><view class="bone short"></view></view>

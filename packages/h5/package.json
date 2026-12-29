@@ -1,0 +1,81 @@
+{
+  "name": "joypets-ui-h5",
+  "description": "PetsUI · React H5 components, motion and pet icons",
+  "version": "0.2.0",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArchyInk/petsUI.git",
+    "directory": "packages/h5"
+  },
+  "bugs": {
+    "url": "https://github.com/ArchyInk/petsUI/issues"
+  },
+  "homepage": "https://github.com/ArchyInk/petsUI#readme",
+  "keywords": [
+    "petsui",
+    "ui",
+    "pet-icons",
+    "react"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "prepack": "node ../../scripts/check.cjs",
+    "build": "tsc -p tsconfig.kit.json && tailwindcss -i kit/kit.css -o dist/kit.css --minify && node build-kit.cjs && node build.cjs"
+  },
+  "type": "module",
+  "main": "./dist/kit.mjs",
+  "types": "./dist/types/kit/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/kit/index.d.ts",
+      "import": "./dist/kit.mjs"
+    },
+    "./theme.css": "./dist/theme.css",
+    "./browser": "./components.js",
+    "./kit": {
+      "types": "./dist/types/kit/index.d.ts",
+      "import": "./dist/kit.mjs"
+    },
+    "./kit.css": "./dist/kit.css",
+    "./legacy": {
+      "types": "./dist/types/src/index.d.ts",
+      "import": "./dist/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "components.js",
+    "docs",
+    "LICENSE.shadcn.md",
+    "upstream.json",
+    "kit/upstream.json",
+    "NOTICE.md"
+  ],
+  "peerDependencies": {
+    "react": "^18.3.1 || ^19.0.0",
+    "react-dom": "^18.3.1 || ^19.0.0"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.10.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "cmdk": "^1.1.1",
+    "date-fns": "^4.4.0",
+    "embla-carousel-react": "^8.6.0",
+    "input-otp": "^1.5.0",
+    "lucide-react": "^1.96.0",
+    "radix-ui": "^1.10.1",
+    "react-day-picker": "^9.14.0",
+    "react-is": "^19.3.1",
+    "react-resizable-panels": "^4.28.2",
+    "recharts": "^3.8.0",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.3",
+    "vaul": "^1.1.2"
+  }
+}

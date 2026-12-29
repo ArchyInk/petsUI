@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "CommonJS",
+    "strict": true,
+    "types": [
+      "miniprogram-api-typings"
+    ],
+    "lib": [
+      "ES2020"
+    ],
+    "noEmitOnError": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "examples/wechat/**/*.ts"
+  ]
+}

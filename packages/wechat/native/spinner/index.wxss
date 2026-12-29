@@ -1,0 +1,3 @@
+@import "../theme.wxss";
+.spin{display:inline-flex;gap:12rpx;padding:14rpx}.paw{width:34rpx;height:34rpx;background:var(--jp-paw) center/contain no-repeat;animation:walk 1.15s ease-in-out infinite}.two{animation-delay:.13s}.three{animation-delay:.26s}
+@keyframes walk{0%,60%,100%{opacity:.5;transform:translateY(0)}30%{opacity:1;transform:translateY(-12rpx) rotate(12deg)}}

@@ -1,0 +1,1 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} jp-press card" hover-class="{{interactive?'jp-down':'none'}}" hover-stay-time="85"><slot/></view>

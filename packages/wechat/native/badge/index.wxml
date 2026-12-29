@@ -1,0 +1,1 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} badge {{variant}}"><view wx:if="{{variant==='waiting' || variant==='positive' || variant==='alert'}}" class="dot"></view><slot/></view>

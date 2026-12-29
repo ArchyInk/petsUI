@@ -1,0 +1,8 @@
+{
+  "press": 115,
+  "change": 185,
+  "enter": 280,
+  "delight": 460,
+  "ease": "cubic-bezier(.2,.75,.25,1)",
+  "spring": "cubic-bezier(.18,.85,.34,1.28)"
+}

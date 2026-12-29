@@ -1,0 +1,5 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} bars" aria-label="{{label}}">
+ <view wx:for="{{columns}}" wx:key="id" class="column {{active===index?'chosen':''}}" data-index="{{index}}" bindtap="select" aria-role="button" aria-label="{{item.label}} {{item.value}}">
+  <view class="val">{{item.value}}</view><view class="bar" style="height:{{item.height}}rpx;animation-delay:{{index*45}}ms"></view><view class="day">{{item.label}}</view>
+ </view>
+</view>

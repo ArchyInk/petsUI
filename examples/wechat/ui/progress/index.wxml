@@ -1,0 +1,13 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} progress {{percent===100?'complete':''}}" aria-role="progressbar" aria-label="{{label}} {{percent}}%">
+ <view class="track">
+  <view class="fill" style="transform:translateX({{percent-100}}%)"><view class="shine" wx:for="{{[percent]}}" wx:key="*this"></view></view>
+ </view>
+ <view class="marker" wx:if="{{percent>0}}" style="transform:translateX({{percent}}%)">
+  <view class="paw-tip" wx:for="{{[percent]}}" wx:key="*this"></view>
+ </view>
+ <view wx:if="{{percent===100 && !reduced}}" class="celebration" aria-hidden="true">
+  <view class="spray" wx:for="{{[-75,-52,-30,0,30,52,75]}}" wx:key="*this" style="transform:rotate({{item}}deg)">
+   <view class="fleck {{index%2?'round':''}}" style="animation-delay:{{340+index*22}}ms"></view>
+  </view>
+ </view>
+</view>

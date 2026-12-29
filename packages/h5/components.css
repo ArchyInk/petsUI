@@ -1,0 +1,87 @@
+
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #8f5d09;outline-offset:2px}
+.jp-scroll{overflow:auto;max-height:calc(100dvh - var(--jp-overhead,240px));min-height:min(200px,40vh);scrollbar-gutter:stable}
+.jp-table{width:100%;border-spacing:0;font-size:13px;line-height:1.4;text-align:left;font-variant-numeric:tabular-nums;color:var(--jp-ink)}
+.jp-table th,.jp-table td{padding:0 12px;white-space:nowrap;height:var(--jp-row);border-bottom:1px solid var(--jp-line);background:var(--jp-surface)}
+.jp-table th{position:sticky;top:0;z-index:2;color:var(--jp-subtle);background:var(--jp-soft);font-size:12px;height:var(--jp-control)}
+.jp-table .jp-value{max-width:290px;overflow:hidden;text-overflow:ellipsis}
+.jp-table .jp-number,.jp-table .jp-actions{text-align:right}
+.jp-table .jp-actions{position:sticky;right:0;box-shadow:-1px 0 var(--jp-line);z-index:1}
+.jp-table th.jp-actions{z-index:3}
+.jp-table tr[data-open]{cursor:pointer}
+.jp-table tr:hover td,.jp-table tr:focus-within td{background:#fff9eb}
+.jp-table button{font-size:13px;padding:5px 10px;margin-left:4px}
+.jp-table .jp-link{margin:0;padding:5px 0;background:transparent;color:#275742}
+.jp-link:hover{text-decoration:underline}
+.jp-badge{background:var(--jp-soft);padding:4px 8px;border-radius:6px;white-space:nowrap;font-size:12px}
+.jp-positive{background:var(--jp-positiveBg);color:var(--jp-positive)}
+.jp-alert{background:var(--jp-alertBg);color:var(--jp-alert)}
+.jp-waiting{background:var(--jp-waitingBg);color:var(--jp-waiting)}
+.jp-empty{display:grid;text-align:center;padding:64px 20px;gap:var(--jp-space)}
+dialog.jp-drawer{position:fixed;inset:0 0 0 auto;margin:0;width:min(540px,100vw);max-width:100vw;height:100dvh;max-height:100dvh;border:none;border-radius:0;padding:0;overflow:auto;overflow-wrap:anywhere}
+.jp-drawer::backdrop{background:#1e261d55}
+.jp-drawer-head{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;background:white;border-bottom:1px solid var(--jp-line)}
+.jp-body{padding:0 22px 24px}
+.jp-tabs{display:flex;gap:var(--jp-space);overflow:auto}
+.jp-tabs button{background:transparent;white-space:nowrap;border-radius:0;padding:9px 10px;border-bottom:3px solid transparent}
+.jp-tabs button[aria-pressed=true]{border-color:var(--jp-brand);font-weight:700}
+.jp-tabs b{background:var(--jp-soft);font-size:12px;padding:2px 6px;border-radius:6px;margin-left:6px}
+.jp-tabs button[aria-pressed=true] b{background:var(--jp-brand)}
+
+.jp-button,.jp-input,.jp-textarea,.jp-drawer button{box-sizing:border-box;font:inherit;color:var(--jp-ink);border:1px solid transparent;border-radius:11px;min-height:var(--jp-control);padding:7px 14px;transition:background var(--jp-change),box-shadow var(--jp-change),transform var(--jp-press) var(--jp-ease)}
+.jp-button,.jp-drawer button{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;font-size:14px;font-weight:600;cursor:pointer;background:var(--jp-brand)}
+.jp-button.jp-secondary,.jp-badge.jp-secondary,.jp-badge.jp-plain,.jp-drawer button{background:var(--jp-soft)}
+.jp-button.jp-ghost,.jp-button.jp-link{background:transparent}
+.jp-button.jp-link{color:var(--jp-positive);text-decoration:underline}
+.jp-button.jp-destructive{background:var(--jp-alert);color:white}
+.jp-input,.jp-textarea,.jp-button.jp-outline,.jp-badge.jp-outline{border:1px solid var(--jp-line);background:var(--jp-surface)}
+.jp-input,.jp-textarea{width:100%;min-width:0;font-size:14px}
+.jp-input:focus,.jp-textarea:focus{outline:2px solid var(--jp-waiting);outline-offset:1px;box-shadow:0 0 0 5px var(--jp-waitingBg)}
+.jp-input[aria-invalid=true],.jp-textarea[aria-invalid=true]{border-color:var(--jp-alert)}
+.jp-button.jp-size-icon{width:36px;padding:0;font-size:18px}
+.jp-button.jp-size-sm{font-size:13px;min-height:30px;padding:4px 10px}
+.jp-button.jp-size-lg{min-height:44px;padding:10px 20px}
+.jp-button:disabled{opacity:.48;cursor:not-allowed}
+.jp-button:enabled:hover,.jp-drawer button:hover{filter:brightness(.96);box-shadow:0 3px 9px #5a331118}
+.jp-button:enabled:active,.jp-drawer button:active{transform:scale(.96)}
+.jp-button[aria-pressed=true]{color:var(--jp-waiting);background:var(--jp-waitingBg)}
+.jp-tabs button.jp-button{border-radius:10px 10px 0 0;border-bottom:3px solid transparent;gap:0;padding:7px 10px}
+.jp-tabs .jp-button[aria-pressed=true]{border-color:var(--jp-brand)}
+.jp-badge{border-radius:20px;font-weight:600;display:inline-flex;align-items:center;gap:5px}
+.jp-badge.jp-default{background:var(--jp-honey)}
+.jp-badge:is(.jp-alert,.jp-positive,.jp-waiting)::before{content:"";width:6px;height:6px;background:currentColor;border-radius:50%}
+.jp-card{display:flex;flex-direction:column;background:var(--jp-surface);border-radius:20px;border:1px solid var(--jp-line);box-shadow:0 5px 18px #62350908;color:var(--jp-ink);overflow:hidden}
+.jp-card-header,.jp-card-footer,.jp-pair,.jp-product,.jp-count{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.jp-card-header,.jp-card-content,.jp-card-footer{padding:16px 20px}
+.jp-card-title{font-size:18px;font-weight:700}
+.jp-card-content{flex:1;padding-top:0}
+.jp-card-footer{border-top:1px solid var(--jp-line);background:var(--jp-paper)}
+.jp-card-description,.jp-note,.jp-empty small{color:var(--jp-subtle);font-size:13px}
+.jp-note{margin:15px 0 0}
+.jp-product{justify-content:start;gap:16px}
+.jp-tile{background:var(--jp-positiveBg);border-radius:18px;padding:6px}
+.jp-tile.peach{background:var(--jp-alertBg)}
+.jp-friend{display:block;width:76px;overflow:visible}
+.jp-empty .jp-friend{margin:0 auto;width:112px}
+.jp-pair{margin-top:14px}
+.jp-count{background:var(--jp-soft);border-radius:14px}
+.jp-count output{font-variant-numeric:tabular-nums}
+.jp-skeleton{height:32px;margin:6px 0;border-radius:10px;background:linear-gradient(105deg,var(--jp-soft) 30%,var(--jp-paper) 50%,var(--jp-soft) 70%);background-size:280% 100%;animation:jp-glow 1.45s linear infinite}
+.jp-loading{padding:12px}
+.jp-drawer[open]{animation:jp-slide var(--jp-enter) var(--jp-ease)}
+.jp-table td{transition:background var(--jp-press)}
+.jp-count output,.jp-tabs b{display:inline-block;animation:jp-pop var(--jp-enter) var(--jp-spring)}
+.jp-empty,.jp-card{animation:jp-arrive var(--jp-enter) var(--jp-ease)}
+.jp-eyes,.jp-ear,.jp-nod{transform-box:fill-box;transform-origin:center}
+.jp-eyes{animation:jp-blink 5.6s infinite}
+.jp-friend:hover .jp-nod,.jp-button:hover .jp-paw{animation:jp-wave var(--jp-delight) var(--jp-spring)}
+.jp-friend:hover .jp-ear{transform-origin:top left;animation:jp-wave var(--jp-enter) 2}
+@keyframes jp-glow{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes jp-slide{from{transform:translateX(42px);opacity:0}}
+@keyframes jp-arrive{from{transform:translateY(7px);opacity:0}}
+@keyframes jp-pop{from{transform:scale(.78)}}
+@keyframes jp-blink{0%,47%,51%,100%{transform:scaleY(1)}49%{transform:scaleY(.08)}}
+@keyframes jp-wave{35%{transform:translateY(-3px) rotate(-11deg)}75%{transform:rotate(6deg)}}
+@media(prefers-reduced-motion:reduce){:is([class*="jp-"],[data-slot]),.jp-table td,.jp-tabs b,.jp-count output,.jp-drawer button{animation:none!important;transition:none!important;transform:none!important}}
+[data-motion=off] *{animation:none!important;transition:none!important;transform:none!important}

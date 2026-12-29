@@ -1,0 +1,2 @@
+@import "../theme.wxss";
+@import "../overlay.wxss";

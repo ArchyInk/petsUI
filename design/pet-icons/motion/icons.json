@@ -1,0 +1,2114 @@
+[
+  {
+    "category": "基础导航",
+    "name": "首页",
+    "code": "home",
+    "action": "小猫探头，岛门打开",
+    "mono": "mono/home.svg",
+    "color": "color/home.svg",
+    "thin": {
+      "mono": "thin/mono/home.svg",
+      "color": "thin/color/home.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/home.svg",
+      "color": "solid/color/home.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "分类",
+    "code": "grid",
+    "action": "四格依次向心收拢",
+    "mono": "mono/grid.svg",
+    "color": "color/grid.svg",
+    "thin": {
+      "mono": "thin/mono/grid.svg",
+      "color": "thin/color/grid.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/grid.svg",
+      "color": "solid/color/grid.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "搜索",
+    "code": "search",
+    "action": "镜内爪印移焦放大",
+    "mono": "mono/search.svg",
+    "color": "color/search.svg",
+    "thin": {
+      "mono": "thin/mono/search.svg",
+      "color": "thin/color/search.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/search.svg",
+      "color": "solid/color/search.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "我的",
+    "code": "user",
+    "action": "点头，衣领轻合",
+    "mono": "mono/user.svg",
+    "color": "color/user.svg",
+    "thin": {
+      "mono": "thin/mono/user.svg",
+      "color": "thin/color/user.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/user.svg",
+      "color": "solid/color/user.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "菜单",
+    "code": "menu",
+    "action": "菜单逐行抽出",
+    "mono": "mono/menu.svg",
+    "color": "color/menu.svg",
+    "thin": {
+      "mono": "thin/mono/menu.svg",
+      "color": "thin/color/menu.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/menu.svg",
+      "color": "solid/color/menu.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "返回",
+    "code": "back",
+    "action": "箭尾卷起，向左返回",
+    "mono": "mono/back.svg",
+    "color": "color/back.svg",
+    "thin": {
+      "mono": "thin/mono/back.svg",
+      "color": "thin/color/back.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/back.svg",
+      "color": "solid/color/back.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "前进",
+    "code": "next",
+    "action": "箭尾舒展，向右前进",
+    "mono": "mono/next.svg",
+    "color": "color/next.svg",
+    "thin": {
+      "mono": "thin/mono/next.svg",
+      "color": "thin/color/next.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/next.svg",
+      "color": "solid/color/next.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "更多",
+    "code": "more",
+    "action": "三点交替跃起",
+    "mono": "mono/more.svg",
+    "color": "color/more.svg",
+    "thin": {
+      "mono": "thin/mono/more.svg",
+      "color": "thin/color/more.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/more.svg",
+      "color": "solid/color/more.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "定位",
+    "code": "pin",
+    "action": "落点扩散，猫耳探出",
+    "mono": "mono/pin.svg",
+    "color": "color/pin.svg",
+    "thin": {
+      "mono": "thin/mono/pin.svg",
+      "color": "thin/color/pin.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pin.svg",
+      "color": "solid/color/pin.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "最近",
+    "code": "history",
+    "action": "指针逆转回溯",
+    "mono": "mono/history.svg",
+    "color": "color/history.svg",
+    "thin": {
+      "mono": "thin/mono/history.svg",
+      "color": "thin/color/history.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/history.svg",
+      "color": "solid/color/history.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "扫码",
+    "code": "scan",
+    "action": "扫描线往返读取",
+    "mono": "mono/scan.svg",
+    "color": "color/scan.svg",
+    "thin": {
+      "mono": "thin/mono/scan.svg",
+      "color": "thin/color/scan.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/scan.svg",
+      "color": "solid/color/scan.svg"
+    }
+  },
+  {
+    "category": "基础导航",
+    "name": "设置",
+    "code": "settings",
+    "action": "双滑杆相向调节",
+    "mono": "mono/settings.svg",
+    "color": "color/settings.svg",
+    "thin": {
+      "mono": "thin/mono/settings.svg",
+      "color": "thin/color/settings.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/settings.svg",
+      "color": "solid/color/settings.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "新增",
+    "code": "plus",
+    "action": "横竖两笔合成加号",
+    "mono": "mono/plus.svg",
+    "color": "color/plus.svg",
+    "thin": {
+      "mono": "thin/mono/plus.svg",
+      "color": "thin/color/plus.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/plus.svg",
+      "color": "solid/color/plus.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "移除",
+    "code": "minus",
+    "action": "横线向中心收短",
+    "mono": "mono/minus.svg",
+    "color": "color/minus.svg",
+    "thin": {
+      "mono": "thin/mono/minus.svg",
+      "color": "thin/color/minus.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/minus.svg",
+      "color": "solid/color/minus.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "编辑",
+    "code": "edit",
+    "action": "笔尖划出下划线",
+    "mono": "mono/edit.svg",
+    "color": "color/edit.svg",
+    "thin": {
+      "mono": "thin/mono/edit.svg",
+      "color": "thin/color/edit.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/edit.svg",
+      "color": "solid/color/edit.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "删除",
+    "code": "trash",
+    "action": "开盖，桶身眨眼",
+    "mono": "mono/trash.svg",
+    "color": "color/trash.svg",
+    "thin": {
+      "mono": "thin/mono/trash.svg",
+      "color": "thin/color/trash.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/trash.svg",
+      "color": "solid/color/trash.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "复制",
+    "code": "copy",
+    "action": "两张纸重叠再分开",
+    "mono": "mono/copy.svg",
+    "color": "color/copy.svg",
+    "thin": {
+      "mono": "thin/mono/copy.svg",
+      "color": "thin/color/copy.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/copy.svg",
+      "color": "solid/color/copy.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "保存",
+    "code": "save",
+    "action": "磁片读写，标签升起",
+    "mono": "mono/save.svg",
+    "color": "color/save.svg",
+    "thin": {
+      "mono": "thin/mono/save.svg",
+      "color": "thin/color/save.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/save.svg",
+      "color": "solid/color/save.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "上传",
+    "code": "upload",
+    "action": "箭头从托盘升起",
+    "mono": "mono/upload.svg",
+    "color": "color/upload.svg",
+    "thin": {
+      "mono": "thin/mono/upload.svg",
+      "color": "thin/color/upload.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/upload.svg",
+      "color": "solid/color/upload.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "下载",
+    "code": "download",
+    "action": "箭头落入托盘",
+    "mono": "mono/download.svg",
+    "color": "color/download.svg",
+    "thin": {
+      "mono": "thin/mono/download.svg",
+      "color": "thin/color/download.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/download.svg",
+      "color": "solid/color/download.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "刷新",
+    "code": "refresh",
+    "action": "双箭头接力，中心点亮",
+    "mono": "mono/refresh.svg",
+    "color": "color/refresh.svg",
+    "thin": {
+      "mono": "thin/mono/refresh.svg",
+      "color": "thin/color/refresh.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/refresh.svg",
+      "color": "solid/color/refresh.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "筛选",
+    "code": "filter",
+    "action": "筛线下移，收成一点",
+    "mono": "mono/filter.svg",
+    "color": "color/filter.svg",
+    "thin": {
+      "mono": "thin/mono/filter.svg",
+      "color": "thin/color/filter.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/filter.svg",
+      "color": "solid/color/filter.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "排序",
+    "code": "sort",
+    "action": "两点沿箭杆交换位置",
+    "mono": "mono/sort.svg",
+    "color": "color/sort.svg",
+    "thin": {
+      "mono": "thin/mono/sort.svg",
+      "color": "thin/color/sort.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/sort.svg",
+      "color": "solid/color/sort.svg"
+    }
+  },
+  {
+    "category": "常用操作",
+    "name": "分享",
+    "code": "share",
+    "action": "连线传递到两个节点",
+    "mono": "mono/share.svg",
+    "color": "color/share.svg",
+    "thin": {
+      "mono": "thin/mono/share.svg",
+      "color": "thin/color/share.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/share.svg",
+      "color": "solid/color/share.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "消息",
+    "code": "chat",
+    "action": "猫耳竖起，眼睛左右看",
+    "mono": "mono/chat.svg",
+    "color": "color/chat.svg",
+    "thin": {
+      "mono": "thin/mono/chat.svg",
+      "color": "thin/color/chat.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chat.svg",
+      "color": "solid/color/chat.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "通知",
+    "code": "bell",
+    "action": "铃罩摇动，铃舌反敲",
+    "mono": "mono/bell.svg",
+    "color": "color/bell.svg",
+    "thin": {
+      "mono": "thin/mono/bell.svg",
+      "color": "thin/color/bell.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bell.svg",
+      "color": "solid/color/bell.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "邮件",
+    "code": "mail",
+    "action": "信封翻开，封蜡落下",
+    "mono": "mono/mail.svg",
+    "color": "color/mail.svg",
+    "thin": {
+      "mono": "thin/mono/mail.svg",
+      "color": "thin/color/mail.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/mail.svg",
+      "color": "solid/color/mail.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "客服",
+    "code": "support",
+    "action": "耳机收拢，麦克风亮起",
+    "mono": "mono/support.svg",
+    "color": "color/support.svg",
+    "thin": {
+      "mono": "thin/mono/support.svg",
+      "color": "thin/color/support.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/support.svg",
+      "color": "solid/color/support.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "电话",
+    "code": "phone",
+    "action": "听筒振铃，声波扩散",
+    "mono": "mono/phone.svg",
+    "color": "color/phone.svg",
+    "thin": {
+      "mono": "thin/mono/phone.svg",
+      "color": "thin/color/phone.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/phone.svg",
+      "color": "solid/color/phone.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "发送",
+    "code": "send",
+    "action": "纸飞机折翼，尾迹划过",
+    "mono": "mono/send.svg",
+    "color": "color/send.svg",
+    "thin": {
+      "mono": "thin/mono/send.svg",
+      "color": "thin/color/send.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/send.svg",
+      "color": "solid/color/send.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "收藏",
+    "code": "heart",
+    "action": "笑眼弯起，爱心双跳",
+    "mono": "mono/heart.svg",
+    "color": "color/heart.svg",
+    "thin": {
+      "mono": "thin/mono/heart.svg",
+      "color": "thin/color/heart.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/heart.svg",
+      "color": "solid/color/heart.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "评分",
+    "code": "star",
+    "action": "眨眼，星角闪光",
+    "mono": "mono/star.svg",
+    "color": "color/star.svg",
+    "thin": {
+      "mono": "thin/mono/star.svg",
+      "color": "thin/color/star.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/star.svg",
+      "color": "solid/color/star.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "图片",
+    "code": "photo",
+    "action": "太阳升起，山峰起伏",
+    "mono": "mono/photo.svg",
+    "color": "color/photo.svg",
+    "thin": {
+      "mono": "thin/mono/photo.svg",
+      "color": "thin/color/photo.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/photo.svg",
+      "color": "solid/color/photo.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "相机",
+    "code": "camera",
+    "action": "镜头收光，闪光灯亮起",
+    "mono": "mono/camera.svg",
+    "color": "color/camera.svg",
+    "thin": {
+      "mono": "thin/mono/camera.svg",
+      "color": "thin/color/camera.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/camera.svg",
+      "color": "solid/color/camera.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "视频",
+    "code": "video",
+    "action": "播放键变成暂停键",
+    "mono": "mono/video.svg",
+    "color": "color/video.svg",
+    "thin": {
+      "mono": "thin/mono/video.svg",
+      "color": "thin/color/video.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/video.svg",
+      "color": "solid/color/video.svg"
+    }
+  },
+  {
+    "category": "沟通内容",
+    "name": "附件",
+    "code": "attach",
+    "action": "沿回形针穿线扣合",
+    "mono": "mono/attach.svg",
+    "color": "color/attach.svg",
+    "thin": {
+      "mono": "thin/mono/attach.svg",
+      "color": "thin/color/attach.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/attach.svg",
+      "color": "solid/color/attach.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "门店",
+    "code": "store",
+    "action": "遮阳篷升起，店门开启",
+    "mono": "mono/store.svg",
+    "color": "color/store.svg",
+    "thin": {
+      "mono": "thin/mono/store.svg",
+      "color": "thin/color/store.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/store.svg",
+      "color": "solid/color/store.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "商品",
+    "code": "product",
+    "action": "封箱带沿盒面展开",
+    "mono": "mono/product.svg",
+    "color": "color/product.svg",
+    "thin": {
+      "mono": "thin/mono/product.svg",
+      "color": "thin/color/product.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/product.svg",
+      "color": "solid/color/product.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "购物车",
+    "code": "cart",
+    "action": "猫咪跳进车，轮子弹动",
+    "mono": "mono/cart.svg",
+    "color": "color/cart.svg",
+    "thin": {
+      "mono": "thin/mono/cart.svg",
+      "color": "thin/color/cart.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cart.svg",
+      "color": "solid/color/cart.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "自提",
+    "code": "pickup",
+    "action": "提手拉起，袋子微笑",
+    "mono": "mono/pickup.svg",
+    "color": "color/pickup.svg",
+    "thin": {
+      "mono": "thin/mono/pickup.svg",
+      "color": "thin/color/pickup.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pickup.svg",
+      "color": "solid/color/pickup.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "订单",
+    "code": "orders",
+    "action": "夹子按下，清单逐行写入",
+    "mono": "mono/orders.svg",
+    "color": "color/orders.svg",
+    "thin": {
+      "mono": "thin/mono/orders.svg",
+      "color": "thin/color/orders.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/orders.svg",
+      "color": "solid/color/orders.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "标签",
+    "code": "tag",
+    "action": "穿绳，吊牌绕孔摆动",
+    "mono": "mono/tag.svg",
+    "color": "color/tag.svg",
+    "thin": {
+      "mono": "thin/mono/tag.svg",
+      "color": "thin/color/tag.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/tag.svg",
+      "color": "solid/color/tag.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "优惠券",
+    "code": "coupon",
+    "action": "折扣点对换，虚线裁切",
+    "mono": "mono/coupon.svg",
+    "color": "color/coupon.svg",
+    "thin": {
+      "mono": "thin/mono/coupon.svg",
+      "color": "thin/color/coupon.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/coupon.svg",
+      "color": "solid/color/coupon.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "礼物",
+    "code": "gift",
+    "action": "蝴蝶结松开，盒盖掀起",
+    "mono": "mono/gift.svg",
+    "color": "color/gift.svg",
+    "thin": {
+      "mono": "thin/mono/gift.svg",
+      "color": "thin/color/gift.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/gift.svg",
+      "color": "solid/color/gift.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "会员",
+    "code": "vip",
+    "action": "冠冕落座，宝石闪亮",
+    "mono": "mono/vip.svg",
+    "color": "color/vip.svg",
+    "thin": {
+      "mono": "thin/mono/vip.svg",
+      "color": "thin/color/vip.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/vip.svg",
+      "color": "solid/color/vip.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "积分",
+    "code": "points",
+    "action": "金币翻面，星芒转动",
+    "mono": "mono/points.svg",
+    "color": "color/points.svg",
+    "thin": {
+      "mono": "thin/mono/points.svg",
+      "color": "thin/color/points.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/points.svg",
+      "color": "solid/color/points.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "活动",
+    "code": "campaign",
+    "action": "喇叭扩张，声浪传出",
+    "mono": "mono/campaign.svg",
+    "color": "color/campaign.svg",
+    "thin": {
+      "mono": "thin/mono/campaign.svg",
+      "color": "thin/color/campaign.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/campaign.svg",
+      "color": "solid/color/campaign.svg"
+    }
+  },
+  {
+    "category": "商品营销",
+    "name": "榜单",
+    "code": "rank",
+    "action": "第三名到冠军依次升起",
+    "mono": "mono/rank.svg",
+    "color": "color/rank.svg",
+    "thin": {
+      "mono": "thin/mono/rank.svg",
+      "color": "thin/color/rank.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/rank.svg",
+      "color": "solid/color/rank.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "钱包",
+    "code": "wallet",
+    "action": "抽出卡片，搭扣打开",
+    "mono": "mono/wallet.svg",
+    "color": "color/wallet.svg",
+    "thin": {
+      "mono": "thin/mono/wallet.svg",
+      "color": "thin/color/wallet.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/wallet.svg",
+      "color": "solid/color/wallet.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "付款",
+    "code": "pay",
+    "action": "刷卡读条，指示灯亮起",
+    "mono": "mono/pay.svg",
+    "color": "color/pay.svg",
+    "thin": {
+      "mono": "thin/mono/pay.svg",
+      "color": "thin/color/pay.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pay.svg",
+      "color": "solid/color/pay.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "余额",
+    "code": "balance",
+    "action": "金额符号逐笔写出",
+    "mono": "mono/balance.svg",
+    "color": "color/balance.svg",
+    "thin": {
+      "mono": "thin/mono/balance.svg",
+      "color": "thin/color/balance.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/balance.svg",
+      "color": "solid/color/balance.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "收款",
+    "code": "income",
+    "action": "款项落袋，袋口下沉",
+    "mono": "mono/income.svg",
+    "color": "color/income.svg",
+    "thin": {
+      "mono": "thin/mono/income.svg",
+      "color": "thin/color/income.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/income.svg",
+      "color": "solid/color/income.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "提现",
+    "code": "withdraw",
+    "action": "从钱包提起款项",
+    "mono": "mono/withdraw.svg",
+    "color": "color/withdraw.svg",
+    "thin": {
+      "mono": "thin/mono/withdraw.svg",
+      "color": "thin/color/withdraw.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/withdraw.svg",
+      "color": "solid/color/withdraw.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "退款",
+    "code": "refund",
+    "action": "回转箭头带回款项",
+    "mono": "mono/refund.svg",
+    "color": "color/refund.svg",
+    "thin": {
+      "mono": "thin/mono/refund.svg",
+      "color": "thin/color/refund.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/refund.svg",
+      "color": "solid/color/refund.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "转账",
+    "code": "transfer",
+    "action": "两笔款项反向划转",
+    "mono": "mono/transfer.svg",
+    "color": "color/transfer.svg",
+    "thin": {
+      "mono": "thin/mono/transfer.svg",
+      "color": "thin/color/transfer.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/transfer.svg",
+      "color": "solid/color/transfer.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "发票",
+    "code": "invoice",
+    "action": "折角展开，打印两行",
+    "mono": "mono/invoice.svg",
+    "color": "color/invoice.svg",
+    "thin": {
+      "mono": "thin/mono/invoice.svg",
+      "color": "thin/color/invoice.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/invoice.svg",
+      "color": "solid/color/invoice.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "账本",
+    "code": "ledger",
+    "action": "沿书脊翻页，露出账目",
+    "mono": "mono/ledger.svg",
+    "color": "color/ledger.svg",
+    "thin": {
+      "mono": "thin/mono/ledger.svg",
+      "color": "thin/color/ledger.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/ledger.svg",
+      "color": "solid/color/ledger.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "银行",
+    "code": "bank",
+    "action": "立柱依次撑起屋顶",
+    "mono": "mono/bank.svg",
+    "color": "color/bank.svg",
+    "thin": {
+      "mono": "thin/mono/bank.svg",
+      "color": "thin/color/bank.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bank.svg",
+      "color": "solid/color/bank.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "折扣",
+    "code": "discount",
+    "action": "两点沿折扣线滑动",
+    "mono": "mono/discount.svg",
+    "color": "color/discount.svg",
+    "thin": {
+      "mono": "thin/mono/discount.svg",
+      "color": "thin/color/discount.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/discount.svg",
+      "color": "solid/color/discount.svg"
+    }
+  },
+  {
+    "category": "支付财务",
+    "name": "结算",
+    "code": "calculator",
+    "action": "按键依次敲下，显示结果",
+    "mono": "mono/calculator.svg",
+    "color": "color/calculator.svg",
+    "thin": {
+      "mono": "thin/mono/calculator.svg",
+      "color": "thin/color/calculator.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/calculator.svg",
+      "color": "solid/color/calculator.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "仓库",
+    "code": "warehouse",
+    "action": "卷帘门升起再落下",
+    "mono": "mono/warehouse.svg",
+    "color": "color/warehouse.svg",
+    "thin": {
+      "mono": "thin/mono/warehouse.svg",
+      "color": "thin/color/warehouse.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/warehouse.svg",
+      "color": "solid/color/warehouse.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "库存",
+    "code": "stock",
+    "action": "左右入库，最后一箱码上",
+    "mono": "mono/stock.svg",
+    "color": "color/stock.svg",
+    "thin": {
+      "mono": "thin/mono/stock.svg",
+      "color": "thin/color/stock.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/stock.svg",
+      "color": "solid/color/stock.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "备货",
+    "code": "pack",
+    "action": "小猫躲进箱，纸盖合拢",
+    "mono": "mono/pack.svg",
+    "color": "color/pack.svg",
+    "thin": {
+      "mono": "thin/mono/pack.svg",
+      "color": "thin/color/pack.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pack.svg",
+      "color": "solid/color/pack.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "配送",
+    "code": "truck",
+    "action": "车身过坎，轮毂转动",
+    "mono": "mono/truck.svg",
+    "color": "color/truck.svg",
+    "thin": {
+      "mono": "thin/mono/truck.svg",
+      "color": "thin/color/truck.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/truck.svg",
+      "color": "solid/color/truck.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "路线",
+    "code": "route",
+    "action": "路径从起点连至终点",
+    "mono": "mono/route.svg",
+    "color": "color/route.svg",
+    "thin": {
+      "mono": "thin/mono/route.svg",
+      "color": "thin/color/route.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/route.svg",
+      "color": "solid/color/route.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "地图",
+    "code": "map",
+    "action": "地图沿折痕打开",
+    "mono": "mono/map.svg",
+    "color": "color/map.svg",
+    "thin": {
+      "mono": "thin/mono/map.svg",
+      "color": "thin/color/map.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/map.svg",
+      "color": "solid/color/map.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "导航",
+    "code": "navigate",
+    "action": "罗盘校向，锁定目标",
+    "mono": "mono/navigate.svg",
+    "color": "color/navigate.svg",
+    "thin": {
+      "mono": "thin/mono/navigate.svg",
+      "color": "thin/color/navigate.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/navigate.svg",
+      "color": "solid/color/navigate.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "预约",
+    "code": "calendar",
+    "action": "日历翻页，日期依次出现",
+    "mono": "mono/calendar.svg",
+    "color": "color/calendar.svg",
+    "thin": {
+      "mono": "thin/mono/calendar.svg",
+      "color": "thin/color/calendar.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/calendar.svg",
+      "color": "solid/color/calendar.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "时效",
+    "code": "timer",
+    "action": "按下秒表，秒针扫过",
+    "mono": "mono/timer.svg",
+    "color": "color/timer.svg",
+    "thin": {
+      "mono": "thin/mono/timer.svg",
+      "color": "thin/color/timer.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/timer.svg",
+      "color": "solid/color/timer.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "签收",
+    "code": "received",
+    "action": "签收落印，勾选完成",
+    "mono": "mono/received.svg",
+    "color": "color/received.svg",
+    "thin": {
+      "mono": "thin/mono/received.svg",
+      "color": "thin/color/received.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/received.svg",
+      "color": "solid/color/received.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "退货",
+    "code": "return",
+    "action": "退货箭头从箱内抽回",
+    "mono": "mono/return.svg",
+    "color": "color/return.svg",
+    "thin": {
+      "mono": "thin/mono/return.svg",
+      "color": "thin/color/return.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/return.svg",
+      "color": "solid/color/return.svg"
+    }
+  },
+  {
+    "category": "仓储履约",
+    "name": "售后",
+    "code": "repair",
+    "action": "扳手咬合，拧动螺帽",
+    "mono": "mono/repair.svg",
+    "color": "color/repair.svg",
+    "thin": {
+      "mono": "thin/mono/repair.svg",
+      "color": "thin/color/repair.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/repair.svg",
+      "color": "solid/color/repair.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "工作台",
+    "code": "dashboard",
+    "action": "调整分栏，面板铺开",
+    "mono": "mono/dashboard.svg",
+    "color": "color/dashboard.svg",
+    "thin": {
+      "mono": "thin/mono/dashboard.svg",
+      "color": "thin/color/dashboard.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/dashboard.svg",
+      "color": "solid/color/dashboard.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "数据",
+    "code": "chart",
+    "action": "两列数据先后增长",
+    "mono": "mono/chart.svg",
+    "color": "color/chart.svg",
+    "thin": {
+      "mono": "thin/mono/chart.svg",
+      "color": "thin/color/chart.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chart.svg",
+      "color": "solid/color/chart.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "趋势",
+    "code": "trend",
+    "action": "沿走势描线，箭头上扬",
+    "mono": "mono/trend.svg",
+    "color": "color/trend.svg",
+    "thin": {
+      "mono": "thin/mono/trend.svg",
+      "color": "thin/color/trend.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/trend.svg",
+      "color": "solid/color/trend.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "分析",
+    "code": "pie",
+    "action": "扇区分离后归位",
+    "mono": "mono/pie.svg",
+    "color": "color/pie.svg",
+    "thin": {
+      "mono": "thin/mono/pie.svg",
+      "color": "thin/color/pie.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pie.svg",
+      "color": "solid/color/pie.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "团队",
+    "code": "team",
+    "action": "第二位成员从身后加入",
+    "mono": "mono/team.svg",
+    "color": "color/team.svg",
+    "thin": {
+      "mono": "thin/mono/team.svg",
+      "color": "thin/color/team.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/team.svg",
+      "color": "solid/color/team.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "客户",
+    "code": "contacts",
+    "action": "名片滑入，装订环扣合",
+    "mono": "mono/contacts.svg",
+    "color": "color/contacts.svg",
+    "thin": {
+      "mono": "thin/mono/contacts.svg",
+      "color": "thin/color/contacts.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/contacts.svg",
+      "color": "solid/color/contacts.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "任务",
+    "code": "tasks",
+    "action": "清单夹紧，任务打勾",
+    "mono": "mono/tasks.svg",
+    "color": "color/tasks.svg",
+    "thin": {
+      "mono": "thin/mono/tasks.svg",
+      "color": "thin/color/tasks.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/tasks.svg",
+      "color": "solid/color/tasks.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "文件夹",
+    "code": "folder",
+    "action": "前盖翻下，文件探出",
+    "mono": "mono/folder.svg",
+    "color": "color/folder.svg",
+    "thin": {
+      "mono": "thin/mono/folder.svg",
+      "color": "thin/color/folder.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/folder.svg",
+      "color": "solid/color/folder.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "权限",
+    "code": "lock",
+    "action": "锁梁弹开，锁芯转动",
+    "mono": "mono/lock.svg",
+    "color": "color/lock.svg",
+    "thin": {
+      "mono": "thin/mono/lock.svg",
+      "color": "thin/color/lock.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/lock.svg",
+      "color": "solid/color/lock.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "安全",
+    "code": "shield",
+    "action": "盾面展开，验证通过",
+    "mono": "mono/shield.svg",
+    "color": "color/shield.svg",
+    "thin": {
+      "mono": "thin/mono/shield.svg",
+      "color": "thin/color/shield.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/shield.svg",
+      "color": "solid/color/shield.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "可见",
+    "code": "eye",
+    "action": "瞳孔扫视后眨眼",
+    "mono": "mono/eye.svg",
+    "color": "color/eye.svg",
+    "thin": {
+      "mono": "thin/mono/eye.svg",
+      "color": "thin/color/eye.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/eye.svg",
+      "color": "solid/color/eye.svg"
+    }
+  },
+  {
+    "category": "运营管理",
+    "name": "退出",
+    "code": "logout",
+    "action": "推开门，箭头向外滑出",
+    "mono": "mono/logout.svg",
+    "color": "color/logout.svg",
+    "thin": {
+      "mono": "thin/mono/logout.svg",
+      "color": "thin/color/logout.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/logout.svg",
+      "color": "solid/color/logout.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "成功",
+    "code": "success",
+    "action": "勾线写入，确认光圈",
+    "mono": "mono/success.svg",
+    "color": "color/success.svg",
+    "thin": {
+      "mono": "thin/mono/success.svg",
+      "color": "thin/color/success.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/success.svg",
+      "color": "solid/color/success.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "失败",
+    "code": "error",
+    "action": "两笔交叉，短促警示",
+    "mono": "mono/error.svg",
+    "color": "color/error.svg",
+    "thin": {
+      "mono": "thin/mono/error.svg",
+      "color": "thin/color/error.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/error.svg",
+      "color": "solid/color/error.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "警告",
+    "code": "warning",
+    "action": "感叹号落下压住圆点",
+    "mono": "mono/warning.svg",
+    "color": "color/warning.svg",
+    "thin": {
+      "mono": "thin/mono/warning.svg",
+      "color": "thin/color/warning.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/warning.svg",
+      "color": "solid/color/warning.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "信息",
+    "code": "info",
+    "action": "信息点弹起，竖线伸展",
+    "mono": "mono/info.svg",
+    "color": "color/info.svg",
+    "thin": {
+      "mono": "thin/mono/info.svg",
+      "color": "thin/color/info.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/info.svg",
+      "color": "solid/color/info.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "帮助",
+    "code": "help",
+    "action": "问号写出，小点落下",
+    "mono": "mono/help.svg",
+    "color": "color/help.svg",
+    "thin": {
+      "mono": "thin/mono/help.svg",
+      "color": "thin/color/help.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/help.svg",
+      "color": "solid/color/help.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "等待",
+    "code": "wait",
+    "action": "沙粒落下，沙漏翻面",
+    "mono": "mono/wait.svg",
+    "color": "color/wait.svg",
+    "thin": {
+      "mono": "thin/mono/wait.svg",
+      "color": "thin/color/wait.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/wait.svg",
+      "color": "solid/color/wait.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "加载",
+    "code": "loading",
+    "action": "引导点带动圆弧追赶",
+    "mono": "mono/loading.svg",
+    "color": "color/loading.svg",
+    "thin": {
+      "mono": "thin/mono/loading.svg",
+      "color": "thin/color/loading.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/loading.svg",
+      "color": "solid/color/loading.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "暂停",
+    "code": "pause",
+    "action": "双竖线向中心合拢",
+    "mono": "mono/pause.svg",
+    "color": "color/pause.svg",
+    "thin": {
+      "mono": "thin/mono/pause.svg",
+      "color": "thin/color/pause.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pause.svg",
+      "color": "solid/color/pause.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "草稿",
+    "code": "draft",
+    "action": "笔尖划出草稿线",
+    "mono": "mono/draft.svg",
+    "color": "color/draft.svg",
+    "thin": {
+      "mono": "thin/mono/draft.svg",
+      "color": "thin/color/draft.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/draft.svg",
+      "color": "solid/color/draft.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "禁用",
+    "code": "blocked",
+    "action": "禁止斜线横切圆心",
+    "mono": "mono/blocked.svg",
+    "color": "color/blocked.svg",
+    "thin": {
+      "mono": "thin/mono/blocked.svg",
+      "color": "thin/color/blocked.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/blocked.svg",
+      "color": "solid/color/blocked.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "开启",
+    "code": "toggle",
+    "action": "滑块拨到左侧再复位",
+    "mono": "mono/toggle.svg",
+    "color": "color/toggle.svg",
+    "thin": {
+      "mono": "thin/mono/toggle.svg",
+      "color": "thin/color/toggle.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/toggle.svg",
+      "color": "solid/color/toggle.svg"
+    }
+  },
+  {
+    "category": "状态反馈",
+    "name": "离线",
+    "code": "offline",
+    "action": "信号逐层消失，斜线划入",
+    "mono": "mono/offline.svg",
+    "color": "color/offline.svg",
+    "thin": {
+      "mono": "thin/mono/offline.svg",
+      "color": "thin/color/offline.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/offline.svg",
+      "color": "solid/color/offline.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "足迹",
+    "code": "paw",
+    "action": "肉垫落地，脚趾依次按下",
+    "mono": "mono/paw.svg",
+    "color": "color/paw.svg",
+    "thin": {
+      "mono": "thin/mono/paw.svg",
+      "color": "thin/color/paw.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/paw.svg",
+      "color": "solid/color/paw.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "猫咪",
+    "code": "cat",
+    "action": "耳尖转向，眨眼抖须",
+    "mono": "mono/cat.svg",
+    "color": "color/cat.svg",
+    "thin": {
+      "mono": "thin/mono/cat.svg",
+      "color": "thin/color/cat.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cat.svg",
+      "color": "solid/color/cat.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "狗狗",
+    "code": "dog",
+    "action": "耳朵扑扇，伸舌喘气",
+    "mono": "mono/dog.svg",
+    "color": "color/dog.svg",
+    "thin": {
+      "mono": "thin/mono/dog.svg",
+      "color": "thin/color/dog.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/dog.svg",
+      "color": "solid/color/dog.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "主粮",
+    "code": "bowl",
+    "action": "粮粒落进碗里",
+    "mono": "mono/bowl.svg",
+    "color": "color/bowl.svg",
+    "thin": {
+      "mono": "thin/mono/bowl.svg",
+      "color": "thin/color/bowl.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bowl.svg",
+      "color": "solid/color/bowl.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "零食",
+    "code": "bone",
+    "action": "啃下一口，碎屑飞散",
+    "mono": "mono/bone.svg",
+    "color": "color/bone.svg",
+    "thin": {
+      "mono": "thin/mono/bone.svg",
+      "color": "thin/color/bone.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bone.svg",
+      "color": "solid/color/bone.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "玩具",
+    "code": "ball",
+    "action": "球面滚动，触地压扁",
+    "mono": "mono/ball.svg",
+    "color": "color/ball.svg",
+    "thin": {
+      "mono": "thin/mono/ball.svg",
+      "color": "thin/color/ball.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/ball.svg",
+      "color": "solid/color/ball.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "清洁",
+    "code": "bath",
+    "action": "泡泡升起破裂",
+    "mono": "mono/bath.svg",
+    "color": "color/bath.svg",
+    "thin": {
+      "mono": "thin/mono/bath.svg",
+      "color": "thin/color/bath.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bath.svg",
+      "color": "solid/color/bath.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "宠物档案",
+    "code": "pet-id",
+    "action": "证件照歪头眨眼",
+    "mono": "mono/pet-id.svg",
+    "color": "color/pet-id.svg",
+    "thin": {
+      "mono": "thin/mono/pet-id.svg",
+      "color": "thin/color/pet-id.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pet-id.svg",
+      "color": "solid/color/pet-id.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "健康",
+    "code": "health",
+    "action": "心脏双跳，十字亮起",
+    "mono": "mono/health.svg",
+    "color": "color/health.svg",
+    "thin": {
+      "mono": "thin/mono/health.svg",
+      "color": "thin/color/health.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/health.svg",
+      "color": "solid/color/health.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "美容",
+    "code": "groom",
+    "action": "剪刀咔嚓两下",
+    "mono": "mono/groom.svg",
+    "color": "color/groom.svg",
+    "thin": {
+      "mono": "thin/mono/groom.svg",
+      "color": "thin/color/groom.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/groom.svg",
+      "color": "solid/color/groom.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "遛宠",
+    "code": "walk",
+    "action": "牵引绳拉直又放松",
+    "mono": "mono/walk.svg",
+    "color": "color/walk.svg",
+    "thin": {
+      "mono": "thin/mono/walk.svg",
+      "color": "thin/color/walk.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/walk.svg",
+      "color": "solid/color/walk.svg"
+    }
+  },
+  {
+    "category": "宠物服务",
+    "name": "项圈",
+    "code": "collar",
+    "action": "吊牌摆动，铃芯反摆",
+    "mono": "mono/collar.svg",
+    "color": "color/collar.svg",
+    "thin": {
+      "mono": "thin/mono/collar.svg",
+      "color": "thin/color/collar.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/collar.svg",
+      "color": "solid/color/collar.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "兔子",
+    "code": "rabbit",
+    "action": "左右耳轮流竖起",
+    "mono": "mono/rabbit.svg",
+    "color": "color/rabbit.svg",
+    "thin": {
+      "mono": "thin/mono/rabbit.svg",
+      "color": "thin/color/rabbit.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/rabbit.svg",
+      "color": "solid/color/rabbit.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "仓鼠",
+    "code": "hamster",
+    "action": "塞满两颊，嚼两口",
+    "mono": "mono/hamster.svg",
+    "color": "color/hamster.svg",
+    "thin": {
+      "mono": "thin/mono/hamster.svg",
+      "color": "thin/color/hamster.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/hamster.svg",
+      "color": "solid/color/hamster.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "豚鼠",
+    "code": "guinea-pig",
+    "action": "鼻尖嗅探，耳朵抖动",
+    "mono": "mono/guinea-pig.svg",
+    "color": "color/guinea-pig.svg",
+    "thin": {
+      "mono": "thin/mono/guinea-pig.svg",
+      "color": "thin/color/guinea-pig.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/guinea-pig.svg",
+      "color": "solid/color/guinea-pig.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "龙猫",
+    "code": "chinchilla",
+    "action": "圆耳扇动，胡须颤颤",
+    "mono": "mono/chinchilla.svg",
+    "color": "color/chinchilla.svg",
+    "thin": {
+      "mono": "thin/mono/chinchilla.svg",
+      "color": "thin/color/chinchilla.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chinchilla.svg",
+      "color": "solid/color/chinchilla.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "刺猬",
+    "code": "hedgehog",
+    "action": "缩进刺团再探头",
+    "mono": "mono/hedgehog.svg",
+    "color": "color/hedgehog.svg",
+    "thin": {
+      "mono": "thin/mono/hedgehog.svg",
+      "color": "thin/color/hedgehog.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/hedgehog.svg",
+      "color": "solid/color/hedgehog.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "蜜袋鼯",
+    "code": "sugar-glider",
+    "action": "展开滑翔膜，睁大眼",
+    "mono": "mono/sugar-glider.svg",
+    "color": "color/sugar-glider.svg",
+    "thin": {
+      "mono": "thin/mono/sugar-glider.svg",
+      "color": "thin/color/sugar-glider.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/sugar-glider.svg",
+      "color": "solid/color/sugar-glider.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "雪貂",
+    "code": "ferret",
+    "action": "眼罩左顾右盼，鼻尖跟随",
+    "mono": "mono/ferret.svg",
+    "color": "color/ferret.svg",
+    "thin": {
+      "mono": "thin/mono/ferret.svg",
+      "color": "thin/color/ferret.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/ferret.svg",
+      "color": "solid/color/ferret.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "松鼠",
+    "code": "squirrel",
+    "action": "蓬松大尾巴卷起弹开",
+    "mono": "mono/squirrel.svg",
+    "color": "color/squirrel.svg",
+    "thin": {
+      "mono": "thin/mono/squirrel.svg",
+      "color": "thin/color/squirrel.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/squirrel.svg",
+      "color": "solid/color/squirrel.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "玄凤鹦鹉",
+    "code": "cockatiel",
+    "action": "冠羽竖起，脸颊鼓起",
+    "mono": "mono/cockatiel.svg",
+    "color": "color/cockatiel.svg",
+    "thin": {
+      "mono": "thin/mono/cockatiel.svg",
+      "color": "thin/color/cockatiel.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cockatiel.svg",
+      "color": "solid/color/cockatiel.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "虎皮鹦鹉",
+    "code": "budgie",
+    "action": "鸟喙啾啾，颊纹轻扇",
+    "mono": "mono/budgie.svg",
+    "color": "color/budgie.svg",
+    "thin": {
+      "mono": "thin/mono/budgie.svg",
+      "color": "thin/color/budgie.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/budgie.svg",
+      "color": "solid/color/budgie.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "金刚鹦鹉",
+    "code": "macaw",
+    "action": "弯喙开合，抖动翅膀",
+    "mono": "mono/macaw.svg",
+    "color": "color/macaw.svg",
+    "thin": {
+      "mono": "thin/mono/macaw.svg",
+      "color": "thin/color/macaw.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/macaw.svg",
+      "color": "solid/color/macaw.svg"
+    }
+  },
+  {
+    "category": "小宠与飞羽",
+    "name": "文鸟",
+    "code": "finch",
+    "action": "扑扇翅膀，张嘴鸣叫",
+    "mono": "mono/finch.svg",
+    "color": "color/finch.svg",
+    "thin": {
+      "mono": "thin/mono/finch.svg",
+      "color": "thin/color/finch.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/finch.svg",
+      "color": "solid/color/finch.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "陆龟",
+    "code": "tortoise",
+    "action": "缩头收脚，再慢慢探出",
+    "mono": "mono/tortoise.svg",
+    "color": "color/tortoise.svg",
+    "thin": {
+      "mono": "thin/mono/tortoise.svg",
+      "color": "thin/color/tortoise.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/tortoise.svg",
+      "color": "solid/color/tortoise.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "守宫",
+    "code": "gecko",
+    "action": "伸舌舔眼，瞳孔转动",
+    "mono": "mono/gecko.svg",
+    "color": "color/gecko.svg",
+    "thin": {
+      "mono": "thin/mono/gecko.svg",
+      "color": "thin/color/gecko.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/gecko.svg",
+      "color": "solid/color/gecko.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "变色龙",
+    "code": "chameleon",
+    "action": "转眼锁定，卷尾变色",
+    "mono": "mono/chameleon.svg",
+    "color": "color/chameleon.svg",
+    "thin": {
+      "mono": "thin/mono/chameleon.svg",
+      "color": "thin/color/chameleon.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chameleon.svg",
+      "color": "solid/color/chameleon.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "蛇",
+    "code": "snake",
+    "action": "分叉舌连续探出",
+    "mono": "mono/snake.svg",
+    "color": "color/snake.svg",
+    "thin": {
+      "mono": "thin/mono/snake.svg",
+      "color": "thin/color/snake.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/snake.svg",
+      "color": "solid/color/snake.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "树蛙",
+    "code": "frog",
+    "action": "喉囊鼓起，眨眼收声",
+    "mono": "mono/frog.svg",
+    "color": "color/frog.svg",
+    "thin": {
+      "mono": "thin/mono/frog.svg",
+      "color": "thin/color/frog.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/frog.svg",
+      "color": "solid/color/frog.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "六角恐龙",
+    "code": "axolotl",
+    "action": "六束外鳃依次摆动",
+    "mono": "mono/axolotl.svg",
+    "color": "color/axolotl.svg",
+    "thin": {
+      "mono": "thin/mono/axolotl.svg",
+      "color": "thin/color/axolotl.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/axolotl.svg",
+      "color": "solid/color/axolotl.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "金鱼",
+    "code": "goldfish",
+    "action": "摆尾换气，吐出气泡",
+    "mono": "mono/goldfish.svg",
+    "color": "color/goldfish.svg",
+    "thin": {
+      "mono": "thin/mono/goldfish.svg",
+      "color": "thin/color/goldfish.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/goldfish.svg",
+      "color": "solid/color/goldfish.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "斗鱼",
+    "code": "betta",
+    "action": "尾鳍展开成扇",
+    "mono": "mono/betta.svg",
+    "color": "color/betta.svg",
+    "thin": {
+      "mono": "thin/mono/betta.svg",
+      "color": "thin/color/betta.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/betta.svg",
+      "color": "solid/color/betta.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "观赏虾",
+    "code": "shrimp",
+    "action": "触须扫动，尾部弹卷",
+    "mono": "mono/shrimp.svg",
+    "color": "color/shrimp.svg",
+    "thin": {
+      "mono": "thin/mono/shrimp.svg",
+      "color": "thin/color/shrimp.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/shrimp.svg",
+      "color": "solid/color/shrimp.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "寄居蟹",
+    "code": "hermit-crab",
+    "action": "眼柄伸出，背壳挪步",
+    "mono": "mono/hermit-crab.svg",
+    "color": "color/hermit-crab.svg",
+    "thin": {
+      "mono": "thin/mono/hermit-crab.svg",
+      "color": "thin/color/hermit-crab.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/hermit-crab.svg",
+      "color": "solid/color/hermit-crab.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "蜘蛛",
+    "code": "spider",
+    "action": "八条腿交替迈步",
+    "mono": "mono/spider.svg",
+    "color": "color/spider.svg",
+    "thin": {
+      "mono": "thin/mono/spider.svg",
+      "color": "thin/color/spider.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/spider.svg",
+      "color": "solid/color/spider.svg"
+    }
+  },
+  {
+    "category": "爬宠水族虫类",
+    "name": "独角仙",
+    "code": "beetle",
+    "action": "抬起犄角，鞘翅打开",
+    "mono": "mono/beetle.svg",
+    "color": "color/beetle.svg",
+    "thin": {
+      "mono": "thin/mono/beetle.svg",
+      "color": "thin/color/beetle.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/beetle.svg",
+      "color": "solid/color/beetle.svg"
+    }
+  }
+]

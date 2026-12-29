@@ -1,0 +1,4 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} wrap" aria-role="tablist" wx:if="{{items.length}}"><view class="bar">
+ <view class="pill" style="width:{{100/items.length}}%;transform:translateX({{value*100}}%)"></view>
+ <view wx:for="{{items}}" wx:key="*this" class="tab {{value===index?'active':''}}" bindtap="select" data-index="{{index}}" aria-role="tab" aria-selected="{{value===index}}"><view class="tab-name">{{item}}</view><view wx:if="{{index===value}}" class="accent"></view></view>
+</view></view>
