@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createElement as h } from 'react'
 import { renderToStaticMarkup as render } from 'react-dom/server'
-import * as kit from 'joypets-ui-h5/kit'
+import * as kit from '@petsui/h5/kit'
 const read = (p) => readFileSync(new URL(p, import.meta.url), 'utf8')
 
 test('66 components are available from the public kit entry and present in the catalog', () => {

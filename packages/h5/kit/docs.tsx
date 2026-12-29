@@ -676,19 +676,16 @@ function Guide() {
       <p>
         在仓库根目录安装依赖并生成两端资源。更新图标原稿或共享主题后，重新执行最后一行。
       </p>
-      <Code
-        title="Shell"
-        code={'npm ci\nnpm run build'}
-      />
+      <Code title="Shell" code={'npm ci\nnpm run build'} />
       <h2>2　H5 接入</h2>
       <p>
-        在 React 项目中执行 npm install joypets-ui-h5。入口引入样式，使用
+        在 React 项目中执行 npm install @petsui/h5。入口引入样式，使用
         ThemeProvider 同步弹窗和页面配色。
       </p>
       <Code
         title="React · TSX"
-        code={`import 'joypets-ui-h5/kit.css'
-import { Button, PetIcon, ThemeProvider, Toast, TooltipProvider, toast } from 'joypets-ui-h5/kit'
+        code={`import '@petsui/h5/kit.css'
+import { Button, PetIcon, ThemeProvider, Toast, TooltipProvider, toast } from '@petsui/h5/kit'
 
 export function App() {
   return <ThemeProvider theme="honey">
@@ -704,15 +701,16 @@ export function App() {
       <h2>3　微信小程序接入</h2>
       <p>
         在微信开发者工具中导入 petsUI 仓库根目录，切换到 pages/motion/index
-        预览。独立接入时复制 ui 目录，并在页面 JSON 注册所需组件。
+        预览。独立项目执行 npm install @petsui/wechat，使用微信开发者工具构建
+        npm 后注册组件。
       </p>
       <Code
         title="页面 JSON"
         code={JSON.stringify(
           {
             usingComponents: {
-              'jp-icon': '/ui/icon/index',
-              'jp-button': '/ui/button/index',
+              'jp-icon': '@petsui/wechat/icon/index',
+              'jp-button': '@petsui/wechat/button/index',
             },
           },
           null,
@@ -723,6 +721,23 @@ export function App() {
         title="WXML"
         code={
           '<jp-icon name="cat" size="32" animated />\n<jp-button theme="honey" paw>签到</jp-button>'
+        }
+      />
+      <h2>4　独立图标包</h2>
+      <p>
+        执行 npm install @petsui/icons 即可单独使用图标。H5
+        组件库已经包含图标样式。微信小程序可单独注册 @petsui/icons/icon/index。
+      </p>
+      <Code
+        title="React · TSX"
+        code={
+          "import '@petsui/icons/style.css'\nimport { PetIcon } from '@petsui/icons'\n\nexport const Cat = () => <PetIcon name=\"cat\" animated />"
+        }
+      />
+      <Code
+        title="SVG"
+        code={
+          "import { iconSvg } from '@petsui/icons/svg'\nconst svg = iconSvg({ name: 'cat', variant: 'thin' })"
         }
       />
       <h2>主题与动效</h2>

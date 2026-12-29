@@ -37,7 +37,7 @@ function examples() {
         ts.forEachChild(n, walk)
       }
       walk(node)
-      const imports = ["import * as U from 'joypets-ui-h5/kit'"]
+      const imports = ["import * as U from '@petsui/h5/kit'"]
       if (names.has('React')) imports.push("import * as React from 'react'")
       for (const stmt of ast.statements.filter(ts.isImportDeclaration)) {
         if (

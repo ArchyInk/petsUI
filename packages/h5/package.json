@@ -1,7 +1,7 @@
 {
-  "name": "joypets-ui-h5",
+  "name": "@petsui/h5",
   "description": "PetsUI · React H5 components, motion and pet icons",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
@@ -11,7 +11,7 @@
   "bugs": {
     "url": "https://github.com/ArchyInk/petsUI/issues"
   },
-  "homepage": "https://github.com/ArchyInk/petsUI#readme",
+  "homepage": "https://archyink.github.io/petsUI/",
   "keywords": [
     "petsui",
     "ui",
@@ -76,6 +76,7 @@
     "recharts": "^3.8.0",
     "sonner": "^2.0.8",
     "tailwind-merge": "^3.7.3",
-    "vaul": "^1.1.2"
+    "vaul": "^1.1.2",
+    "@petsui/icons": "0.3.0"
   }
 }

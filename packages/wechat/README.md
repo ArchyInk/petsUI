@@ -3,13 +3,13 @@
 [统一代码库](https://github.com/ArchyInk/petsUI) · 24 个微信原生组件。安装包的 docs/index.html 提供属性、事件和 WXML，preview/ 为可直接导入的原生示例，project.config.json 指向该目录。
 
 ```sh
-npm install joypets-ui-wechat
+npm install @petsui/wechat
 ```
 
 执行微信开发者工具的「工具 → 构建 npm」，在页面 JSON 中注册组件。
 
 ```json
-{"usingComponents":{"jp-button":"joypets-ui-wechat/button/index","jp-icon":"joypets-ui-wechat/icon/index"}}
+{"usingComponents":{"jp-button":"@petsui/wechat/button/index","jp-icon":"@petsui/wechat/icon/index"}}
 ```
 
 ```xml

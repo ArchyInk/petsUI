@@ -1,24 +1,30 @@
 # PetsUI · 悦宠岛
 
-[在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载两个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.2.0)
+[在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载三个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.3.0)
 
-一个 npm workspaces 仓库，包含 React H5、原生微信小程序、共享设计资源、组件文档和可交互预览。两端共用 5 套主题、演示时间线和 132 个图标的 792 份 SVG 原稿。仓库根包是私有工作区，两个运行时包可分别安装。
+一个 npm workspaces 仓库，包含 React H5、原生微信小程序、共享设计资源、组件文档和可交互预览。两端共用 5 套主题、演示时间线和 132 个图标的 792 份 SVG 原稿。仓库根包是私有工作区，三个 npm 包可分别安装。
 
 | npm 包 | 源码 | 预览 |
 | --- | --- | --- |
-| joypets-ui-h5 | [React H5](packages/h5) | [H5 离线预览](docs/paw-preview.html) |
-| joypets-ui-wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
+| @petsui/h5 | [React H5](packages/h5) | [H5 离线预览](docs/paw-preview.html) |
+| @petsui/wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
+| @petsui/icons | [独立图标包](packages/icons) | [图标预览](https://archyink.github.io/petsUI/#icons) |
 
-## 从 GitHub Release 安装
+## 安装
 
-按项目平台选择对应的一条命令。两个安装包来自同一个版本，均含离线文档。
+按需安装。@petsui/h5 自动安装同版本的 @petsui/icons，@petsui/wechat 自带小程序图标。独立图标包支持 React、纯 SVG 和小程序。
 
 ```sh
-# React H5
-npm install https://github.com/ArchyInk/petsUI/releases/download/v0.2.0/joypets-ui-h5-0.2.0.tgz
+npm install @petsui/h5 react react-dom
+npm install @petsui/wechat
+npm install @petsui/icons
+```
 
-# 微信小程序
-npm install https://github.com/ArchyInk/petsUI/releases/download/v0.2.0/joypets-ui-wechat-0.2.0.tgz
+也可从 [GitHub Release](https://github.com/ArchyInk/petsUI/releases/tag/v0.3.0) 下载离线包。H5 项目应同时安装图标包和 H5 包。
+
+```sh
+npm install ./petsui-icons-0.3.0.tgz ./petsui-h5-0.3.0.tgz
+npm install ./petsui-wechat-0.3.0.tgz
 ```
 
 ## 直接体验
@@ -37,7 +43,7 @@ npm run verify
 npm run packages
 ```
 
-verify 会构建两端并检查主题、组件映射、图标、事件与文档示例类型。packages 在检查通过后生成两个独立的 tgz 包。npm 发布只针对工作区包，根目录不会发布。可分别使用 npm publish 加对应 tgz 文件名和 --access public。
+verify 会构建两端并检查主题、组件映射、图标、事件与文档示例类型。packages 在检查通过后生成三个独立的 tgz 包。npm 发布只针对工作区包，根目录不会发布。可分别使用 npm publish 加对应 tgz 文件名和 --access public。
 
 ## 维护
 

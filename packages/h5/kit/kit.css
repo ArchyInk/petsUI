@@ -3,6 +3,7 @@
 @import './motion.css';
 @import './shared.css';
 @import './controls.css';
+@import '../../icons/style.css';
 @source "./*.tsx";
 @custom-variant dark (&:where([data-paw-theme=berry], [data-paw-theme=berry] *));
 @theme inline {

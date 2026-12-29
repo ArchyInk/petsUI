@@ -10,3 +10,5 @@ packages/wechat/preview/
 packages/h5/dist/
 packages/h5/components.js
 packages/wechat/dist/
+packages/icons/dist/
+packages/icons/miniprogram/

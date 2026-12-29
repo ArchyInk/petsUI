@@ -29,7 +29,7 @@ module.exports = function generateIcons(emit) {
     }
   }
   emit(
-    'packages/h5/kit/icon-data.ts',
+    'packages/icons/src/icon-data.ts',
     [
       '// Generated from design/pet-icons/motion',
       'export const iconList = ' + JSON.stringify(meta) + ' as const',

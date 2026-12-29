@@ -3,12 +3,12 @@
 [统一代码库](https://github.com/ArchyInk/petsUI) · React H5 组件和图标。安装包包含 docs/index.html 和 docs/paw-preview.html，直接用浏览器打开。
 
 ```sh
-npm install joypets-ui-h5 react react-dom
+npm install @petsui/h5 react react-dom
 ```
 
 ```tsx
-import 'joypets-ui-h5/kit.css'
-import { Button, PetIcon, ThemeProvider, Toast, TooltipProvider, toast } from 'joypets-ui-h5'
+import '@petsui/h5/kit.css'
+import { Button, PetIcon, ThemeProvider, Toast, TooltipProvider, toast } from '@petsui/h5'
 
 export function App() {
   return <ThemeProvider theme="honey">

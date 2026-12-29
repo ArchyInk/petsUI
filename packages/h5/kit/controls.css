@@ -683,26 +683,3 @@ header[data-view='motion'] {
     gap: 12px;
   }
 }
-
-.jp-icon {
-  display: inline-grid;
-  flex: none;
-  vertical-align: middle;
-  place-items: center;
-}
-.jp-icon img {
-  width: 100%;
-  height: 100%;
-  grid-area: 1/1;
-}
-.jp-icon img + img {
-  display: none;
-}
-@media (prefers-reduced-motion: no-preference) {
-  :root:not([data-paw-motion='off']) .jp-icon img:first-child:not(:last-child) {
-    display: none;
-  }
-  :root:not([data-paw-motion='off']) .jp-icon img + img {
-    display: block;
-  }
-}

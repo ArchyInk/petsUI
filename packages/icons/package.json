@@ -1,0 +1,63 @@
+{
+  "name": "@petsui/icons",
+  "version": "0.3.0",
+  "description": "PetsUI · 132 pet and interface icons in six variants for SVG, React and WeChat",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArchyInk/petsUI.git",
+    "directory": "packages/icons"
+  },
+  "homepage": "https://archyink.github.io/petsUI/#icons",
+  "bugs": {
+    "url": "https://github.com/ArchyInk/petsUI/issues"
+  },
+  "keywords": [
+    "petsui",
+    "svg",
+    "pet-icons",
+    "miniprogram",
+    "react"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./svg": {
+      "types": "./dist/svg.d.ts",
+      "import": "./dist/svg.js"
+    },
+    "./style.css": "./style.css",
+    "./package.json": "./package.json"
+  },
+  "miniprogram": "miniprogram",
+  "sideEffects": [
+    "./style.css"
+  ],
+  "files": [
+    "dist",
+    "style.css",
+    "miniprogram",
+    "NOTICE.md"
+  ],
+  "peerDependencies": {
+    "react": "^18.3.1 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node build.cjs",
+    "prepack": "node ../../scripts/check.cjs"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "petsui-workspace",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "workspaces": [
     "packages/*"
   ],
@@ -9,8 +9,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "build": "node scripts/controls.cjs && tsc -p tsconfig.json && node scripts/wechat.cjs && npm run build -w joypets-ui-h5 && node scripts/site.cjs",
-    "test": "node --test packages/h5/kit.test.mjs tests/ui.test.cjs",
+    "build": "node scripts/controls.cjs && npm run build -w @petsui/icons && tsc -p tsconfig.json && node scripts/wechat.cjs && npm run build -w @petsui/h5 && node scripts/site.cjs",
+    "test": "node --test packages/h5/kit.test.mjs tests/ui.test.cjs packages/icons/icons.test.mjs",
     "verify": "npm run build && npm test",
     "packages": "npm run verify && npm pack --workspaces"
   },
