@@ -4,7 +4,7 @@
 import * as React from "react"
 import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "./cn"
-import { PanelLeftIcon } from "lucide-react"
+import { PetIcon } from "./pet-icon"
 import { Slot } from "radix-ui"
 
 import { useIsMobile } from "./use-mobile"
@@ -257,12 +257,14 @@ function SidebarTrigger({
   onClick,
   ...props
 }: React.ComponentProps<typeof Button>) {
-  const { toggleSidebar } = useSidebar()
+  const { toggleSidebar, isMobile, openMobile, open } = useSidebar()
+  const expanded = isMobile ? openMobile : open
 
   return (
     <Button
       data-sidebar="trigger"
       data-slot="sidebar-trigger"
+      aria-expanded={expanded}
       variant="ghost"
       size="icon"
       className={cn("size-7", className)}
@@ -272,8 +274,8 @@ function SidebarTrigger({
       }}
       {...props}
     >
-      <PanelLeftIcon />
-      <span className="sr-only">切换侧栏</span>
+      <PetIcon name={expanded ? "menu-fold" : "menu-unfold"} size={18} mono />
+      <span className="sr-only">{expanded ? "收起菜单" : "展开菜单"}</span>
     </Button>
   )
 }

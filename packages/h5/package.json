@@ -1,7 +1,7 @@
 {
   "name": "@petsui/h5",
   "description": "PetsUI · React H5 components, motion and pet icons",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
@@ -77,6 +77,6 @@
     "sonner": "^2.0.8",
     "tailwind-merge": "^3.7.3",
     "vaul": "^1.1.2",
-    "@petsui/icons": "0.3.0"
+    "@petsui/icons": "0.4.0"
   }
 }

@@ -21,6 +21,7 @@ import {
 import * as U from './index'
 import { boards } from './preview'
 import { info } from './docs-info'
+import { addedIcons } from './icons-040'
 const { examples, native } = JSON.parse(
   document.getElementById('examples')!.textContent!,
 ) as {
@@ -524,6 +525,8 @@ function Library({ query, group }: { query: string; group: string }) {
     [color, setColor] = React.useState('多色'),
     [size, setSize] = React.useState(36),
     [motion, setMotion] = React.useState(true)
+  const [menuOpen, setMenuOpen] = React.useState(true)
+  const [onlyNew, setOnlyNew] = React.useState(false)
   const [selected, select] = React.useState<U.IconName>('cat')
   const [platform, setPlatform] = React.useState('H5')
   const variant =
@@ -533,7 +536,8 @@ function Library({ query, group }: { query: string; group: string }) {
   const icons = U.iconList.filter(
     (i) =>
       (!group || group === i.category) &&
-      (i.code + i.name + i.category + i.action).includes(query),
+      (!onlyNew || addedIcons.has(i.code)) &&
+      (i.code + i.name + i.category + i.action + (i.code === 'menu-fold' ? '收起菜单折叠菜单菜单收缩' : i.code === 'menu-unfold' ? '展开菜单' : '')).includes(query),
   )
   const current = icons.find((i) => i.code === selected) ?? icons[0]
   const isWeb = platform === 'H5'
@@ -557,9 +561,26 @@ function Library({ query, group }: { query: string; group: string }) {
     <>
       <h1>图标库</h1>
       <p>
-        132 个原创图标，三种造型与两套配色。选择图标查看动效、复制代码或下载
+        {iconGroups.length} 个分类，{U.iconList.length} 个原创图标，三种造型与两套配色。选择图标查看动效、复制代码或下载
         SVG。
       </p>
+      <div className="dc-options">
+        <Segment items={['全部版本', '仅看新增']} value={onlyNew ? '仅看新增' : '全部版本'}
+          change={v => setOnlyNew(v === '仅看新增')} />
+        <span aria-live="polite">0.4.0 新增 {addedIcons.size} 个 · 当前显示 {icons.length} 个</span>
+      </div>
+      <details className="dc-menu-demo">
+        <summary>菜单与侧栏 · 展开与收起</summary>
+        <p>图标提示下一步操作。点击下方按钮，体验左侧菜单的两种状态。</p>
+        <button aria-controls="demo-nav" aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(v => !v)}>
+          <U.PetIcon name={menuOpen ? 'menu-fold' : 'menu-unfold'} {...props} size={20} />
+          {menuOpen ? '收起菜单' : '展开菜单'}
+        </button>
+        <div id="demo-nav" hidden={!menuOpen}>首页　订单　库存</div>
+        <p><code>{isWeb ? `<PetIcon name={open ? 'menu-fold' : 'menu-unfold'} />` : `<jp-icon name="{{open ? 'menu-fold' : 'menu-unfold'}}" />`}</code></p>
+        <p>右栏使用 panel-right-open 和 panel-right-close，子菜单使用 tree-expand 和 tree-collapse。全部分组使用 expand-all 和 collapse-all。</p>
+      </details>
       <div className="dc-options">
         <Segment
           items={['标准线条', '细线条', '无线条']}

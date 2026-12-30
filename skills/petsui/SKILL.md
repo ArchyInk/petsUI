@@ -17,7 +17,7 @@ node "<skill>/scripts/lookup.cjs" wechat radio-group
 node "<skill>/scripts/lookup.cjs" icons cat
 ```
 
-针对需要的端读取 [React H5](references/h5.md) 或 [微信小程序](references/wechat.md)。示例按 0.3.0 编写。以已安装版本为准，H5 检查 dist/types/kit 下的声明和公开 exports，小程序检查 dist/<组件>/index.js 中的 properties、triggerEvent 和共用行为。文档示例可能组合多个导出，缺少同名示例时仍要查导出。无法本地查询时可参考 [组件文档](https://archyink.github.io/petsUI/) 和 [源码](https://github.com/ArchyInk/petsUI)。
+针对需要的端读取 [React H5](references/h5.md) 或 [微信小程序](references/wechat.md)。示例按 0.4.0 编写。以已安装版本为准，H5 检查 dist/types/kit 下的声明和公开 exports，小程序检查 dist/<组件>/index.js 中的 properties、triggerEvent 和共用行为。文档示例可能组合多个导出，缺少同名示例时仍要查导出。无法本地查询时可参考 [组件文档](https://archyink.github.io/petsUI/) 和 [源码](https://github.com/ArchyInk/petsUI)。
 
 仅安装微信组件包时，图标索引只含英文名称。安装了独立图标包时也支持按中文名称或分类查询。
 

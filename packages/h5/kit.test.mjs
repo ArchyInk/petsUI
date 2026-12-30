@@ -177,8 +177,8 @@ test('icon variants use the original artwork on H5 and matching stills in WeChat
   const native = JSON.parse(
     read('../wechat/native/icon/drawings.js').split('module.exports=')[1],
   )
-  assert.equal(kit.iconList.length, 132)
-  assert.equal(Object.keys(native).length, 132)
+  assert.equal(kit.iconList.length, 300)
+  assert.equal(Object.keys(native).length, 300)
   for (const icon of catalog) {
     for (const [i, variant] of ['standard', 'thin', 'solid'].entries()) {
       for (const mono of [false, true]) {

@@ -2110,5 +2110,2693 @@
       "mono": "solid/mono/beetle.svg",
       "color": "solid/color/beetle.svg"
     }
+  },
+  {
+    "category": "方向布局",
+    "name": "上移",
+    "code": "arrow-up",
+    "action": "上移后回弹",
+    "mono": "mono/arrow-up.svg",
+    "color": "color/arrow-up.svg",
+    "thin": {
+      "mono": "thin/mono/arrow-up.svg",
+      "color": "thin/color/arrow-up.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/arrow-up.svg",
+      "color": "solid/color/arrow-up.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "下移",
+    "code": "arrow-down",
+    "action": "下移后回弹",
+    "mono": "mono/arrow-down.svg",
+    "color": "color/arrow-down.svg",
+    "thin": {
+      "mono": "thin/mono/arrow-down.svg",
+      "color": "thin/color/arrow-down.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/arrow-down.svg",
+      "color": "solid/color/arrow-down.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "上一页",
+    "code": "arrow-left",
+    "action": "上一页后回弹",
+    "mono": "mono/arrow-left.svg",
+    "color": "color/arrow-left.svg",
+    "thin": {
+      "mono": "thin/mono/arrow-left.svg",
+      "color": "thin/color/arrow-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/arrow-left.svg",
+      "color": "solid/color/arrow-left.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "下一页",
+    "code": "arrow-right",
+    "action": "下一页后回弹",
+    "mono": "mono/arrow-right.svg",
+    "color": "color/arrow-right.svg",
+    "thin": {
+      "mono": "thin/mono/arrow-right.svg",
+      "color": "thin/color/arrow-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/arrow-right.svg",
+      "color": "solid/color/arrow-right.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "回到顶部",
+    "code": "to-top",
+    "action": "箭头触顶",
+    "mono": "mono/to-top.svg",
+    "color": "color/to-top.svg",
+    "thin": {
+      "mono": "thin/mono/to-top.svg",
+      "color": "thin/color/to-top.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/to-top.svg",
+      "color": "solid/color/to-top.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "直达底部",
+    "code": "to-bottom",
+    "action": "箭头沉底",
+    "mono": "mono/to-bottom.svg",
+    "color": "color/to-bottom.svg",
+    "thin": {
+      "mono": "thin/mono/to-bottom.svg",
+      "color": "thin/color/to-bottom.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/to-bottom.svg",
+      "color": "solid/color/to-bottom.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "全屏",
+    "code": "fullscreen",
+    "action": "四角向外张开",
+    "mono": "mono/fullscreen.svg",
+    "color": "color/fullscreen.svg",
+    "thin": {
+      "mono": "thin/mono/fullscreen.svg",
+      "color": "thin/color/fullscreen.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/fullscreen.svg",
+      "color": "solid/color/fullscreen.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "退出全屏",
+    "code": "shrink",
+    "action": "边角向内聚拢",
+    "mono": "mono/shrink.svg",
+    "color": "color/shrink.svg",
+    "thin": {
+      "mono": "thin/mono/shrink.svg",
+      "color": "thin/color/shrink.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/shrink.svg",
+      "color": "solid/color/shrink.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "侧边栏",
+    "code": "sidebar",
+    "action": "分栏向右展开",
+    "mono": "mono/sidebar.svg",
+    "color": "color/sidebar.svg",
+    "thin": {
+      "mono": "thin/mono/sidebar.svg",
+      "color": "thin/color/sidebar.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/sidebar.svg",
+      "color": "solid/color/sidebar.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "分屏",
+    "code": "split",
+    "action": "左右窗口分离",
+    "mono": "mono/split.svg",
+    "color": "color/split.svg",
+    "thin": {
+      "mono": "thin/mono/split.svg",
+      "color": "thin/color/split.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/split.svg",
+      "color": "solid/color/split.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "拖动",
+    "code": "drag",
+    "action": "双列抓手依次跳起",
+    "mono": "mono/drag.svg",
+    "color": "color/drag.svg",
+    "thin": {
+      "mono": "thin/mono/drag.svg",
+      "color": "thin/color/drag.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/drag.svg",
+      "color": "solid/color/drag.svg"
+    }
+  },
+  {
+    "category": "方向布局",
+    "name": "切换视图",
+    "code": "swap",
+    "action": "窗口交错换位",
+    "mono": "mono/swap.svg",
+    "color": "color/swap.svg",
+    "thin": {
+      "mono": "thin/mono/swap.svg",
+      "color": "thin/color/swap.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/swap.svg",
+      "color": "solid/color/swap.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "加粗",
+    "code": "bold",
+    "action": "字干逐渐变粗",
+    "mono": "mono/bold.svg",
+    "color": "color/bold.svg",
+    "thin": {
+      "mono": "thin/mono/bold.svg",
+      "color": "thin/color/bold.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bold.svg",
+      "color": "solid/color/bold.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "斜体",
+    "code": "italic",
+    "action": "字干向右倾斜",
+    "mono": "mono/italic.svg",
+    "color": "color/italic.svg",
+    "thin": {
+      "mono": "thin/mono/italic.svg",
+      "color": "thin/color/italic.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/italic.svg",
+      "color": "solid/color/italic.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "下划线",
+    "code": "underline",
+    "action": "底线从左向右划出",
+    "mono": "mono/underline.svg",
+    "color": "color/underline.svg",
+    "thin": {
+      "mono": "thin/mono/underline.svg",
+      "color": "thin/color/underline.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/underline.svg",
+      "color": "solid/color/underline.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "删除线",
+    "code": "strike",
+    "action": "横线划过文字",
+    "mono": "mono/strike.svg",
+    "color": "color/strike.svg",
+    "thin": {
+      "mono": "thin/mono/strike.svg",
+      "color": "thin/color/strike.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/strike.svg",
+      "color": "solid/color/strike.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "居左",
+    "code": "align-left",
+    "action": "短行向左对齐",
+    "mono": "mono/align-left.svg",
+    "color": "color/align-left.svg",
+    "thin": {
+      "mono": "thin/mono/align-left.svg",
+      "color": "thin/color/align-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/align-left.svg",
+      "color": "solid/color/align-left.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "居中",
+    "code": "align-center",
+    "action": "短行向中对齐",
+    "mono": "mono/align-center.svg",
+    "color": "color/align-center.svg",
+    "thin": {
+      "mono": "thin/mono/align-center.svg",
+      "color": "thin/color/align-center.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/align-center.svg",
+      "color": "solid/color/align-center.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "居右",
+    "code": "align-right",
+    "action": "短行向右对齐",
+    "mono": "mono/align-right.svg",
+    "color": "color/align-right.svg",
+    "thin": {
+      "mono": "thin/mono/align-right.svg",
+      "color": "thin/color/align-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/align-right.svg",
+      "color": "solid/color/align-right.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "列表",
+    "code": "list",
+    "action": "逐项标记",
+    "mono": "mono/list.svg",
+    "color": "color/list.svg",
+    "thin": {
+      "mono": "thin/mono/list.svg",
+      "color": "thin/color/list.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/list.svg",
+      "color": "solid/color/list.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "链接",
+    "code": "link",
+    "action": "链环相扣",
+    "mono": "mono/link.svg",
+    "color": "color/link.svg",
+    "thin": {
+      "mono": "thin/mono/link.svg",
+      "color": "thin/color/link.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/link.svg",
+      "color": "solid/color/link.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "代码",
+    "code": "code",
+    "action": "括号展开，斜杠写入",
+    "mono": "mono/code.svg",
+    "color": "color/code.svg",
+    "thin": {
+      "mono": "thin/mono/code.svg",
+      "color": "thin/color/code.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/code.svg",
+      "color": "solid/color/code.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "撤销",
+    "code": "undo",
+    "action": "沿弧线撤销",
+    "mono": "mono/undo.svg",
+    "color": "color/undo.svg",
+    "thin": {
+      "mono": "thin/mono/undo.svg",
+      "color": "thin/color/undo.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/undo.svg",
+      "color": "solid/color/undo.svg"
+    }
+  },
+  {
+    "category": "文本编辑",
+    "name": "重做",
+    "code": "redo",
+    "action": "沿弧线重做",
+    "mono": "mono/redo.svg",
+    "color": "color/redo.svg",
+    "thin": {
+      "mono": "thin/mono/redo.svg",
+      "color": "thin/color/redo.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/redo.svg",
+      "color": "solid/color/redo.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "文本文件",
+    "code": "file-text",
+    "action": "逐行写入",
+    "mono": "mono/file-text.svg",
+    "color": "color/file-text.svg",
+    "thin": {
+      "mono": "thin/mono/file-text.svg",
+      "color": "thin/color/file-text.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/file-text.svg",
+      "color": "solid/color/file-text.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "新建文件",
+    "code": "file-add",
+    "action": "加号写入",
+    "mono": "mono/file-add.svg",
+    "color": "color/file-add.svg",
+    "thin": {
+      "mono": "thin/mono/file-add.svg",
+      "color": "thin/color/file-add.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/file-add.svg",
+      "color": "solid/color/file-add.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "文件审核",
+    "code": "file-check",
+    "action": "审核落勾",
+    "mono": "mono/file-check.svg",
+    "color": "color/file-check.svg",
+    "thin": {
+      "mono": "thin/mono/file-check.svg",
+      "color": "thin/color/file-check.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/file-check.svg",
+      "color": "solid/color/file-check.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "压缩包",
+    "code": "file-zip",
+    "action": "拉链逐齿闭合",
+    "mono": "mono/file-zip.svg",
+    "color": "color/file-zip.svg",
+    "thin": {
+      "mono": "thin/mono/file-zip.svg",
+      "color": "thin/color/file-zip.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/file-zip.svg",
+      "color": "solid/color/file-zip.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "电子表格",
+    "code": "file-sheet",
+    "action": "表格逐格画出",
+    "mono": "mono/file-sheet.svg",
+    "color": "color/file-sheet.svg",
+    "thin": {
+      "mono": "thin/mono/file-sheet.svg",
+      "color": "thin/color/file-sheet.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/file-sheet.svg",
+      "color": "solid/color/file-sheet.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "PDF 文件",
+    "code": "file-pdf",
+    "action": "勾绘卷曲标记",
+    "mono": "mono/file-pdf.svg",
+    "color": "color/file-pdf.svg",
+    "thin": {
+      "mono": "thin/mono/file-pdf.svg",
+      "color": "thin/color/file-pdf.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/file-pdf.svg",
+      "color": "solid/color/file-pdf.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "新建文件夹",
+    "code": "new-folder",
+    "action": "翻开封面，加入文件",
+    "mono": "mono/new-folder.svg",
+    "color": "color/new-folder.svg",
+    "thin": {
+      "mono": "thin/mono/new-folder.svg",
+      "color": "thin/color/new-folder.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/new-folder.svg",
+      "color": "solid/color/new-folder.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "归档",
+    "code": "archive",
+    "action": "盖子压紧，标签贴合",
+    "mono": "mono/archive.svg",
+    "color": "color/archive.svg",
+    "thin": {
+      "mono": "thin/mono/archive.svg",
+      "color": "thin/color/archive.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/archive.svg",
+      "color": "solid/color/archive.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "打印",
+    "code": "print",
+    "action": "纸张从下方送出",
+    "mono": "mono/print.svg",
+    "color": "color/print.svg",
+    "thin": {
+      "mono": "thin/mono/print.svg",
+      "color": "thin/color/print.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/print.svg",
+      "color": "solid/color/print.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "剪贴板",
+    "code": "paperclip-board",
+    "action": "夹紧纸张，文字贴入",
+    "mono": "mono/paperclip-board.svg",
+    "color": "color/paperclip-board.svg",
+    "thin": {
+      "mono": "thin/mono/paperclip-board.svg",
+      "color": "thin/color/paperclip-board.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/paperclip-board.svg",
+      "color": "solid/color/paperclip-board.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "导入",
+    "code": "import",
+    "action": "箭头导入文档",
+    "mono": "mono/import.svg",
+    "color": "color/import.svg",
+    "thin": {
+      "mono": "thin/mono/import.svg",
+      "color": "thin/color/import.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/import.svg",
+      "color": "solid/color/import.svg"
+    }
+  },
+  {
+    "category": "文件处理",
+    "name": "导出",
+    "code": "export",
+    "action": "箭头导出文档",
+    "mono": "mono/export.svg",
+    "color": "color/export.svg",
+    "thin": {
+      "mono": "thin/mono/export.svg",
+      "color": "thin/color/export.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/export.svg",
+      "color": "solid/color/export.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "上一首",
+    "code": "media-prev",
+    "action": "上一首逐级切换",
+    "mono": "mono/media-prev.svg",
+    "color": "color/media-prev.svg",
+    "thin": {
+      "mono": "thin/mono/media-prev.svg",
+      "color": "thin/color/media-prev.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/media-prev.svg",
+      "color": "solid/color/media-prev.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "下一首",
+    "code": "media-next",
+    "action": "下一首逐级切换",
+    "mono": "mono/media-next.svg",
+    "color": "color/media-next.svg",
+    "thin": {
+      "mono": "thin/mono/media-next.svg",
+      "color": "thin/color/media-next.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/media-next.svg",
+      "color": "solid/color/media-next.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "快退",
+    "code": "media-rewind",
+    "action": "快退逐级切换",
+    "mono": "mono/media-rewind.svg",
+    "color": "color/media-rewind.svg",
+    "thin": {
+      "mono": "thin/mono/media-rewind.svg",
+      "color": "thin/color/media-rewind.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/media-rewind.svg",
+      "color": "solid/color/media-rewind.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "快进",
+    "code": "media-forward",
+    "action": "快进逐级切换",
+    "mono": "mono/media-forward.svg",
+    "color": "color/media-forward.svg",
+    "thin": {
+      "mono": "thin/mono/media-forward.svg",
+      "color": "thin/color/media-forward.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/media-forward.svg",
+      "color": "solid/color/media-forward.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "停止",
+    "code": "stop",
+    "action": "播放块收紧",
+    "mono": "mono/stop.svg",
+    "color": "color/stop.svg",
+    "thin": {
+      "mono": "thin/mono/stop.svg",
+      "color": "thin/color/stop.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/stop.svg",
+      "color": "solid/color/stop.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "录制",
+    "code": "record",
+    "action": "红点闪烁，波纹扩散",
+    "mono": "mono/record.svg",
+    "color": "color/record.svg",
+    "thin": {
+      "mono": "thin/mono/record.svg",
+      "color": "thin/color/record.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/record.svg",
+      "color": "solid/color/record.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "音量",
+    "code": "sound",
+    "action": "两层声波传出",
+    "mono": "mono/sound.svg",
+    "color": "color/sound.svg",
+    "thin": {
+      "mono": "thin/mono/sound.svg",
+      "color": "thin/color/sound.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/sound.svg",
+      "color": "solid/color/sound.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "静音",
+    "code": "mute",
+    "action": "交叉线关闭声音",
+    "mono": "mono/mute.svg",
+    "color": "color/mute.svg",
+    "thin": {
+      "mono": "thin/mono/mute.svg",
+      "color": "thin/color/mute.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/mute.svg",
+      "color": "solid/color/mute.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "麦克风",
+    "code": "mic",
+    "action": "话筒拾音，弧线亮起",
+    "mono": "mono/mic.svg",
+    "color": "color/mic.svg",
+    "thin": {
+      "mono": "thin/mono/mic.svg",
+      "color": "thin/color/mic.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/mic.svg",
+      "color": "solid/color/mic.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "音乐",
+    "code": "music",
+    "action": "两个音符交替弹跳",
+    "mono": "mono/music.svg",
+    "color": "color/music.svg",
+    "thin": {
+      "mono": "thin/mono/music.svg",
+      "color": "thin/color/music.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/music.svg",
+      "color": "solid/color/music.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "音频波形",
+    "code": "equalizer",
+    "action": "五段音柱交错起伏",
+    "mono": "mono/equalizer.svg",
+    "color": "color/equalizer.svg",
+    "thin": {
+      "mono": "thin/mono/equalizer.svg",
+      "color": "thin/color/equalizer.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/equalizer.svg",
+      "color": "solid/color/equalizer.svg"
+    }
+  },
+  {
+    "category": "影音播放",
+    "name": "电影",
+    "code": "movie",
+    "action": "场记板合拍",
+    "mono": "mono/movie.svg",
+    "color": "color/movie.svg",
+    "thin": {
+      "mono": "thin/mono/movie.svg",
+      "color": "thin/color/movie.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/movie.svg",
+      "color": "solid/color/movie.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "桌面电脑",
+    "code": "desktop",
+    "action": "屏幕点亮，光标闪动",
+    "mono": "mono/desktop.svg",
+    "color": "color/desktop.svg",
+    "thin": {
+      "mono": "thin/mono/desktop.svg",
+      "color": "thin/color/desktop.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/desktop.svg",
+      "color": "solid/color/desktop.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "笔记本",
+    "code": "laptop",
+    "action": "屏幕沿转轴展开",
+    "mono": "mono/laptop.svg",
+    "color": "color/laptop.svg",
+    "thin": {
+      "mono": "thin/mono/laptop.svg",
+      "color": "thin/color/laptop.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/laptop.svg",
+      "color": "solid/color/laptop.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "手机",
+    "code": "mobile",
+    "action": "屏幕滑动，底条上移",
+    "mono": "mono/mobile.svg",
+    "color": "color/mobile.svg",
+    "thin": {
+      "mono": "thin/mono/mobile.svg",
+      "color": "thin/color/mobile.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/mobile.svg",
+      "color": "solid/color/mobile.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "智能手表",
+    "code": "watch",
+    "action": "指针跳秒",
+    "mono": "mono/watch.svg",
+    "color": "color/watch.svg",
+    "thin": {
+      "mono": "thin/mono/watch.svg",
+      "color": "thin/color/watch.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/watch.svg",
+      "color": "solid/color/watch.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "键盘",
+    "code": "keyboard",
+    "action": "敲击按键，空格下沉",
+    "mono": "mono/keyboard.svg",
+    "color": "color/keyboard.svg",
+    "thin": {
+      "mono": "thin/mono/keyboard.svg",
+      "color": "thin/color/keyboard.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/keyboard.svg",
+      "color": "solid/color/keyboard.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "鼠标",
+    "code": "mouse",
+    "action": "滚轮上下滑动",
+    "mono": "mono/mouse.svg",
+    "color": "color/mouse.svg",
+    "thin": {
+      "mono": "thin/mono/mouse.svg",
+      "color": "thin/color/mouse.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/mouse.svg",
+      "color": "solid/color/mouse.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "电池",
+    "code": "battery",
+    "action": "电量逐格充满",
+    "mono": "mono/battery.svg",
+    "color": "color/battery.svg",
+    "thin": {
+      "mono": "thin/mono/battery.svg",
+      "color": "thin/color/battery.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/battery.svg",
+      "color": "solid/color/battery.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "电源",
+    "code": "power",
+    "action": "开关键下压，外圈点亮",
+    "mono": "mono/power.svg",
+    "color": "color/power.svg",
+    "thin": {
+      "mono": "thin/mono/power.svg",
+      "color": "thin/color/power.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/power.svg",
+      "color": "solid/color/power.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "无线网络",
+    "code": "wifi",
+    "action": "信号从中心扩散",
+    "mono": "mono/wifi.svg",
+    "color": "color/wifi.svg",
+    "thin": {
+      "mono": "thin/mono/wifi.svg",
+      "color": "thin/color/wifi.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/wifi.svg",
+      "color": "solid/color/wifi.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "蓝牙",
+    "code": "bluetooth",
+    "action": "配对节点闪烁",
+    "mono": "mono/bluetooth.svg",
+    "color": "color/bluetooth.svg",
+    "thin": {
+      "mono": "thin/mono/bluetooth.svg",
+      "color": "thin/color/bluetooth.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bluetooth.svg",
+      "color": "solid/color/bluetooth.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "USB",
+    "code": "usb",
+    "action": "分支依次接通",
+    "mono": "mono/usb.svg",
+    "color": "color/usb.svg",
+    "thin": {
+      "mono": "thin/mono/usb.svg",
+      "color": "thin/color/usb.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/usb.svg",
+      "color": "solid/color/usb.svg"
+    }
+  },
+  {
+    "category": "设备连接",
+    "name": "二维码",
+    "code": "qr",
+    "action": "定位块逐个锁定",
+    "mono": "mono/qr.svg",
+    "color": "color/qr.svg",
+    "thin": {
+      "mono": "thin/mono/qr.svg",
+      "color": "thin/color/qr.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/qr.svg",
+      "color": "solid/color/qr.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "云上传",
+    "code": "cloud-up",
+    "action": "云端箭头升起",
+    "mono": "mono/cloud-up.svg",
+    "color": "color/cloud-up.svg",
+    "thin": {
+      "mono": "thin/mono/cloud-up.svg",
+      "color": "thin/color/cloud-up.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cloud-up.svg",
+      "color": "solid/color/cloud-up.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "云下载",
+    "code": "cloud-down",
+    "action": "文件落入云端",
+    "mono": "mono/cloud-down.svg",
+    "color": "color/cloud-down.svg",
+    "thin": {
+      "mono": "thin/mono/cloud-down.svg",
+      "color": "thin/color/cloud-down.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cloud-down.svg",
+      "color": "solid/color/cloud-down.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "云备份",
+    "code": "cloud-check",
+    "action": "备份勾选完成",
+    "mono": "mono/cloud-check.svg",
+    "color": "color/cloud-check.svg",
+    "thin": {
+      "mono": "thin/mono/cloud-check.svg",
+      "color": "thin/color/cloud-check.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cloud-check.svg",
+      "color": "solid/color/cloud-check.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "云端断开",
+    "code": "cloud-off",
+    "action": "斜线断开连接",
+    "mono": "mono/cloud-off.svg",
+    "color": "color/cloud-off.svg",
+    "thin": {
+      "mono": "thin/mono/cloud-off.svg",
+      "color": "thin/color/cloud-off.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cloud-off.svg",
+      "color": "solid/color/cloud-off.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "服务器",
+    "code": "server",
+    "action": "两层指示灯轮流闪烁",
+    "mono": "mono/server.svg",
+    "color": "color/server.svg",
+    "thin": {
+      "mono": "thin/mono/server.svg",
+      "color": "thin/color/server.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/server.svg",
+      "color": "solid/color/server.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "数据库",
+    "code": "database",
+    "action": "数据层叠写入",
+    "mono": "mono/database.svg",
+    "color": "color/database.svg",
+    "thin": {
+      "mono": "thin/mono/database.svg",
+      "color": "thin/color/database.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/database.svg",
+      "color": "solid/color/database.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "互联网",
+    "code": "globe",
+    "action": "经线旋转",
+    "mono": "mono/globe.svg",
+    "color": "color/globe.svg",
+    "thin": {
+      "mono": "thin/mono/globe.svg",
+      "color": "thin/color/globe.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/globe.svg",
+      "color": "solid/color/globe.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "接口",
+    "code": "api",
+    "action": "插头与插座对接",
+    "mono": "mono/api.svg",
+    "color": "color/api.svg",
+    "thin": {
+      "mono": "thin/mono/api.svg",
+      "color": "thin/color/api.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/api.svg",
+      "color": "solid/color/api.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "分支",
+    "code": "branches",
+    "action": "从主干分出节点",
+    "mono": "mono/branches.svg",
+    "color": "color/branches.svg",
+    "thin": {
+      "mono": "thin/mono/branches.svg",
+      "color": "thin/color/branches.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/branches.svg",
+      "color": "solid/color/branches.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "故障排查",
+    "code": "bug",
+    "action": "触角与脚交替摆动",
+    "mono": "mono/bug.svg",
+    "color": "color/bug.svg",
+    "thin": {
+      "mono": "thin/mono/bug.svg",
+      "color": "thin/color/bug.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bug.svg",
+      "color": "solid/color/bug.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "终端",
+    "code": "terminal",
+    "action": "输入命令，光标闪动",
+    "mono": "mono/terminal.svg",
+    "color": "color/terminal.svg",
+    "thin": {
+      "mono": "thin/mono/terminal.svg",
+      "color": "thin/color/terminal.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/terminal.svg",
+      "color": "solid/color/terminal.svg"
+    }
+  },
+  {
+    "category": "云端服务",
+    "name": "同步",
+    "code": "sync",
+    "action": "两端交替同步",
+    "mono": "mono/sync.svg",
+    "color": "color/sync.svg",
+    "thin": {
+      "mono": "thin/mono/sync.svg",
+      "color": "thin/color/sync.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/sync.svg",
+      "color": "solid/color/sync.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "面积图",
+    "code": "area",
+    "action": "面积自底部展开",
+    "mono": "mono/area.svg",
+    "color": "color/area.svg",
+    "thin": {
+      "mono": "thin/mono/area.svg",
+      "color": "thin/color/area.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/area.svg",
+      "color": "solid/color/area.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "散点图",
+    "code": "scatter",
+    "action": "散点按序出现",
+    "mono": "mono/scatter.svg",
+    "color": "color/scatter.svg",
+    "thin": {
+      "mono": "thin/mono/scatter.svg",
+      "color": "thin/color/scatter.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/scatter.svg",
+      "color": "solid/color/scatter.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "雷达图",
+    "code": "radar",
+    "action": "指标向外扩张",
+    "mono": "mono/radar.svg",
+    "color": "color/radar.svg",
+    "thin": {
+      "mono": "thin/mono/radar.svg",
+      "color": "thin/color/radar.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/radar.svg",
+      "color": "solid/color/radar.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "环形图",
+    "code": "donut",
+    "action": "中心孔收缩，分区转动",
+    "mono": "mono/donut.svg",
+    "color": "color/donut.svg",
+    "thin": {
+      "mono": "thin/mono/donut.svg",
+      "color": "thin/color/donut.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/donut.svg",
+      "color": "solid/color/donut.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "仪表盘",
+    "code": "gauge",
+    "action": "指针扫过刻度",
+    "mono": "mono/gauge.svg",
+    "color": "color/gauge.svg",
+    "thin": {
+      "mono": "thin/mono/gauge.svg",
+      "color": "thin/color/gauge.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/gauge.svg",
+      "color": "solid/color/gauge.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "下降趋势",
+    "code": "fall",
+    "action": "沿折线向下追踪",
+    "mono": "mono/fall.svg",
+    "color": "color/fall.svg",
+    "thin": {
+      "mono": "thin/mono/fall.svg",
+      "color": "thin/color/fall.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/fall.svg",
+      "color": "solid/color/fall.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "转化漏斗",
+    "code": "funnel",
+    "action": "逐级过滤数据",
+    "mono": "mono/funnel.svg",
+    "color": "color/funnel.svg",
+    "thin": {
+      "mono": "thin/mono/funnel.svg",
+      "color": "thin/color/funnel.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/funnel.svg",
+      "color": "solid/color/funnel.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "横向统计",
+    "code": "bars",
+    "action": "三条数据分别增长",
+    "mono": "mono/bars.svg",
+    "color": "color/bars.svg",
+    "thin": {
+      "mono": "thin/mono/bars.svg",
+      "color": "thin/color/bars.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bars.svg",
+      "color": "solid/color/bars.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "数据表",
+    "code": "table",
+    "action": "行列交叉绘制",
+    "mono": "mono/table.svg",
+    "color": "color/table.svg",
+    "thin": {
+      "mono": "thin/mono/table.svg",
+      "color": "thin/color/table.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/table.svg",
+      "color": "solid/color/table.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "组织架构",
+    "code": "organization",
+    "action": "上级连接下级",
+    "mono": "mono/organization.svg",
+    "color": "color/organization.svg",
+    "thin": {
+      "mono": "thin/mono/organization.svg",
+      "color": "thin/color/organization.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/organization.svg",
+      "color": "solid/color/organization.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "报告",
+    "code": "report",
+    "action": "图表投影升起",
+    "mono": "mono/report.svg",
+    "color": "color/report.svg",
+    "thin": {
+      "mono": "thin/mono/report.svg",
+      "color": "thin/color/report.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/report.svg",
+      "color": "solid/color/report.svg"
+    }
+  },
+  {
+    "category": "数据可视化",
+    "name": "实验",
+    "code": "experiment",
+    "action": "液面上升，气泡逸出",
+    "mono": "mono/experiment.svg",
+    "color": "color/experiment.svg",
+    "thin": {
+      "mono": "thin/mono/experiment.svg",
+      "color": "thin/color/experiment.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/experiment.svg",
+      "color": "solid/color/experiment.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "添加成员",
+    "code": "user-add",
+    "action": "头像点头，添加成员",
+    "mono": "mono/user-add.svg",
+    "color": "color/user-add.svg",
+    "thin": {
+      "mono": "thin/mono/user-add.svg",
+      "color": "thin/color/user-add.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/user-add.svg",
+      "color": "solid/color/user-add.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "移除成员",
+    "code": "user-remove",
+    "action": "头像点头，移除成员",
+    "mono": "mono/user-remove.svg",
+    "color": "color/user-remove.svg",
+    "thin": {
+      "mono": "thin/mono/user-remove.svg",
+      "color": "thin/color/user-remove.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/user-remove.svg",
+      "color": "solid/color/user-remove.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "已认证",
+    "code": "user-verified",
+    "action": "头像点头，已认证",
+    "mono": "mono/user-verified.svg",
+    "color": "color/user-verified.svg",
+    "thin": {
+      "mono": "thin/mono/user-verified.svg",
+      "color": "thin/color/user-verified.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/user-verified.svg",
+      "color": "solid/color/user-verified.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "工牌",
+    "code": "badge",
+    "action": "挂带伸缩，头像弹出",
+    "mono": "mono/badge.svg",
+    "color": "color/badge.svg",
+    "thin": {
+      "mono": "thin/mono/badge.svg",
+      "color": "thin/color/badge.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/badge.svg",
+      "color": "solid/color/badge.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "密钥",
+    "code": "key",
+    "action": "钥匙转动，锁孔亮起",
+    "mono": "mono/key.svg",
+    "color": "color/key.svg",
+    "thin": {
+      "mono": "thin/mono/key.svg",
+      "color": "thin/color/key.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/key.svg",
+      "color": "solid/color/key.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "解锁",
+    "code": "unlock",
+    "action": "锁梁松开",
+    "mono": "mono/unlock.svg",
+    "color": "color/unlock.svg",
+    "thin": {
+      "mono": "thin/mono/unlock.svg",
+      "color": "thin/color/unlock.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/unlock.svg",
+      "color": "solid/color/unlock.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "隐藏",
+    "code": "private",
+    "action": "眼睛闭合，遮挡线落下",
+    "mono": "mono/private.svg",
+    "color": "color/private.svg",
+    "thin": {
+      "mono": "thin/mono/private.svg",
+      "color": "thin/color/private.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/private.svg",
+      "color": "solid/color/private.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "登录",
+    "code": "login",
+    "action": "箭头进入门内",
+    "mono": "mono/login.svg",
+    "color": "color/login.svg",
+    "thin": {
+      "mono": "thin/mono/login.svg",
+      "color": "thin/color/login.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/login.svg",
+      "color": "solid/color/login.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "讨论",
+    "code": "comment",
+    "action": "对话框轮流弹出",
+    "mono": "mono/comment.svg",
+    "color": "color/comment.svg",
+    "thin": {
+      "mono": "thin/mono/comment.svg",
+      "color": "thin/color/comment.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/comment.svg",
+      "color": "solid/color/comment.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "点赞",
+    "code": "like",
+    "action": "拇指竖起，星光闪现",
+    "mono": "mono/like.svg",
+    "color": "color/like.svg",
+    "thin": {
+      "mono": "thin/mono/like.svg",
+      "color": "thin/color/like.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/like.svg",
+      "color": "solid/color/like.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "书签",
+    "code": "bookmark",
+    "action": "书签滑入，星标点亮",
+    "mono": "mono/bookmark.svg",
+    "color": "color/bookmark.svg",
+    "thin": {
+      "mono": "thin/mono/bookmark.svg",
+      "color": "thin/color/bookmark.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bookmark.svg",
+      "color": "solid/color/bookmark.svg"
+    }
+  },
+  {
+    "category": "账户协作",
+    "name": "标记",
+    "code": "flag",
+    "action": "旗面迎风舒展",
+    "mono": "mono/flag.svg",
+    "color": "color/flag.svg",
+    "thin": {
+      "mono": "thin/mono/flag.svg",
+      "color": "thin/color/flag.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/flag.svg",
+      "color": "solid/color/flag.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "购物篮",
+    "code": "basket",
+    "action": "提手向两侧翻开",
+    "mono": "mono/basket.svg",
+    "color": "color/basket.svg",
+    "thin": {
+      "mono": "thin/mono/basket.svg",
+      "color": "thin/color/basket.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/basket.svg",
+      "color": "solid/color/basket.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "条形码",
+    "code": "barcode",
+    "action": "读码光束下移",
+    "mono": "mono/barcode.svg",
+    "color": "color/barcode.svg",
+    "thin": {
+      "mono": "thin/mono/barcode.svg",
+      "color": "thin/color/barcode.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/barcode.svg",
+      "color": "solid/color/barcode.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "现金",
+    "code": "cash",
+    "action": "纸币滑动，钱币翻转",
+    "mono": "mono/cash.svg",
+    "color": "color/cash.svg",
+    "thin": {
+      "mono": "thin/mono/cash.svg",
+      "color": "thin/color/cash.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/cash.svg",
+      "color": "solid/color/cash.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "小票",
+    "code": "receipt",
+    "action": "收银机吐出小票",
+    "mono": "mono/receipt.svg",
+    "color": "color/receipt.svg",
+    "thin": {
+      "mono": "thin/mono/receipt.svg",
+      "color": "thin/color/receipt.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/receipt.svg",
+      "color": "solid/color/receipt.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "营业时间",
+    "code": "schedule",
+    "action": "时针转过营业时段",
+    "mono": "mono/schedule.svg",
+    "color": "color/schedule.svg",
+    "thin": {
+      "mono": "thin/mono/schedule.svg",
+      "color": "thin/color/schedule.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/schedule.svg",
+      "color": "solid/color/schedule.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "核销",
+    "code": "bag-check",
+    "action": "袋口收紧，核销成功",
+    "mono": "mono/bag-check.svg",
+    "color": "color/bag-check.svg",
+    "thin": {
+      "mono": "thin/mono/bag-check.svg",
+      "color": "thin/color/bag-check.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/bag-check.svg",
+      "color": "solid/color/bag-check.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "叫号",
+    "code": "service",
+    "action": "按下服务铃",
+    "mono": "mono/service.svg",
+    "color": "color/service.svg",
+    "thin": {
+      "mono": "thin/mono/service.svg",
+      "color": "thin/color/service.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/service.svg",
+      "color": "solid/color/service.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "资质",
+    "code": "certificate",
+    "action": "证章落印",
+    "mono": "mono/certificate.svg",
+    "color": "color/certificate.svg",
+    "thin": {
+      "mono": "thin/mono/certificate.svg",
+      "color": "thin/color/certificate.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/certificate.svg",
+      "color": "solid/color/certificate.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "奖杯",
+    "code": "trophy",
+    "action": "奖杯升起，星光闪动",
+    "mono": "mono/trophy.svg",
+    "color": "color/trophy.svg",
+    "thin": {
+      "mono": "thin/mono/trophy.svg",
+      "color": "thin/color/trophy.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/trophy.svg",
+      "color": "solid/color/trophy.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "热销",
+    "code": "hot",
+    "action": "火苗左右跳动",
+    "mono": "mono/hot.svg",
+    "color": "color/hot.svg",
+    "thin": {
+      "mono": "thin/mono/hot.svg",
+      "color": "thin/color/hot.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/hot.svg",
+      "color": "solid/color/hot.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "上新",
+    "code": "new",
+    "action": "双星交替闪亮",
+    "mono": "mono/new.svg",
+    "color": "color/new.svg",
+    "thin": {
+      "mono": "thin/mono/new.svg",
+      "color": "thin/color/new.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/new.svg",
+      "color": "solid/color/new.svg"
+    }
+  },
+  {
+    "category": "门店经营",
+    "name": "发货",
+    "code": "delivery-box",
+    "action": "包裹加速，尾迹掠过",
+    "mono": "mono/delivery-box.svg",
+    "color": "color/delivery-box.svg",
+    "thin": {
+      "mono": "thin/mono/delivery-box.svg",
+      "color": "thin/color/delivery-box.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/delivery-box.svg",
+      "color": "solid/color/delivery-box.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "寄养",
+    "code": "boarding",
+    "action": "小猫钻进被窝",
+    "mono": "mono/boarding.svg",
+    "color": "color/boarding.svg",
+    "thin": {
+      "mono": "thin/mono/boarding.svg",
+      "color": "thin/color/boarding.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/boarding.svg",
+      "color": "solid/color/boarding.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "航空箱",
+    "code": "carrier",
+    "action": "猫咪隔窗张望",
+    "mono": "mono/carrier.svg",
+    "color": "color/carrier.svg",
+    "thin": {
+      "mono": "thin/mono/carrier.svg",
+      "color": "thin/color/carrier.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/carrier.svg",
+      "color": "solid/color/carrier.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "宠物出行",
+    "code": "pet-car",
+    "action": "车轮弹起，猫咪眨眼",
+    "mono": "mono/pet-car.svg",
+    "color": "color/pet-car.svg",
+    "thin": {
+      "mono": "thin/mono/pet-car.svg",
+      "color": "thin/color/pet-car.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/pet-car.svg",
+      "color": "solid/color/pet-car.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "洗护",
+    "code": "shampoo",
+    "action": "按下泵头，泡泡飘起",
+    "mono": "mono/shampoo.svg",
+    "color": "color/shampoo.svg",
+    "thin": {
+      "mono": "thin/mono/shampoo.svg",
+      "color": "thin/color/shampoo.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/shampoo.svg",
+      "color": "solid/color/shampoo.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "梳毛",
+    "code": "comb",
+    "action": "梳齿依次划过",
+    "mono": "mono/comb.svg",
+    "color": "color/comb.svg",
+    "thin": {
+      "mono": "thin/mono/comb.svg",
+      "color": "thin/color/comb.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/comb.svg",
+      "color": "solid/color/comb.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "罐头",
+    "code": "canned",
+    "action": "拉环掀起，罐盖打开",
+    "mono": "mono/canned.svg",
+    "color": "color/canned.svg",
+    "thin": {
+      "mono": "thin/mono/canned.svg",
+      "color": "thin/color/canned.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/canned.svg",
+      "color": "solid/color/canned.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "饮水",
+    "code": "water",
+    "action": "水滴落下，荡起涟漪",
+    "mono": "mono/water.svg",
+    "color": "color/water.svg",
+    "thin": {
+      "mono": "thin/mono/water.svg",
+      "color": "thin/color/water.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/water.svg",
+      "color": "solid/color/water.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "自动喂食",
+    "code": "feeder",
+    "action": "粮粒落入食盆",
+    "mono": "mono/feeder.svg",
+    "color": "color/feeder.svg",
+    "thin": {
+      "mono": "thin/mono/feeder.svg",
+      "color": "thin/color/feeder.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/feeder.svg",
+      "color": "solid/color/feeder.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "疫苗",
+    "code": "vaccine",
+    "action": "推杆注入药液",
+    "mono": "mono/vaccine.svg",
+    "color": "color/vaccine.svg",
+    "thin": {
+      "mono": "thin/mono/vaccine.svg",
+      "color": "thin/color/vaccine.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/vaccine.svg",
+      "color": "solid/color/vaccine.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "用药",
+    "code": "medicine",
+    "action": "胶囊两半轻轻分离",
+    "mono": "mono/medicine.svg",
+    "color": "color/medicine.svg",
+    "thin": {
+      "mono": "thin/mono/medicine.svg",
+      "color": "thin/color/medicine.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/medicine.svg",
+      "color": "solid/color/medicine.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "称重",
+    "code": "weight",
+    "action": "指针摆动后归零",
+    "mono": "mono/weight.svg",
+    "color": "color/weight.svg",
+    "thin": {
+      "mono": "thin/mono/weight.svg",
+      "color": "thin/color/weight.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/weight.svg",
+      "color": "solid/color/weight.svg"
+    }
+  },
+  {
+    "category": "养宠日常",
+    "name": "健康记录",
+    "code": "health-log",
+    "action": "绘出心跳曲线",
+    "mono": "mono/health-log.svg",
+    "color": "color/health-log.svg",
+    "thin": {
+      "mono": "thin/mono/health-log.svg",
+      "color": "thin/color/health-log.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/health-log.svg",
+      "color": "solid/color/health-log.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "菜单收起",
+    "code": "menu-fold",
+    "action": "向左折叠收缩菜单",
+    "mono": "mono/menu-fold.svg",
+    "color": "color/menu-fold.svg",
+    "thin": {
+      "mono": "thin/mono/menu-fold.svg",
+      "color": "thin/color/menu-fold.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/menu-fold.svg",
+      "color": "solid/color/menu-fold.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "收起子菜单",
+    "code": "tree-collapse",
+    "action": "收起下级条目",
+    "mono": "mono/tree-collapse.svg",
+    "color": "color/tree-collapse.svg",
+    "thin": {
+      "mono": "thin/mono/tree-collapse.svg",
+      "color": "thin/color/tree-collapse.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/tree-collapse.svg",
+      "color": "solid/color/tree-collapse.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "全部收起",
+    "code": "collapse-all",
+    "action": "上下两组同步收起",
+    "mono": "mono/collapse-all.svg",
+    "color": "color/collapse-all.svg",
+    "thin": {
+      "mono": "thin/mono/collapse-all.svg",
+      "color": "thin/color/collapse-all.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/collapse-all.svg",
+      "color": "solid/color/collapse-all.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "收起左栏",
+    "code": "panel-left-close",
+    "action": "左侧面板收起",
+    "mono": "mono/panel-left-close.svg",
+    "color": "color/panel-left-close.svg",
+    "thin": {
+      "mono": "thin/mono/panel-left-close.svg",
+      "color": "thin/color/panel-left-close.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/panel-left-close.svg",
+      "color": "solid/color/panel-left-close.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "收起右栏",
+    "code": "panel-right-close",
+    "action": "右侧面板收起",
+    "mono": "mono/panel-right-close.svg",
+    "color": "color/panel-right-close.svg",
+    "thin": {
+      "mono": "thin/mono/panel-right-close.svg",
+      "color": "thin/color/panel-right-close.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/panel-right-close.svg",
+      "color": "solid/color/panel-right-close.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "菜单展开",
+    "code": "menu-unfold",
+    "action": "向右展开菜单",
+    "mono": "mono/menu-unfold.svg",
+    "color": "color/menu-unfold.svg",
+    "thin": {
+      "mono": "thin/mono/menu-unfold.svg",
+      "color": "thin/color/menu-unfold.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/menu-unfold.svg",
+      "color": "solid/color/menu-unfold.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "展开子菜单",
+    "code": "tree-expand",
+    "action": "展开下级条目",
+    "mono": "mono/tree-expand.svg",
+    "color": "color/tree-expand.svg",
+    "thin": {
+      "mono": "thin/mono/tree-expand.svg",
+      "color": "thin/color/tree-expand.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/tree-expand.svg",
+      "color": "solid/color/tree-expand.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "全部展开",
+    "code": "expand-all",
+    "action": "上下两组同步展开",
+    "mono": "mono/expand-all.svg",
+    "color": "color/expand-all.svg",
+    "thin": {
+      "mono": "thin/mono/expand-all.svg",
+      "color": "thin/color/expand-all.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/expand-all.svg",
+      "color": "solid/color/expand-all.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "展开左栏",
+    "code": "panel-left-open",
+    "action": "左侧面板展开",
+    "mono": "mono/panel-left-open.svg",
+    "color": "color/panel-left-open.svg",
+    "thin": {
+      "mono": "thin/mono/panel-left-open.svg",
+      "color": "thin/color/panel-left-open.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/panel-left-open.svg",
+      "color": "solid/color/panel-left-open.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "展开右栏",
+    "code": "panel-right-open",
+    "action": "右侧面板展开",
+    "mono": "mono/panel-right-open.svg",
+    "color": "color/panel-right-open.svg",
+    "thin": {
+      "mono": "thin/mono/panel-right-open.svg",
+      "color": "thin/color/panel-right-open.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/panel-right-open.svg",
+      "color": "solid/color/panel-right-open.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "主菜单",
+    "code": "hamburger",
+    "action": "三条菜单线变成关闭符号",
+    "mono": "mono/hamburger.svg",
+    "color": "color/hamburger.svg",
+    "thin": {
+      "mono": "thin/mono/hamburger.svg",
+      "color": "thin/color/hamburger.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/hamburger.svg",
+      "color": "solid/color/hamburger.svg"
+    }
+  },
+  {
+    "category": "菜单与侧栏",
+    "name": "更多菜单",
+    "code": "menu-more",
+    "action": "竖向三点依次跳动",
+    "mono": "mono/menu-more.svg",
+    "color": "color/menu-more.svg",
+    "thin": {
+      "mono": "thin/mono/menu-more.svg",
+      "color": "thin/color/menu-more.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/menu-more.svg",
+      "color": "solid/color/menu-more.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向左折角",
+    "code": "chevron-left",
+    "action": "向左滑动，圆点跟随",
+    "mono": "mono/chevron-left.svg",
+    "color": "color/chevron-left.svg",
+    "thin": {
+      "mono": "thin/mono/chevron-left.svg",
+      "color": "thin/color/chevron-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chevron-left.svg",
+      "color": "solid/color/chevron-left.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "双左箭头",
+    "code": "double-left",
+    "action": "双箭头向左接力",
+    "mono": "mono/double-left.svg",
+    "color": "color/double-left.svg",
+    "thin": {
+      "mono": "thin/mono/double-left.svg",
+      "color": "thin/color/double-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/double-left.svg",
+      "color": "solid/color/double-left.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向左三角",
+    "code": "caret-left",
+    "action": "三角指向左侧边界",
+    "mono": "mono/caret-left.svg",
+    "color": "color/caret-left.svg",
+    "thin": {
+      "mono": "thin/mono/caret-left.svg",
+      "color": "thin/color/caret-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/caret-left.svg",
+      "color": "solid/color/caret-left.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向右折角",
+    "code": "chevron-right",
+    "action": "向右滑动，圆点跟随",
+    "mono": "mono/chevron-right.svg",
+    "color": "color/chevron-right.svg",
+    "thin": {
+      "mono": "thin/mono/chevron-right.svg",
+      "color": "thin/color/chevron-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chevron-right.svg",
+      "color": "solid/color/chevron-right.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "双右箭头",
+    "code": "double-right",
+    "action": "双箭头向右接力",
+    "mono": "mono/double-right.svg",
+    "color": "color/double-right.svg",
+    "thin": {
+      "mono": "thin/mono/double-right.svg",
+      "color": "thin/color/double-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/double-right.svg",
+      "color": "solid/color/double-right.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向右三角",
+    "code": "caret-right",
+    "action": "三角指向右侧边界",
+    "mono": "mono/caret-right.svg",
+    "color": "color/caret-right.svg",
+    "thin": {
+      "mono": "thin/mono/caret-right.svg",
+      "color": "thin/color/caret-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/caret-right.svg",
+      "color": "solid/color/caret-right.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向上折角",
+    "code": "chevron-up",
+    "action": "向上滑动，圆点跟随",
+    "mono": "mono/chevron-up.svg",
+    "color": "color/chevron-up.svg",
+    "thin": {
+      "mono": "thin/mono/chevron-up.svg",
+      "color": "thin/color/chevron-up.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chevron-up.svg",
+      "color": "solid/color/chevron-up.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "双上箭头",
+    "code": "double-up",
+    "action": "双箭头向上接力",
+    "mono": "mono/double-up.svg",
+    "color": "color/double-up.svg",
+    "thin": {
+      "mono": "thin/mono/double-up.svg",
+      "color": "thin/color/double-up.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/double-up.svg",
+      "color": "solid/color/double-up.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向上三角",
+    "code": "caret-up",
+    "action": "三角指向上侧边界",
+    "mono": "mono/caret-up.svg",
+    "color": "color/caret-up.svg",
+    "thin": {
+      "mono": "thin/mono/caret-up.svg",
+      "color": "thin/color/caret-up.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/caret-up.svg",
+      "color": "solid/color/caret-up.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向下折角",
+    "code": "chevron-down",
+    "action": "向下滑动，圆点跟随",
+    "mono": "mono/chevron-down.svg",
+    "color": "color/chevron-down.svg",
+    "thin": {
+      "mono": "thin/mono/chevron-down.svg",
+      "color": "thin/color/chevron-down.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/chevron-down.svg",
+      "color": "solid/color/chevron-down.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "双下箭头",
+    "code": "double-down",
+    "action": "双箭头向下接力",
+    "mono": "mono/double-down.svg",
+    "color": "color/double-down.svg",
+    "thin": {
+      "mono": "thin/mono/double-down.svg",
+      "color": "thin/color/double-down.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/double-down.svg",
+      "color": "solid/color/double-down.svg"
+    }
+  },
+  {
+    "category": "方向箭头",
+    "name": "向下三角",
+    "code": "caret-down",
+    "action": "三角指向下侧边界",
+    "mono": "mono/caret-down.svg",
+    "color": "color/caret-down.svg",
+    "thin": {
+      "mono": "thin/mono/caret-down.svg",
+      "color": "thin/color/caret-down.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/caret-down.svg",
+      "color": "solid/color/caret-down.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "第一页",
+    "code": "jump-left",
+    "action": "向左跳转至边界",
+    "mono": "mono/jump-left.svg",
+    "color": "color/jump-left.svg",
+    "thin": {
+      "mono": "thin/mono/jump-left.svg",
+      "color": "thin/color/jump-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/jump-left.svg",
+      "color": "solid/color/jump-left.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "末页",
+    "code": "jump-right",
+    "action": "向右跳转至边界",
+    "mono": "mono/jump-right.svg",
+    "color": "color/jump-right.svg",
+    "thin": {
+      "mono": "thin/mono/jump-right.svg",
+      "color": "thin/color/jump-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/jump-right.svg",
+      "color": "solid/color/jump-right.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "上一屏",
+    "code": "jump-up",
+    "action": "向上跳转至边界",
+    "mono": "mono/jump-up.svg",
+    "color": "color/jump-up.svg",
+    "thin": {
+      "mono": "thin/mono/jump-up.svg",
+      "color": "thin/color/jump-up.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/jump-up.svg",
+      "color": "solid/color/jump-up.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "下一屏",
+    "code": "jump-down",
+    "action": "向下跳转至边界",
+    "mono": "mono/jump-down.svg",
+    "color": "color/jump-down.svg",
+    "thin": {
+      "mono": "thin/mono/jump-down.svg",
+      "color": "thin/color/jump-down.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/jump-down.svg",
+      "color": "solid/color/jump-down.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "左上斜箭头",
+    "code": "diagonal-up-left",
+    "action": "从圆点沿对角线伸展",
+    "mono": "mono/diagonal-up-left.svg",
+    "color": "color/diagonal-up-left.svg",
+    "thin": {
+      "mono": "thin/mono/diagonal-up-left.svg",
+      "color": "thin/color/diagonal-up-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/diagonal-up-left.svg",
+      "color": "solid/color/diagonal-up-left.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "左下斜箭头",
+    "code": "diagonal-down-left",
+    "action": "从圆点沿对角线伸展",
+    "mono": "mono/diagonal-down-left.svg",
+    "color": "color/diagonal-down-left.svg",
+    "thin": {
+      "mono": "thin/mono/diagonal-down-left.svg",
+      "color": "thin/color/diagonal-down-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/diagonal-down-left.svg",
+      "color": "solid/color/diagonal-down-left.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "右上斜箭头",
+    "code": "diagonal-up-right",
+    "action": "从圆点沿对角线伸展",
+    "mono": "mono/diagonal-up-right.svg",
+    "color": "color/diagonal-up-right.svg",
+    "thin": {
+      "mono": "thin/mono/diagonal-up-right.svg",
+      "color": "thin/color/diagonal-up-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/diagonal-up-right.svg",
+      "color": "solid/color/diagonal-up-right.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "右下斜箭头",
+    "code": "diagonal-down-right",
+    "action": "从圆点沿对角线伸展",
+    "mono": "mono/diagonal-down-right.svg",
+    "color": "color/diagonal-down-right.svg",
+    "thin": {
+      "mono": "thin/mono/diagonal-down-right.svg",
+      "color": "thin/color/diagonal-down-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/diagonal-down-right.svg",
+      "color": "solid/color/diagonal-down-right.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "外部打开",
+    "code": "external-link",
+    "action": "箭头越出窗口",
+    "mono": "mono/external-link.svg",
+    "color": "color/external-link.svg",
+    "thin": {
+      "mono": "thin/mono/external-link.svg",
+      "color": "thin/color/external-link.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/external-link.svg",
+      "color": "solid/color/external-link.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "回车",
+    "code": "enter",
+    "action": "折返箭头落位",
+    "mono": "mono/enter.svg",
+    "color": "color/enter.svg",
+    "thin": {
+      "mono": "thin/mono/enter.svg",
+      "color": "thin/color/enter.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/enter.svg",
+      "color": "solid/color/enter.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "横向滚动",
+    "code": "scroll-x",
+    "action": "滑块沿轨道往返",
+    "mono": "mono/scroll-x.svg",
+    "color": "color/scroll-x.svg",
+    "thin": {
+      "mono": "thin/mono/scroll-x.svg",
+      "color": "thin/color/scroll-x.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/scroll-x.svg",
+      "color": "solid/color/scroll-x.svg"
+    }
+  },
+  {
+    "category": "跳转与滚动",
+    "name": "纵向滚动",
+    "code": "scroll-y",
+    "action": "滑块沿轨道往返",
+    "mono": "mono/scroll-y.svg",
+    "color": "color/scroll-y.svg",
+    "thin": {
+      "mono": "thin/mono/scroll-y.svg",
+      "color": "thin/color/scroll-y.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/scroll-y.svg",
+      "color": "solid/color/scroll-y.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "左侧停靠",
+    "code": "dock-left",
+    "action": "面板贴靠左边",
+    "mono": "mono/dock-left.svg",
+    "color": "color/dock-left.svg",
+    "thin": {
+      "mono": "thin/mono/dock-left.svg",
+      "color": "thin/color/dock-left.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/dock-left.svg",
+      "color": "solid/color/dock-left.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "右侧停靠",
+    "code": "dock-right",
+    "action": "面板贴靠右边",
+    "mono": "mono/dock-right.svg",
+    "color": "color/dock-right.svg",
+    "thin": {
+      "mono": "thin/mono/dock-right.svg",
+      "color": "thin/color/dock-right.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/dock-right.svg",
+      "color": "solid/color/dock-right.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "顶侧停靠",
+    "code": "dock-top",
+    "action": "面板贴靠顶边",
+    "mono": "mono/dock-top.svg",
+    "color": "color/dock-top.svg",
+    "thin": {
+      "mono": "thin/mono/dock-top.svg",
+      "color": "thin/color/dock-top.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/dock-top.svg",
+      "color": "solid/color/dock-top.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "底侧停靠",
+    "code": "dock-bottom",
+    "action": "面板贴靠底边",
+    "mono": "mono/dock-bottom.svg",
+    "color": "color/dock-bottom.svg",
+    "thin": {
+      "mono": "thin/mono/dock-bottom.svg",
+      "color": "thin/color/dock-bottom.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/dock-bottom.svg",
+      "color": "solid/color/dock-bottom.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "三栏布局",
+    "code": "columns",
+    "action": "两侧分栏向中间靠拢",
+    "mono": "mono/columns.svg",
+    "color": "color/columns.svg",
+    "thin": {
+      "mono": "thin/mono/columns.svg",
+      "color": "thin/color/columns.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/columns.svg",
+      "color": "solid/color/columns.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "上下分栏",
+    "code": "rows",
+    "action": "上下两栏交换位置",
+    "mono": "mono/rows.svg",
+    "color": "color/rows.svg",
+    "thin": {
+      "mono": "thin/mono/rows.svg",
+      "color": "thin/color/rows.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/rows.svg",
+      "color": "solid/color/rows.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "瀑布流",
+    "code": "masonry",
+    "action": "卡片分列落下",
+    "mono": "mono/masonry.svg",
+    "color": "color/masonry.svg",
+    "thin": {
+      "mono": "thin/mono/masonry.svg",
+      "color": "thin/color/masonry.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/masonry.svg",
+      "color": "solid/color/masonry.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "图层",
+    "code": "layers",
+    "action": "三层依次分开",
+    "mono": "mono/layers.svg",
+    "color": "color/layers.svg",
+    "thin": {
+      "mono": "thin/mono/layers.svg",
+      "color": "thin/color/layers.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/layers.svg",
+      "color": "solid/color/layers.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "最大化",
+    "code": "maximize",
+    "action": "内框铺满窗口",
+    "mono": "mono/maximize.svg",
+    "color": "color/maximize.svg",
+    "thin": {
+      "mono": "thin/mono/maximize.svg",
+      "color": "thin/color/maximize.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/maximize.svg",
+      "color": "solid/color/maximize.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "最小化",
+    "code": "minimize",
+    "action": "窗口收至底栏",
+    "mono": "mono/minimize.svg",
+    "color": "color/minimize.svg",
+    "thin": {
+      "mono": "thin/mono/minimize.svg",
+      "color": "thin/color/minimize.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/minimize.svg",
+      "color": "solid/color/minimize.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "放大",
+    "code": "zoom-in",
+    "action": "镜头放大并聚焦",
+    "mono": "mono/zoom-in.svg",
+    "color": "color/zoom-in.svg",
+    "thin": {
+      "mono": "thin/mono/zoom-in.svg",
+      "color": "thin/color/zoom-in.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/zoom-in.svg",
+      "color": "solid/color/zoom-in.svg"
+    }
+  },
+  {
+    "category": "窗口排版",
+    "name": "缩小",
+    "code": "zoom-out",
+    "action": "镜头缩小并聚焦",
+    "mono": "mono/zoom-out.svg",
+    "color": "color/zoom-out.svg",
+    "thin": {
+      "mono": "thin/mono/zoom-out.svg",
+      "color": "thin/color/zoom-out.svg"
+    },
+    "solid": {
+      "mono": "solid/mono/zoom-out.svg",
+      "color": "solid/color/zoom-out.svg"
+    }
   }
 ]

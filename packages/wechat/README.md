@@ -21,6 +21,10 @@ npm install @petsui/wechat
 
 开发请从 PetsUI 仓库根目录执行 npm ci 和 npm run verify。许可信息见 NOTICE.md。
 
+## 0.4.0 图标更新
+
+[查看图标库](https://archyink.github.io/petsUI/#icons) 中的「仅看新增」，浏览本次新增的 168 个图标。共 300 个图标，覆盖 25 个分类。使用 menu-fold 表示收起菜单，menu-unfold 表示展开菜单。
+
 ## AI 辅助开发
 
 [PetsUI Skill](https://archyink.github.io/petsUI/#skill) 可按本地版本查询组件和图标。按需在项目根目录执行 `npx skills add ArchyInk/petsUI --skill petsui -a codex`。安装后可在新对话中输入 `$petsui 用原生小程序组件实现每份克数调整，处理上下限和保存状态。`

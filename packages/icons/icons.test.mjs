@@ -8,7 +8,7 @@ import { iconSvg } from '@petsui/icons/svg'
 import { PetIcon as ComponentIcon } from '@petsui/h5'
 test('H5 reuses the public icons entry and renders accessible icons', () => {
   assert.equal(PetIcon, ComponentIcon)
-  assert.equal(iconList.length, 132)
+  assert.equal(iconList.length, 300)
   assert.match(
     renderToStaticMarkup(
       createElement(PetIcon, { name: 'cat', label: '猫咪' }),

@@ -1,7 +1,7 @@
 {
   "name": "@petsui/wechat",
   "description": "PetsUI · Native WeChat Mini Program components and pet icons",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
