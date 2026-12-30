@@ -10,6 +10,16 @@
 | @petsui/wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
 | @petsui/icons | [独立图标包](packages/icons) | [图标预览](https://archyink.github.io/petsUI/#icons) |
 
+## AI 辅助开发
+
+[PetsUI Skill](skills/petsui/SKILL.md) 可按项目安装的版本查询组件示例、图标和微信原生事件。它是可选开发工具，无需加入应用的 dependencies 或 devDependencies。
+
+```sh
+npx skills add ArchyInk/petsUI --skill petsui -a codex
+```
+
+也可以把 [skills/petsui](skills/petsui) 完整复制到目标项目的 `.agents/skills/petsui/`。在新对话中使用 `$petsui`，或在[文档站生成提示词](https://archyink.github.io/petsUI/#skill)。
+
 ## 安装
 
 按需安装。@petsui/h5 自动安装同版本的 @petsui/icons，@petsui/wechat 自带小程序图标。独立图标包支持 React、纯 SVG 和小程序。

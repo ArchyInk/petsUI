@@ -640,6 +640,29 @@
 .dc-detail {
   max-width: 980px;
 }
+.dc-skill a, .dc-skill-link a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+}
+.dc-skill textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  resize: vertical;
+  font: inherit;
+}
+.dc-skill textarea:focus-visible {
+  outline: 2px solid var(--primary);
+}
+.dc-skill .dc-code pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
 .dc-crumb {
   font-size: 13px;
   margin-bottom: 20px;

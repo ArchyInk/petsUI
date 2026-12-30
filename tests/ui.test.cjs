@@ -2,6 +2,28 @@ const test = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const read = (p) => fs.readFileSync(p, 'utf8')
+const path = require('node:path')
+function lookup(cwd, ...args) {
+  return require('node:child_process').execFileSync(process.execPath,
+    [path.resolve('skills/petsui/scripts/lookup.cjs'), ...args],
+    { cwd, encoding: 'utf8' }).split('\n').slice(1).join('\n').trim()
+}
+test('Skill resolves React examples, WeChat event bindings and icon names', () => {
+  assert.match(lookup('.', 'h5', 'Dialog'), /U\.Dialog/)
+  const stepper = JSON.parse(lookup('.', 'wechat', 'stepper'))
+  assert.equal(stepper.usingComponents['jp-stepper'], '@petsui/wechat/stepper/index')
+  assert.ok(stepper.events.includes('change'))
+  assert.match(lookup('.', 'icons', '猫'), /\bcat\b/)
+})
+test('Skill can list bundled icons in a WeChat-only project', (t) => {
+  const cwd = fs.mkdtempSync(path.join(require('node:os').tmpdir(), 'petsui-skill-'))
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }))
+  const dest = path.join(cwd, 'node_modules/@petsui/wechat')
+  fs.mkdirSync(path.join(dest, 'dist/icon'), { recursive: true })
+  for (const file of ['package.json', 'dist/icon/drawings.js'])
+    fs.copyFileSync('packages/wechat/' + file, path.join(dest, file))
+  assert.ok(lookup(cwd, 'icons', 'cat').split(' ').includes('cat'))
+})
 test('native stepper respects limits and busy buttons suppress presses', () => {
   function component(name) {
     let result

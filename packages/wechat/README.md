@@ -20,3 +20,7 @@ npm install @petsui/wechat
 页面需实现 save 方法。也可以直接将包内 dist/ 目录复制为小程序根目录下的 ui/，改用 /ui/button/index 和 /ui/icon/index 注册。组件支持 theme 和 reduced，图标使用静态图形和原生 WXSS 弹跳动效。
 
 开发请从 PetsUI 仓库根目录执行 npm ci 和 npm run verify。许可信息见 NOTICE.md。
+
+## AI 辅助开发
+
+[PetsUI Skill](https://archyink.github.io/petsUI/#skill) 可按本地版本查询组件和图标。按需在项目根目录执行 `npx skills add ArchyInk/petsUI --skill petsui -a codex`。安装后可在新对话中输入 `$petsui 用原生小程序组件实现每份克数调整，处理上下限和保存状态。`

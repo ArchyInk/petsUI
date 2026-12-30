@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronRight,
   BookOpen,
+  Sparkles,
   LayoutGrid,
   Menu,
   X,
@@ -664,10 +665,41 @@ function Library({ query, group }: { query: string; group: string }) {
     </>
   )
 }
+function SkillGuide({ theme }: { theme: U.ThemeName }) {
+  const [target, setTarget] = React.useState('微信小程序')
+  const [task, setTask] = React.useState('做一个喂食设置页，支持调整每份克数和保存设置')
+  const prompt = `使用 $petsui 为${target}${task.trim() || '实现当前需求'}。\n使用${U.themes[theme].name}主题（${theme}），支持减少动效。\n先查项目已安装版本的组件和事件，再实现交互并验证状态更新。`
+  return (
+    <article className="dc-detail dc-skill">
+      <h1>PetsUI Skill</h1>
+      <p>让 AI 按项目安装的版本查找组件、图标和事件。Skill 只在开发时使用，应用运行时无需加载。</p>
+      <h2>1　安装到项目</h2>
+      <p>在项目根目录运行下面的命令。已有组件库的项目可以直接安装 Skill。新项目先按<a href="#guide">快速上手</a>安装所需的 npm 包。</p>
+      <Code title="Codex · 项目级安装" code="npx skills add ArchyInk/petsUI --skill petsui -a codex" />
+      <p>也可以将<a href="https://github.com/ArchyInk/petsUI/tree/main/skills/petsui">完整技能目录</a>复制到项目的 <code>.agents/skills/petsui/</code>。安装后在新对话中输入 <code>$petsui</code> 调用。</p>
+      <h2>2　生成任务提示词</h2>
+      <p>选择目标平台，填写需求。切换页面顶部的主题，提示词也会同步更新。</p>
+      <div className="dc-options">
+        <Segment items={['微信小程序', 'React H5', '双端']} value={target} change={setTarget} />
+      </div>
+      <label>页面需求
+        <textarea rows={2} value={task} onChange={e => setTask(e.target.value)} />
+      </label>
+      <Code title="复制到 AI 对话" code={prompt} />
+      <h2>3　核对本地接口</h2>
+      <p>在已安装组件包的目录执行对应命令。省略末尾的组件名会列出可查询的示例。小程序结果包含注册路径、属性和事件，H5 返回 React 示例。</p>
+      <Code title="微信小程序" code="node .agents/skills/petsui/scripts/lookup.cjs wechat stepper" />
+      <Code title="React H5" code="node .agents/skills/petsui/scripts/lookup.cjs h5 Dialog" />
+      <Code title="图标" code="node .agents/skills/petsui/scripts/lookup.cjs icons cat" />
+    </article>
+  )
+}
+
 function Guide() {
   return (
     <article className="dc-detail">
       <h1>快速上手</h1>
+      <p className="dc-skill-link"><a href="#skill">使用 PetsUI Skill 辅助开发 →</a></p>
       <p>
         PetsUI 为 React H5 和微信小程序提供统一的组件、主题与动效。H5 使用本地维护的 shadcn/ui
         源码，微信端使用原生自定义组件。
@@ -773,9 +805,10 @@ function App() {
   const search = React.useRef<HTMLInputElement>(null)
   const icons = route === 'icons',
     guide = route === 'guide',
+    skill = route === 'skill',
     item = all.find((a) => a.id === route),
     qa = q.toLowerCase().trim(),
-    overview = !icons && !guide && !item
+    overview = !icons && !guide && !skill && !item
   const filtered = groups
     .map((g) => ({
       ...g,
@@ -814,7 +847,7 @@ function App() {
   }, [])
   React.useEffect(() => {
     document.title =
-      (item?.cn ?? (icons ? '图标库' : guide ? '快速上手' : '组件总览')) +
+      (item?.cn ?? (icons ? '图标库' : guide ? '快速上手' : skill ? 'AI Skill' : '组件总览')) +
       ' · PetsUI'
     document
       .querySelector('.dc-side [aria-current=page]')
@@ -875,7 +908,7 @@ function App() {
             </div>
             <nav>
               <a
-                className={!icons && !guide ? 'active' : ''}
+                className={!icons && !guide && !skill ? 'active' : ''}
                 href="#overview"
                 onClick={reset}
               >
@@ -949,6 +982,10 @@ function App() {
             <a aria-current={guide ? 'page' : undefined} href="#guide">
               <BookOpen />
               快速上手
+            </a>
+            <a aria-current={skill ? 'page' : undefined} href="#skill">
+              <Sparkles />
+              AI Skill
             </a>
             {icons ? (
               <>
@@ -1033,6 +1070,8 @@ function App() {
               </>
             ) : guide ? (
               <Guide />
+            ) : skill ? (
+              <SkillGuide theme={theme} />
             ) : (
               item && <Detail item={item} key={item.id} />
             )}

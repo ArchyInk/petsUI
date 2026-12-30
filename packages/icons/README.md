@@ -42,3 +42,7 @@ React 项目需安装 React 18.3 或 19。使用 @petsui/h5 时可直接从其�
 微信使用同源静态图形和 WXSS 轻弹动效。已安装 @petsui/wechat 时也可注册 @petsui/wechat/icon/index，无需额外安装。
 
 仓库根目录执行 npm ci 和 npm run verify 即可重新生成图标和类型。授权信息见 NOTICE.md。
+
+## AI 辅助开发
+
+[PetsUI Skill](https://archyink.github.io/petsUI/#skill) 可按本地版本查询组件和图标。按需在项目根目录执行 `npx skills add ArchyInk/petsUI --skill petsui -a codex`。安装后可在新对话中输入 `$petsui 查找猫咪图标，展示细线和单色两种用法。`

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PetsUI"
+  short_description: "使用 PetsUI 构建 React H5 与微信小程序页面，统一图标、主题和动效"
+  default_prompt: "使用 $petsui 实现一个支持主题切换的喂食设置页，保持 React H5 和微信小程序交互一致。"
