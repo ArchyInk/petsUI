@@ -22,14 +22,16 @@ import * as U from './index'
 import { boards } from './preview'
 import { info } from './docs-info'
 import { addedIcons } from './icons-040'
-const { examples, native } = JSON.parse(
+type NativeDocs = Record<string, {
+  snippet: string; tag: string; attributes: string[][]; events: string[]
+}>
+const platforms = ['H5', '微信小程序', '抖音小程序']
+const { examples, native, douyin } = JSON.parse(
   document.getElementById('examples')!.textContent!,
 ) as {
   examples: Record<string, string>
-  native: Record<
-    string,
-    { snippet: string; tag: string; attributes: string[][]; events: string[] }
-  >
+  native: NativeDocs
+  douyin: NativeDocs
 }
 const groups = boards.map(([group, items]) => ({
   group,
@@ -94,8 +96,7 @@ function Hero() {
       <div>
         <h1>组件总览</h1>
         <p>
-          为宠物应用设计的 {all.length} 个 H5 组件，{Object.keys(native).length}{' '}
-          个支持微信小程序。
+          H5 提供 {all.length} 个组件，微信和抖音小程序各有 {Object.keys(douyin).length} 个原生组件。
         </p>
         <a href="#guide">
           快速上手 <ArrowRight size={16} />
@@ -433,12 +434,13 @@ function Segment({
     </div>
   )
 }
-function Detail({ item }: { item: Item }) {
+function Detail({ item, filter }: { item: Item; filter: string }) {
   const { id, cn, en, node } = item
   const [key, reload] = React.useState(0),
-    [tab, change] = React.useState('H5')
-  const wx = native[id],
-    isWx = tab !== 'H5',
+    [tab, change] = React.useState(native[id] && filter !== '全部组件' ? filter : 'H5')
+  const isDy = tab === '抖音小程序',
+    api = isDy ? douyin[id] : native[id],
+    isNative = tab !== 'H5',
     idx = all.indexOf(item)
   return (
     <article className="dc-detail">
@@ -470,46 +472,50 @@ function Detail({ item }: { item: Item }) {
       </div>
       <div className="dc-head">
         <h2>使用代码</h2>
-        {wx ? (
-          <Segment items={['H5', '微信小程序']} value={tab} change={change} />
+        {api ? (
+          <Segment items={platforms} value={tab} change={change} />
         ) : (
           <small>仅 H5</small>
         )}
       </div>
-      {isWx && (
-        <p>
-          上方是 H5 交互效果。微信示例取自
-          pages/motion/index，数据和事件使用该页的同名绑定。请在 usingComponents
-          中注册 jp-{wx.tag}，路径为 /ui/{wx.tag}/index。
-        </p>
+      {isNative && (
+        <>
+          <p>上方演示运行在 H5。下方代码取自
+            <a className="dc-link" href={'https://github.com/ArchyInk/petsUI/tree/main/examples/' + (isDy ? 'douyin' : 'wechat') + '/pages/motion'}>{tab}预览页</a>，数据和事件处理函数见同目录的 index.js。
+          </p>
+          <p>{isDy ? '将 @petsui/douyin 的 dist 目录复制到小程序根目录并改名为 ui。' : '在微信开发者工具中构建 npm。'}在页面 JSON 中注册组件。</p>
+          <Code title="页面 JSON" code={JSON.stringify({usingComponents: {
+            ['jp-' + api.tag]: (isDy ? '/ui/' : '@petsui/wechat/') + api.tag + '/index'
+          }}, null, 2)} />
+        </>
       )}
       <Code
-        title={isWx ? 'WXML' : 'React · TSX'}
-        code={isWx ? wx.snippet : examples[id]}
+        title={isDy ? 'TTML' : isNative ? 'WXML' : 'React · TSX'}
+        code={isNative ? api.snippet : examples[id]}
       />
-      <h2>{isWx ? '原生属性' : '常用 API'}</h2>
+      <h2>{isNative ? '原生属性' : '常用 API'}</h2>
       <table>
         <thead>
           <tr>
             <th>属性</th>
-            <th>{isWx ? '类型' : '说明'}</th>
-            {isWx && <th>默认值</th>}
+            <th>{isNative ? '类型' : '说明'}</th>
+            {isNative && <th>默认值</th>}
           </tr>
         </thead>
         <tbody>
-          {(isWx ? wx.attributes : info[id].props).map(([k, v, d]) => (
+          {(isNative ? api.attributes : info[id].props).map(([k, v, d]) => (
             <tr key={k}>
               <td>
                 <code>{k}</code>
               </td>
               <td>{v}</td>
-              {isWx && <td>{d}</td>}
+              {isNative && <td>{d}</td>}
             </tr>
           ))}
         </tbody>
       </table>
-      {isWx && wx.events.length > 0 && (
-        <p>事件　{wx.events.map((e) => 'bind:' + e).join('　')}</p>
+      {isNative && api.events.length > 0 && (
+        <p>事件　{api.events.map((e) => (isDy ? 'bind' : 'bind:') + e).join('　')}</p>
       )}
       <div className="dc-next">
         {idx > 0 && <a href={'#' + all[idx - 1].id}>← {all[idx - 1].cn}</a>}
@@ -556,7 +562,9 @@ function Library({ query, group }: { query: string; group: string }) {
     : ''
   const snippet = isWeb
     ? code.replace('size="' + size + '"', 'size={' + size + '}')
-    : code
+    : platform === '抖音小程序'
+      ? code.replace('size="' + size + '"', 'size="{{' + size + '}}"').replace(/ (mono|animated)(?= )/g, ' $1="{{true}}"')
+      : code
   return (
     <>
       <h1>图标库</h1>
@@ -643,11 +651,11 @@ function Library({ query, group }: { query: string; group: string }) {
               <Segment
                 value={platform}
                 change={setPlatform}
-                items={['H5', '微信小程序']}
+                items={platforms}
               />
               <CopyButton code={snippet} />
               <code>{snippet}</code>
-              {!isWeb && <small>小程序使用静态图形与原生弹跳动效。</small>}
+              {!isWeb && <small>页面注册 jp-icon → {platform === '抖音小程序' ? '/ui/icon/index' : '@petsui/wechat/icon/index'}。小程序使用静态图形与原生弹跳动效。</small>}
             </div>
           </div>
           {iconGroups.map((c) => {
@@ -701,7 +709,7 @@ function SkillGuide({ theme }: { theme: U.ThemeName }) {
       <h2>2　生成任务提示词</h2>
       <p>选择目标平台，填写需求。切换页面顶部的主题，提示词也会同步更新。</p>
       <div className="dc-options">
-        <Segment items={['微信小程序', 'React H5', '双端']} value={target} change={setTarget} />
+        <Segment items={['微信小程序', '抖音小程序', 'React H5', '三端']} value={target} change={setTarget} />
       </div>
       <label>页面需求
         <textarea rows={2} value={task} onChange={e => setTask(e.target.value)} />
@@ -710,6 +718,7 @@ function SkillGuide({ theme }: { theme: U.ThemeName }) {
       <h2>3　核对本地接口</h2>
       <p>在已安装组件包的目录执行对应命令。省略末尾的组件名会列出可查询的示例。小程序结果包含注册路径、属性和事件，H5 返回 React 示例。</p>
       <Code title="微信小程序" code="node .agents/skills/petsui/scripts/lookup.cjs wechat stepper" />
+      <Code title="抖音小程序" code="node .agents/skills/petsui/scripts/lookup.cjs douyin stepper" />
       <Code title="React H5" code="node .agents/skills/petsui/scripts/lookup.cjs h5 Dialog" />
       <Code title="图标" code="node .agents/skills/petsui/scripts/lookup.cjs icons cat" />
     </article>
@@ -722,8 +731,8 @@ function Guide() {
       <h1>快速上手</h1>
       <p className="dc-skill-link"><a href="#skill">使用 PetsUI Skill 辅助开发 →</a></p>
       <p>
-        PetsUI 为 React H5 和微信小程序提供统一的组件、主题与动效。H5 使用本地维护的 shadcn/ui
-        源码，微信端使用原生自定义组件。
+        PetsUI 为 React H5、微信小程序和抖音小程序提供统一的组件、主题与动效。H5 使用本地维护的 shadcn/ui
+        源码，两种小程序都使用原生自定义组件。
       </p>
       <h2>1　H5 接入</h2>
       <Code title="Shell" code="npm install @petsui/h5" />
@@ -771,7 +780,17 @@ export function App() {
           '<jp-icon name="cat" size="32" animated />\n<jp-button theme="honey" paw>签到</jp-button>'
         }
       />
-      <h2>3　独立图标包</h2>
+      <h2>3　抖音小程序接入</h2>
+      <Code title="Shell" code="npm install @petsui/douyin" />
+      <p>先看效果可用抖音开发者工具导入 node_modules/@petsui/douyin/preview。接入已有项目时，将 node_modules/@petsui/douyin/dist 整个复制到 app.json 同级目录并改名为 ui，保留共享样式和图标。</p>
+      <p>在使用组件的页面 JSON 中配置 usingComponents。已有其他组件时请合并注册项。</p>
+      <Code title="页面 JSON" code={JSON.stringify({usingComponents: {
+        'jp-icon': '/ui/icon/index', 'jp-stepper': '/ui/stepper/index'
+      }}, null, 2)} />
+      <Code title="TTML" code={'<jp-icon name="cat" size="{{32}}" animated="{{true}}" />\n<jp-stepper theme="mint" value="{{count}}" bindchange="onCount" />'} />
+      <Code title="页面 JS" code={'Page({\n  data: { count: 1 },\n  onCount(e) {\n    this.setData({ count: e.detail.value })\n  }\n})'} />
+      <p>点击加减按钮后，页面通过 bindchange 接收数量，再用 setData 更新组件的 value。</p>
+      <h2>4　独立图标包</h2>
       <Code title="Shell" code="npm install @petsui/icons" />
       <p>
         PetsUI 的 H5 组件库已包含图标样式。微信小程序可单独注册 @petsui/icons/icon/index。
@@ -789,13 +808,13 @@ export function App() {
         }
       />
       <h2>从源码运行预览</h2>
-      <p>在 PetsUI 仓库根目录执行以下命令。打开 docs/index.html 查看文档，或用微信开发者工具导入仓库根目录，进入 pages/motion/index 查看小程序预览。</p>
+      <p>在 PetsUI 仓库根目录执行以下命令。打开 docs/index.html 查看文档，用微信开发者工具导入仓库根目录，或用抖音开发者工具导入 examples/douyin。两个小程序的预览入口均为 pages/motion/index。</p>
       <Code title="Shell" code={'npm ci\nnpm run build'} />
       <h2>主题与动效</h2>
       <p>
         点击顶部调色板试用主题。H5 的 ThemeProvider 使用 motion={'{false}'}{' '}
         减少动效，小程序可设置 reduced。图标动画在 H5 播放原始
-        SVG，在微信端使用统一的轻弹动效。
+        SVG，在小程序端使用统一的轻弹动效。
       </p>
       {Object.entries(U.themes).map(([key, t]) => (
         <div className="dc-theme" key={key}>
@@ -836,7 +855,7 @@ function App() {
       items: g.items.filter(
         (i) =>
           (i.id + i.en + i.cn).toLowerCase().includes(qa) &&
-          (filter === '全部组件' || native[i.id]),
+          (filter === '全部组件' || (filter === '抖音小程序' ? douyin : native)[i.id]),
       ),
     }))
     .filter((g) => g.items.length)
@@ -1063,7 +1082,7 @@ function App() {
                     <small>{filtered.flatMap((g) => g.items).length}</small>
                   </h2>
                   <Segment
-                    items={['全部组件', '微信小程序']}
+                    items={['全部组件', '微信小程序', '抖音小程序']}
                     value={filter}
                     change={choose}
                   />
@@ -1094,7 +1113,7 @@ function App() {
             ) : skill ? (
               <SkillGuide theme={theme} />
             ) : (
-              item && <Detail item={item} key={item.id} />
+              item && <Detail filter={filter} item={item} key={item.id} />
             )}
           </main>
         </div>

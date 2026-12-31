@@ -11,13 +11,17 @@
 | @petsui/wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
 | @petsui/icons | [独立图标包](packages/icons) | [图标预览](https://archyink.github.io/petsUI/#icons) |
 
-## 0.4.3 图标更新
+## 0.4.3 抖音小程序
 
-[查看图标库](https://archyink.github.io/petsUI/#icons) 中的「仅看新增」，浏览本次新增的 168 个图标。共 300 个图标，覆盖 25 个分类。使用 menu-fold 表示收起菜单，menu-unfold 表示展开菜单。
+[快速上手](https://archyink.github.io/petsUI/#guide) 包含抖音项目导入、页面 JSON、TTML 和状态回写示例。在组件总览选择「抖音小程序」可查阅 24 个组件的原生用法。
+
+## 0.4.0 图标更新
+
+[查看图标库](https://archyink.github.io/petsUI/#icons) 中的「仅看新增」，浏览该版本新增的 168 个图标。共 300 个图标，覆盖 25 个分类。使用 menu-fold 表示收起菜单，menu-unfold 表示展开菜单。
 
 ## AI 辅助开发
 
-[PetsUI Skill](skills/petsui/SKILL.md) 可按项目安装的版本查询组件示例、图标和微信原生事件。它是可选开发工具，无需加入应用的 dependencies 或 devDependencies。
+[PetsUI Skill](skills/petsui/SKILL.md) 可按项目安装的版本查询组件示例、图标和微信、抖音原生事件。它是可选开发工具，无需加入应用的 dependencies 或 devDependencies。
 
 ```sh
 npx skills add ArchyInk/petsUI --skill petsui -a codex
@@ -46,11 +50,11 @@ npm install ./petsui-wechat-0.4.3.tgz
 
 ## 直接体验
 
-下载或克隆后，双击 [docs/index.html](docs/index.html) 查看 69 个 H5 示例，筛选「微信小程序」可以查看 24 个原生组件的注册路径、事件、属性和 WXML。打开 [docs/paw-preview.html](docs/paw-preview.html) 查看应用与动效。两个文件均可离线使用，请放在相同目录。
+下载或克隆后，双击 [docs/index.html](docs/index.html) 查看 69 个 H5 示例，筛选「微信小程序」或「抖音小程序」可查看注册路径、事件、属性和对应的 WXML 或 TTML。打开 [docs/paw-preview.html](docs/paw-preview.html) 查看应用与动效。两个文件均可离线使用，请放在相同目录。
 
 使用抖音开发者工具导入 examples/douyin 或 @petsui/douyin 包内的 preview 目录。组件在页面 JSON 中注册，详见[抖音使用说明](packages/douyin/README.md)。
 
-使用微信开发者工具导入仓库根目录，配置文件指向 examples/wechat/，首页为 pages/motion/index。预览使用游客模式，无需商城后端。H5 播放原始 SVG 动画，小程序用同源静态图形和 WXSS 轻弹效果。
+使用微信开发者工具导入仓库根目录，配置文件指向 examples/wechat/，首页为 pages/motion/index。预览使用游客模式，无需商城后端。H5 播放原始 SVG 动画，小程序用同源静态图形和 WXSS 或 TTSS 轻弹效果。
 
 ## 开发
 

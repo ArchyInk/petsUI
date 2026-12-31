@@ -73,8 +73,9 @@ function examples() {
     }
   return examples
 }
-function native() {
-  const demo = read('../../examples/wechat/pages/motion/index.wxml')
+function native(platform) {
+  const base = '../../examples/' + platform
+  const demo = read(base + '/pages/motion/index.' + (platform === 'douyin' ? 'ttml' : 'wxml'))
   const result = {}
   for (const [tag, component] of Object.entries(
     require('../../design/controls.json').components,
@@ -83,14 +84,14 @@ function native() {
       { FloatingInput: 'Input', PawSpinner: 'Spinner', ActivityChart: 'Chart' }[
         component
       ] || component
-    const src = read('../wechat/native/' + tag + '/index.js')
+    const src = read(base + '/ui/' + tag + '/index.js')
     let def
     new Function('Component', 'require', src)(
       (c) => {
         def = c
       },
       require('node:module').createRequire(
-        require.resolve('../wechat/native/' + tag + '/index.js'),
+        require.resolve(base + '/ui/' + tag + '/index.js'),
       ),
     )
     const attributes = Object.entries(def.properties).map(([k, v]) => [
@@ -126,7 +127,7 @@ function native() {
 }
 module.exports = (css, notices) => {
   css += '\n' + read('kit/docs.css')
-  const data = { examples: examples(), native: native() }
+  const data = { examples: examples(), native: native('wechat'), douyin: native('douyin') }
   const js = buildSync({
     entryPoints: ['kit/docs.tsx'],
     bundle: true,

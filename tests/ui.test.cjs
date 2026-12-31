@@ -15,6 +15,21 @@ test('Skill resolves React examples, WeChat event bindings and icon names', () =
   assert.ok(stepper.events.includes('change'))
   assert.match(lookup('.', 'icons', '猫'), /\bcat\b/)
 })
+test('Douyin docs use page registrations, actual TTML snippets and native bindings', () => {
+  const demo = read('examples/douyin/pages/motion/index.ttml')
+  const { usingComponents } = require('../examples/douyin/pages/motion/index.json')
+  const { douyin } = JSON.parse(read('docs/index.html').match(/id="examples">([\s\S]*?)<\/script>/)[1])
+  assert.equal(Object.keys(douyin).length, Object.keys(usingComponents).length)
+  for (const { tag, snippet } of Object.values(douyin)) {
+    assert.equal(usingComponents['jp-' + tag], '/ui/' + tag + '/index')
+    assert.ok(demo.includes(snippet), tag)
+    assert.doesNotMatch(snippet, /bind:|wx:/)
+  }
+  const stepper = JSON.parse(lookup('.', 'douyin', 'stepper'))
+  assert.equal(stepper.usingComponents['jp-stepper'], '/ui/stepper/index')
+  assert.match(stepper.snippet, /bindchange="count"/)
+  assert.ok(stepper.events.includes('change'))
+})
 test('Skill can list bundled icons in a WeChat-only project', (t) => {
   const cwd = fs.mkdtempSync(path.join(require('node:os').tmpdir(), 'petsui-skill-'))
   t.after(() => fs.rmSync(cwd, { recursive: true, force: true }))
