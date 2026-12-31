@@ -59,6 +59,12 @@ npm run packages
 
 verify 会构建两端并检查主题、组件映射、图标、事件与文档示例类型。packages 在检查通过后生成三个独立的 tgz 包。npm 发布只针对工作区包，根目录不会发布。可分别使用 npm publish 加对应 tgz 文件名和 --access public。
 
+## 手动发布到 npm
+
+先在每个包的 npm Settings → Trusted Publisher 中选择 GitHub Actions，填入 `ArchyInk`、`petsUI`、`publish.yml`，留空 Environment，允许直接执行 `npm publish`。详见 [npm 可信发布](https://docs.npmjs.com/trusted-publishers/)。
+
+更新目标包的版本与锁文件并合入 main 后，打开 [Publish PetsUI to npm](https://github.com/ArchyInk/petsUI/actions/workflows/publish.yml)，点 Run workflow，选择 main 和一个包。普通推送不会发版。工作流先构建、测试和打包，再通过 OIDC 发布，无需保存 npm 令牌。如果 H5 引用了新版图标，请先发布 icons。
+
 ## 维护
 
 - [design/controls.json](design/controls.json) 管理组件映射、主题、尺寸和演示步骤。[design/motion.json](design/motion.json) 管理动效参数。
