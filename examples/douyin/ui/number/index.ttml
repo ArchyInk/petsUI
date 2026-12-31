@@ -1,0 +1,1 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} frame" style="min-width:{{digits*0.65}}em"><view tt:for="{{[value]}}" tt:key="*this" class="jp-fx digit">{{item}}</view></view>

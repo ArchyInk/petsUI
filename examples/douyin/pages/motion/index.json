@@ -1,0 +1,30 @@
+{
+  "navigationBarTitleText": "PetsUI · 组件与动效",
+  "disableScroll": false,
+  "usingComponents": {
+    "jp-icon": "/ui/icon/index",
+    "jp-input": "/ui/input/index",
+    "jp-button": "/ui/button/index",
+    "jp-badge": "/ui/badge/index",
+    "jp-card": "/ui/card/index",
+    "jp-empty": "/ui/empty/index",
+    "jp-skeleton": "/ui/skeleton/index",
+    "jp-stepper": "/ui/stepper/index",
+    "jp-switch": "/ui/switch/index",
+    "jp-checkbox": "/ui/checkbox/index",
+    "jp-toggle": "/ui/toggle/index",
+    "jp-tabs": "/ui/tabs/index",
+    "jp-radio-group": "/ui/radio-group/index",
+    "jp-number": "/ui/number/index",
+    "jp-progress": "/ui/progress/index",
+    "jp-spinner": "/ui/spinner/index",
+    "jp-avatar": "/ui/avatar/index",
+    "jp-slider": "/ui/slider/index",
+    "jp-chart": "/ui/chart/index",
+    "jp-collapsible": "/ui/collapsible/index",
+    "jp-input-otp": "/ui/input-otp/index",
+    "jp-dialog": "/ui/dialog/index",
+    "jp-drawer": "/ui/drawer/index",
+    "jp-toast": "/ui/toast/index"
+  }
+}

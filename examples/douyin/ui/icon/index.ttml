@@ -1,0 +1,1 @@
+<image src="{{src}}" mode="aspectFit" aria-hidden="{{!label}}" aria-label="{{label}}" style="width:{{size*2}}rpx;height:{{size*2}}rpx" class="pet {{animated && !reduced ? 'bounce':''}}"/>

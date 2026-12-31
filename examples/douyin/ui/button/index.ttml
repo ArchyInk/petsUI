@@ -1,0 +1,8 @@
+<button class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} btn {{variant}} {{disabled||loading?'is-disabled':''}} {{success&&!loading?'success':''}} {{loading?'loading':''}}"
+ disabled="{{disabled || loading}}" aria-busy="{{loading}}" hover-class="{{disabled || loading || reduced?'none':'pressed'}}" hover-start-time="0" hover-stay-time="70" bindtap="press">
+ <view tt:for="{{waves}}" tt:key="id" class="jp-fx ripple" style="left:{{item.x}}px;top:{{item.y}}px;width:{{item.size}}px;height:{{item.size}}px"></view>
+ <view tt:if="{{loading}}" class="jp-fx loader"><view class="jp-fx bead"></view><view class="jp-fx bead middle"></view><view class="jp-fx bead last"></view></view>
+ <view tt:elif="{{success}}" class="jp-fx check"><view class="jp-fx tick"></view></view>
+ <view tt:elif="{{paw}}" class="jp-fx paw"></view>
+ <view class="jp-fx caption"><slot/></view>
+</button>

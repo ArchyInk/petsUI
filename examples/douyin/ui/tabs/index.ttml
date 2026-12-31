@@ -1,0 +1,4 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} wrap {{disabled?'muted':''}}" aria-disabled="{{disabled}}" aria-role="tablist" tt:if="{{items.length}}"><view class="jp-fx bar">
+ <view tt:if="{{value>=0 && value<items.length}}" class="jp-fx pill" style="width:{{100/items.length}}%;transform:translateX({{value*100}}%)"></view>
+ <view tt:for="{{options}}" tt:key="id" class="jp-fx tab {{value===index?'active':''}}" bindtap="select" data-index="{{index}}" aria-role="tab" aria-selected="{{value===index}}"><view class="jp-fx tab-name">{{item.label}}</view><view tt:if="{{index===value}}" class="jp-fx accent"></view></view>
+</view></view>

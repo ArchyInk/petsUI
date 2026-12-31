@@ -1,16 +1,17 @@
 # PetsUI
 
-[在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载三个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.0)
+[在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载四个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.3)
 
-一个 npm workspaces 仓库，包含 React H5、原生微信小程序、共享设计资源、组件文档和可交互预览。两端共用 5 套主题、演示时间线和 300 个图标的 1800 份 SVG 原稿。仓库根包是私有工作区，三个 npm 包可分别安装。
+一个 npm workspaces 仓库，包含 React H5、原生微信和抖音小程序、共享设计资源、组件文档和可交互预览。三端共用 5 套主题、演示时间线和 300 个图标的 1800 份 SVG 原稿。仓库根包是私有工作区，四个 npm 包可分别安装。
 
 | npm 包 | 源码 | 预览 |
 | --- | --- | --- |
 | @petsui/h5 | [React H5](packages/h5) | [H5 离线预览](docs/paw-preview.html) |
+| @petsui/douyin | [抖音原生](packages/douyin) | [抖音开发者工具示例](examples/douyin) |
 | @petsui/wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
 | @petsui/icons | [独立图标包](packages/icons) | [图标预览](https://archyink.github.io/petsUI/#icons) |
 
-## 0.4.0 图标更新
+## 0.4.3 图标更新
 
 [查看图标库](https://archyink.github.io/petsUI/#icons) 中的「仅看新增」，浏览本次新增的 168 个图标。共 300 个图标，覆盖 25 个分类。使用 menu-fold 表示收起菜单，menu-unfold 表示展开菜单。
 
@@ -31,19 +32,23 @@ npx skills add ArchyInk/petsUI --skill petsui -a codex
 ```sh
 npm install @petsui/h5 react react-dom
 npm install @petsui/wechat
+npm install @petsui/douyin
 npm install @petsui/icons
 ```
 
-也可从 [GitHub Release](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.0) 下载离线包。H5 项目应同时安装图标包和 H5 包。
+也可从 [GitHub Release](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.3) 下载离线包。H5 项目应同时安装图标包和 H5 包。
 
 ```sh
-npm install ./petsui-icons-0.4.0.tgz ./petsui-h5-0.4.0.tgz
-npm install ./petsui-wechat-0.4.0.tgz
+npm install ./petsui-icons-0.4.3.tgz ./petsui-h5-0.4.3.tgz
+npm install ./petsui-douyin-0.4.3.tgz
+npm install ./petsui-wechat-0.4.3.tgz
 ```
 
 ## 直接体验
 
 下载或克隆后，双击 [docs/index.html](docs/index.html) 查看 69 个 H5 示例，筛选「微信小程序」可以查看 24 个原生组件的注册路径、事件、属性和 WXML。打开 [docs/paw-preview.html](docs/paw-preview.html) 查看应用与动效。两个文件均可离线使用，请放在相同目录。
+
+使用抖音开发者工具导入 examples/douyin 或 @petsui/douyin 包内的 preview 目录。组件在页面 JSON 中注册，详见[抖音使用说明](packages/douyin/README.md)。
 
 使用微信开发者工具导入仓库根目录，配置文件指向 examples/wechat/，首页为 pages/motion/index。预览使用游客模式，无需商城后端。H5 播放原始 SVG 动画，小程序用同源静态图形和 WXSS 轻弹效果。
 
@@ -57,15 +62,15 @@ npm run verify
 npm run packages
 ```
 
-verify 会构建两端并检查主题、组件映射、图标、事件与文档示例类型。packages 在检查通过后生成三个独立的 tgz 包。npm 发布只针对工作区包，根目录不会发布。可分别使用 npm publish 加对应 tgz 文件名和 --access public。
+verify 会构建三端并检查主题、组件映射、图标、事件与文档示例类型。packages 在检查通过后生成四个独立的 tgz 包。npm 发布只针对工作区包，根目录不会发布。可分别使用 npm publish 加对应 tgz 文件名和 --access public。
 
 ## 手动发布到 npm
 
 先在每个包的 npm Settings → Trusted Publisher 中选择 GitHub Actions，填入 `ArchyInk`、`petsUI`、`publish.yml`，留空 Environment，允许直接执行 `npm publish`。详见 [npm 可信发布](https://docs.npmjs.com/trusted-publishers/)。
 
-在准备版本时执行 `npm run version:sync -- 0.4.2`（换成目标版本），一次更新根版本、三个工作区、锁文件和 H5 的图标依赖。提交到 main 后，在 [Publish PetsUI to npm](https://github.com/ArchyInk/petsUI/actions/workflows/publish.yml) 点击 Run workflow 即可一次发布全部三个包。普通推送不会发布。
+在准备版本时执行 `npm run version:sync -- 0.4.3`（换成目标版本），一次更新根版本、四个工作区、锁文件和 H5 的图标依赖。提交到 main 后，在 [Publish PetsUI to npm](https://github.com/ArchyInk/petsUI/actions/workflows/publish.yml) 点击 Run workflow 即可一次发布全部四个包。普通推送不会发布。
 
-版本不一致会中止构建。npm 按 icons、h5、wechat 顺序发布。若中途失败，请在原任务重跑失败的作业以复用同一批构建产物。脚本会跳过完整性一致的版本，遇到同版本不同内容则停止。三个包校验通过后，自动创建同版本的 GitHub Release。
+版本不一致会中止构建。npm 按 icons、h5、wechat、douyin 顺序发布。若中途失败，请在原任务重跑失败的作业以复用同一批构建产物。脚本会跳过完整性一致的版本，遇到同版本不同内容则停止。四个包校验通过后，自动创建同版本的 GitHub Release。
 
 ## 维护
 

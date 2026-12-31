@@ -1,0 +1,9 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} {{disabled?'muted':''}}">
+ <view class="jp-fx box {{!disabled&&focused?'focus':''}} {{error?'invalid':''}}">
+  <view class="jp-fx floating {{!disabled&&focused||value?'raised':''}}">{{label}}</view>
+  <input class="jp-fx typing" aria-label="{{label}}" value="{{value}}" disabled="{{disabled}}" maxlength="{{maxlength}}" catchfocus="focus" catchblur="blur" bindinput="edit" catchconfirm="confirm"/>
+  <view tt:if="{{value&&!disabled}}" class="jp-fx clear" catchtap="clear" aria-role="button" aria-label="清空">×</view>
+  <view class="jp-fx underline"></view>
+ </view>
+ <view tt:if="{{error}}" class="jp-fx error" aria-role="alert">{{error}}</view>
+</view>

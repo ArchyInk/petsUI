@@ -1,0 +1,9 @@
+{
+  "pages": [
+    "pages/motion/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "PetsUI",
+    "navigationBarBackgroundColor": "#fffefa"
+  }
+}

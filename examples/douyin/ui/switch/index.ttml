@@ -1,0 +1,6 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} hit {{disabled?'muted':''}}" aria-role="switch" aria-checked="{{checked}}" aria-disabled="{{disabled}}" aria-label="{{label}}" bindtap="flip" hover-class="{{disabled||reduced?'none':'held'}}" hover-start-time="0" hover-stay-time="65">
+ <view class="jp-fx rail {{checked?'on':''}}">
+  <view class="jp-fx yes"></view><view class="jp-fx no"></view>
+  <view class="jp-fx traveller"><view class="jp-fx knob"><view class="jp-fx dimple"></view></view></view>
+ </view>
+</view>

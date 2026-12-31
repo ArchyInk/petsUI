@@ -1,0 +1,11 @@
+.layer{position:fixed;left:0;right:0;top:0;bottom:0;z-index:500;display:flex;justify-content:center;align-items:center}
+.mask{position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(29,19,15,.4);animation:shade .2s ease-out}
+.panel{display:flex;flex-direction:column;max-height:90vh;position:relative;width:620rpx;max-width:92vw;box-sizing:border-box;background:var(--jp-surface);border-radius:40rpx;padding:40rpx;animation:appear var(--ui-dialog-time) var(--jp-ease)}
+.title{font-size:36rpx;font-weight:700}.body{min-height:0;overflow-y:auto;word-break:break-all;margin:26rpx 0 40rpx;line-height:1.65}.actions{flex-shrink:0;display:flex;gap:18rpx}
+.actions .action{flex:1;min-width:0;width:0!important;margin:0!important;padding:0!important;font-size:28rpx;line-height:84rpx;border-radius:24rpx}
+.actions .action::after{border:0}.cancel{background:var(--jp-soft);color:var(--jp-ink)}.confirm{background:var(--jp-brand);color:var(--jp-onPrimary)}
+.drawer{align-items:flex-end}.drawer .panel{width:100%;max-width:none;border-radius:40rpx 40rpx 0 0;padding-bottom:calc(40rpx + env(safe-area-inset-bottom));animation:slide .33s var(--jp-ease)}
+.hide .mask{animation:shade .18s ease-in reverse forwards}.hide .panel{animation:appear .18s ease-in reverse forwards}.drawer.hide .panel{animation:slide .18s ease-in reverse forwards}
+@keyframes shade{from{opacity:0}to{opacity:1}}
+@keyframes appear{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}
+@keyframes slide{from{transform:translateY(100%)}to{transform:translateY(0)}}

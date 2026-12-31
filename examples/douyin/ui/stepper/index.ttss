@@ -1,0 +1,14 @@
+@import "../theme.ttss";
+.count{padding:6rpx;display:inline-flex;align-items:center;background:var(--jp-soft);border-radius:44rpx;font-weight:600}
+.window{overflow:hidden;min-width:108rpx;text-align:center;font-variant-numeric:tabular-nums}
+.digit{animation:jp-digit var(--ui-roll-time) cubic-bezier(.22,.68,.35,1)}
+.digit.up{animation-name:digit-up}
+@keyframes digit-up{from{opacity:0;transform:translateY(.46em)}to{opacity:1;transform:translateY(0)}}
+.count .key{min-width:0;height:var(--ui-step);background:var(--jp-surface);border:0;color:var(--jp-ink);width:var(--ui-step)!important;max-width:var(--ui-step);flex:0 0 var(--ui-step);box-sizing:border-box;line-height:var(--ui-step);font-size:34rpx;margin:0!important;padding:0!important;border-radius:50%;transition:opacity .2s,background-color .2s,transform .23s var(--jp-spring)}
+.count .key.plus{background:var(--jp-brand);color:var(--jp-onPrimary)}
+.key::after{border:0}
+.key.is-disabled{opacity:.35}
+.count .key.down{background:var(--jp-honey);transform:scale(.9)}
+.symbol{transition:transform .3s var(--jp-spring)}
+.plus.down .symbol{transform:rotate(90deg)}
+.minus.down .symbol{transform:scaleX(.6)}

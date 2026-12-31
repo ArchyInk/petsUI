@@ -1,0 +1,36 @@
+{
+  "name": "@petsui/douyin",
+  "description": "PetsUI · Native Douyin Mini Program components and pet icons",
+  "version": "0.4.3",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArchyInk/petsUI.git",
+    "directory": "packages/douyin"
+  },
+  "bugs": {
+    "url": "https://github.com/ArchyInk/petsUI/issues"
+  },
+  "homepage": "https://archyink.github.io/petsUI/",
+  "keywords": [
+    "petsui",
+    "ui",
+    "pet-icons",
+    "miniprogram"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "prepack": "node ../../scripts/check.cjs"
+  },
+  "miniprogram": "dist",
+  "files": [
+    "dist",
+    "docs",
+    "preview",
+    "NOTICE.md",
+    "LICENSE.shadcn.md"
+  ]
+}

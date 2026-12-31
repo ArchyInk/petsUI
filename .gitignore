@@ -12,3 +12,7 @@ packages/h5/components.js
 packages/wechat/dist/
 packages/icons/dist/
 packages/icons/miniprogram/
+
+packages/douyin/dist/
+packages/douyin/preview/
+examples/douyin/__MACOSX/

@@ -12,7 +12,7 @@ function sync(obj, key, label) {
 sync(manifest, 'version', 'root')
 sync(lock, 'version', 'lock')
 sync(lock.packages[''], 'version', 'lock root')
-for (const name of ['icons', 'h5', 'wechat']) {
+for (const name of ['icons', 'h5', 'wechat', 'douyin']) {
   const dir = 'packages/' + name
   const file = dir + '/package.json'
   const pkg = require('../' + file)

@@ -1,0 +1,71 @@
+<template name="photo"><view class="photo {{size}}"><image tt:if="{{cover}}" src="{{cover}}" class="cover-img" mode="aspectFill"/><image tt:else src="/ui/assets/cat.svg" class="img p{{pic}}" /></view></template>
+<template name="modes">
+  <view class="delivery-picker">
+    <view class="delivery-track">
+      <view class="delivery-indicator" style="transform:translateX({{mode*100}}%);"></view>
+      <view tt:for="{{modes}}" tt:key="*this" data-i="{{index}}" bindtap="mode"
+        class="delivery-choice {{index===mode?'delivery-active':''}}"
+        aria-role="button" aria-label="{{item}}{{index===mode?'，已选中':''}}">
+        <image mode="aspectFit" class="delivery-icon" src="/ui/assets/{{index===0?'dog':index===1?'cat':'paw'}}.svg"/>
+        <text>{{item}}</text>
+      </view>
+    </view>
+  </view>
+</template>
+<template name="cartIcon">
+  <view bindtap="cart" class="center">
+    <view class="nav-symbol cart-target {{pulse?'cart-pulse':''}}">
+      <image src="/ui/assets/paw.svg" class="nav-icon" mode="aspectFit"/>
+      <text tt:if="{{count>pending}}" class="nav-count">{{count-pending>99?'99+':count-pending}}</text>
+    </view>
+    购物车
+  </view>
+</template>
+<template name="flights">
+  <view tt:for="{{flights}}" tt:key="id" class="cart-flight" aria-hidden="true"
+    style="left:{{item.x}}px;top:{{item.y}}px;transform:translate({{item.dx}}px,{{item.dy}}px)">
+    <view class="flight-arc"><template is="photo" data="{{pic:item.pic,cover:item.cover,size:'flight-photo'}}"/></view>
+  </view>
+</template>
+<template name="totals"><view class="summary"><view class="flex">商品总额<text>¥{{q.gross}}</text></view><view class="flex">会员优惠<text>− ¥{{q.discount}}</text></view><view class="flex" tt:if="{{q.promotion>0}}">全店满减<text>− ¥{{q.promotion}}</text></view><view class="flex" tt:if="{{q.voucher>0}}">优惠券<text>− ¥{{q.voucher}}</text></view><view class="flex">配送费<text>¥{{q.shipping}}</text></view></view></template>
+<template name="lines"><view tt:for="{{rows}}" tt:key="key" class="row product"><template is="photo" data="{{pic:item.pic,cover:item.cover,size:'small'}}"/><view class="grow"><text class="bold">{{item.name}}</text><view class="sub">{{item.spec}} × {{item.n}}</view></view><text>¥{{item.amount}}</text></view></template>
+
+<template name="jp-stepper">
+  <jp-stepper value="{{n}}" min="{{min}}" max="{{max}}" data-key="{{key}}" bindchange="changeCount"/>
+</template>
+<template name="jp-empty">
+  <jp-empty title="{{title}}" hint="{{hint}}"><view class="jp-empty">
+  <button tt:if="{{action}}" class="yellow" size="mini" bindtap="emptyAction">{{action}}</button></view></jp-empty>
+</template>
+<template name="jp-cart-bar">
+  <view class="jp-bar jp-with-nav">
+    <jp-checkbox checked="{{allChecked}}" label="全选" bindchange="check"><text style="margin-left:10rpx;white-space:nowrap">全选</text></jp-checkbox>
+    <block tt:if="{{managing}}">
+      <button class="jp-secondary" disabled="{{!bill.count}}" bindtap="bulk" data-action="star">移入收藏</button>
+      <button class="jp-danger" disabled="{{!bill.count}}" bindtap="bulk" data-action="remove">删除 ({{bill.count}})</button>
+    </block>
+    <block tt:else>
+      <view class="jp-price"><view>合计 <text>¥{{bill.total}}</text></view><view class="muted" tt:if="{{bill.saved>0}}">已省 ¥{{bill.saved}}</view></view>
+      <button class="yellow" disabled="{{!bill.count}}" bindtap="checkout">结算 ({{bill.count}})</button>
+    </block>
+  </view>
+</template>
+
+<template name="jp-reorder">
+  <block tt:if="{{reviewRows.length}}">
+    <view class="sheet-mask" bindtap="closeReview"></view>
+    <view class="sheet">
+      <view class="flex"><text class="title">核对复购商品</text><text bindtap="closeReview">关闭</text></view>
+      <view class="sub">按当前价格加购，可跳过暂时缺货的商品。</view>
+      <view class="row product" tt:for="{{reviewRows}}" tt:key="key">
+        <view class="grow"><view class="bold">{{item.name}}</view><view class="sub">{{item.spec}} · 上次 {{item.original}} 件</view>
+          <text>¥{{item.unit}}</text><text class="warn" tt:if="{{item.changed}}">　上次 ¥{{item.was}}</text>
+        </view>
+        <template tt:if="{{item.max}}" is="jp-stepper" data="{{key:item.key,n:item.n,min:0,max:item.max}}"/>
+        <text tt:else class="warn">{{item.reason}}</text>
+      </view>
+      <view class="flex gap"><view>已选 {{reviewCount}} 件<view class="bold">商品 ¥{{reviewSum}}</view></view>
+        <button class="yellow" disabled="{{!reviewCount}}" bindtap="commitReview">加入购物车</button></view>
+    </view>
+  </block>
+</template>

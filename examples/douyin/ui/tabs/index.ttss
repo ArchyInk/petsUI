@@ -1,0 +1,13 @@
+@import "../theme.ttss";
+.wrap{padding:8rpx;background:var(--jp-soft);border-radius:30rpx}
+.bar{display:flex;position:relative}
+.pill{position:absolute;left:0;top:0;height:100%;background:var(--jp-brand);border-radius:24rpx;transition:transform var(--ui-tab-time) var(--jp-spring)}
+.muted{opacity:.5}
+.tab-name{overflow:hidden;text-overflow:ellipsis}
+.tab{min-width:0;flex:1;text-align:center;line-height:76rpx;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:26rpx}
+.active{color:var(--jp-onPrimary);font-weight:600}
+
+.active .tab-name{animation:tab-land .34s var(--jp-ease)}
+.accent{height:5rpx;position:absolute;width:34rpx;border-radius:4rpx;bottom:7rpx;left:50%;margin-left:-17rpx;background:#503317;animation:accent-in .3s .12s ease-out backwards}
+@keyframes accent-in{from{transform:scaleX(.1);opacity:0}to{transform:scaleX(1);opacity:1}}
+@keyframes tab-land{from{transform:translateY(5rpx)}60%{transform:translateY(-3rpx)}to{transform:translateY(0)}}

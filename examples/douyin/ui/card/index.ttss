@@ -1,0 +1,4 @@
+@import "../theme.ttss";
+.card{padding:26rpx;background:var(--jp-surface);border:1rpx solid var(--jp-line);border-radius:var(--jp-radius);box-shadow:0 8rpx 32rpx rgba(88,55,25,.04)}
+
+.card{transition:transform .23s var(--jp-spring),box-shadow .23s}.card.jp-down{transform:scale(.98);box-shadow:0 3rpx 10rpx rgba(88,55,25,.08)}

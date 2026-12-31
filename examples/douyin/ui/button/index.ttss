@@ -1,0 +1,27 @@
+@import "../theme.ttss";
+.btn{box-sizing:border-box;min-width:0;margin:0!important;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:12rpx;width:100%!important;max-width:100%;min-height:var(--ui-control);line-height:1.35;padding:16rpx 24rpx!important;border-radius:var(--ui-corner);background:var(--jp-brand);font-weight:600;white-space:normal;transition:transform .32s var(--jp-spring),box-shadow .18s,background-color .26s,color .2s}
+.caption{min-width:0;word-break:break-all}
+.btn::after{border:0}
+.btn.default{color:var(--jp-onPrimary);box-shadow:0 5rpx 0 rgba(95,54,14,.16)}
+.btn.secondary{background:var(--jp-soft)}
+.btn.outline{border:2rpx solid var(--jp-line);background:var(--jp-surface)}
+.btn.destructive{background:var(--jp-alert);color:white}
+.btn.ghost{background:transparent}
+.btn.is-disabled{opacity:.58;color:var(--jp-ink);background:var(--jp-soft);box-shadow:none}
+.btn.pressed{transform:translateY(3rpx) scale(.955);box-shadow:none;transition-duration:.085s}
+.caption,.paw,.loader,.check{position:relative}
+.paw{width:36rpx;height:36rpx;background:var(--jp-paw) center/contain no-repeat;transition:transform .35s var(--jp-spring)}
+.pressed .paw{transform:rotate(-24deg) scale(1.19)}
+.ripple{position:absolute;pointer-events:none;border-radius:50%;background:rgba(255,255,255,.66);opacity:0;animation:splash var(--ui-ripple-time) ease-out}
+.secondary .ripple,.outline .ripple,.ghost .ripple{background:var(--jp-brand)}
+.btn.loading{opacity:1;color:var(--jp-ink);background:var(--jp-honey)}
+.loader{display:flex;align-items:center;gap:6rpx}
+.bead{width:9rpx;height:9rpx;border-radius:50%;background:currentColor;animation:hop .84s ease-in-out infinite}
+.middle{animation-delay:.1s}.last{animation-delay:.2s}
+.btn.success{color:var(--jp-positive);background:var(--jp-positiveBg);box-shadow:none}
+.check{width:38rpx;height:38rpx;border-radius:50%;background:var(--jp-positive);animation:jp-stamp .38s var(--jp-ease)}
+.tick{width:18rpx;height:9rpx;border:solid white;border-width:0 0 4rpx 4rpx;transform:rotate(-45deg);margin:10rpx auto;animation:ink .28s ease-out}
+.success .caption{animation:jp-digit .27s ease-out}
+@keyframes splash{from{opacity:1;transform:scale(0)}to{opacity:0;transform:scale(1)}}
+@keyframes hop{0%,65%,100%{transform:translateY(0);opacity:.55}30%{transform:translateY(-10rpx);opacity:1}}
+@keyframes ink{from{opacity:0;transform:rotate(-45deg) scaleX(0)}to{opacity:1;transform:rotate(-45deg) scaleX(1)}}

@@ -1,0 +1,12 @@
+@import "../theme.ttss";
+.badge{display:inline-flex;align-items:center;font-weight:600;font-size:24rpx;padding:6rpx 16rpx;border-radius:40rpx;background:var(--jp-soft)}
+.dot{background:currentColor;width:10rpx;height:10rpx;border-radius:50%;margin-right:8rpx}
+.positive{background:var(--jp-positiveBg);color:var(--jp-positive)}
+.waiting{background:var(--jp-waitingBg);color:var(--jp-waiting)}
+.alert{background:var(--jp-alertBg);color:var(--jp-alert)}
+.default{background:var(--jp-honey)}
+
+.dot{animation:jp-stamp .36s ease-out}.waiting .dot{animation:breathe 1.2s ease-in-out 3}@keyframes breathe{50%{opacity:.38;transform:scale(.8)}}
+
+.positive{animation:jp-stamp .32s var(--jp-ease)}.alert .dot{animation:blink-dot 1.3s ease-in-out 2}
+@keyframes blink-dot{50%{opacity:.4}}

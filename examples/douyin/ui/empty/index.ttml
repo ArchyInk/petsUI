@@ -1,0 +1,1 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} jp-enter empty"><view class="jp-fx friend {{kind}}"></view><view class="jp-fx title">{{title}}</view><view tt:if="{{hint}}" class="jp-fx hint">{{hint}}</view><slot/></view>

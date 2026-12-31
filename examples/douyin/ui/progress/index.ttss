@@ -1,0 +1,16 @@
+@import "../theme.ttss";
+.track,.fill{height:var(--ui-track);overflow:hidden;border-radius:24rpx}
+.track{background:var(--jp-soft)}.fill{background:var(--jp-brand);transition:transform var(--ui-progress-time) var(--jp-ease)}
+.shine{height:100%;background:linear-gradient(105deg,transparent 36%,rgba(255,255,255,.7),transparent 64%);transform:translateX(100%);animation:gleam .72s var(--jp-ease)}
+.complete{animation:full .44s .32s ease-out}
+@keyframes gleam{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@keyframes full{50%{transform:scaleY(1.28)}}
+
+.progress{position:relative;pointer-events:none;overflow:hidden;margin:-44rpx -18rpx -24rpx;padding:44rpx 18rpx 24rpx}
+.marker{position:absolute;top:44rpx;left:36rpx;width:calc(100% - 72rpx);height:22rpx;transition:transform var(--ui-progress-time) var(--jp-ease)}
+.paw-tip{position:absolute;left:-18rpx;top:-7rpx;width:36rpx;height:36rpx;border-radius:50%;background:var(--jp-honey) var(--jp-paw) center/64% no-repeat;animation:tip .38s .36s var(--jp-ease)}
+.celebration,.spray{position:absolute;right:0;top:50%;width:0;height:0}.celebration{right:36rpx;top:55rpx}
+.fleck{position:absolute;left:-5rpx;bottom:0;width:10rpx;height:18rpx;border-radius:4rpx;background:var(--jp-brand);opacity:0;animation:scatter .64s ease-out}
+.round{background:var(--jp-peach);border-radius:50%;height:11rpx}
+@keyframes tip{45%{transform:translateY(-11rpx) rotate(18deg)}}
+@keyframes scatter{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(-46rpx) rotate(180deg)}}

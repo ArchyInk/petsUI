@@ -1,0 +1,7 @@
+<view tt:if="{{mounted}}" class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} layer drawer {{open?'show':'hide'}}">
+ <view class="jp-fx mask" catchtouchmove="swallow" catchtap="dismiss"></view>
+ <view class="jp-fx panel" catchtap="swallow" aria-role="dialog" aria-label="{{title}}">
+ <view catchtouchmove="swallow" class="jp-fx title">{{title}}</view><view class="jp-fx body"><slot/></view>
+ <view catchtouchmove="swallow" class="jp-fx actions"><button class="jp-fx action cancel" catchtap="dismiss">{{cancelText}}</button><button class="jp-fx action confirm" catchtap="accept">{{confirmText}}</button></view>
+ </view>
+</view>

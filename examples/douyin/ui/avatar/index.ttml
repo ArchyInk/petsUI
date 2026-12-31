@@ -1,0 +1,1 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} jp-press avatar" hover-class="jp-down" aria-label="{{label}}"><view class="jp-fx pet {{kind}}"></view></view>

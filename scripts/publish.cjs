@@ -4,9 +4,15 @@ const { execFileSync } = require('node:child_process')
 const registry = 'https://registry.npmjs.org/'
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms))
 
-async function inspect(pkg) {
+async function inspect(pkg, attempt = 0) {
   const res = await fetch(registry + pkg.name.replace('/', '%2f') + '?t=' + Date.now(),
     { signal: AbortSignal.timeout(30000) })
+  // New packages need an initial authenticated publish from this run's artifact.
+  if (res.status === 404 && process.argv[2] === '--publish' && attempt < 30) {
+    if (!attempt) console.log(pkg.name, 'waiting for initial npm registration')
+    await wait(20000)
+    return inspect(pkg, attempt + 1)
+  }
   if (!res.ok) throw Error(pkg.name + ' registry HTTP ' + res.status)
   const data = await res.json()
   const latest = data['dist-tags'].latest
@@ -23,7 +29,7 @@ async function inspect(pkg) {
 
 async function main() {
   const version = require('../package.json').version
-  const packages = ['icons', 'h5', 'wechat'].map(id => {
+  const packages = ['icons', 'h5', 'wechat', 'douyin'].map(id => {
     const file = './artifacts/petsui-' + id + '-' + version + '.tgz'
     const hash = 'sha512-' + crypto.createHash('sha512').update(fs.readFileSync(file)).digest('base64')
     const meta = JSON.parse(execFileSync('tar', ['-xOf', file, 'package/package.json']))
@@ -31,7 +37,7 @@ async function main() {
         (id === 'h5' && meta.dependencies['@petsui/icons'] !== version)) throw Error(file)
     return { file, hash, name: meta.name, version }
   })
-  const ready = await Promise.all(packages.map(inspect))
+  const ready = await Promise.all(packages.map(pkg => inspect(pkg)))
   for (const [index, pkg] of packages.entries()) {
     console.log(pkg.name, version, ready[index] ? 'verified' : 'pending')
     if (!ready[index] && process.argv[2] === '--publish') {
@@ -40,7 +46,8 @@ async function main() {
   }
   if (process.argv[2] !== '--publish') return
   for (let attempt = 0; attempt < 30; attempt++) {
-    if ((await Promise.all(packages.map(inspect))).every(Boolean)) return
+    const verified = await Promise.all(packages.map(pkg => inspect(pkg)))
+    if (verified.every(Boolean)) return
     await wait(20000)
   }
   throw Error('npm processing incomplete. Check registry before retrying.')

@@ -1,0 +1,6 @@
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}}" tt:if="{{visible}}">
+ <view tt:for="{{[serial]}}" tt:key="*this" class="jp-fx notice {{leaving?'leaving':''}}" aria-role="alert">
+  <view class="jp-fx paw"></view>{{message}}
+  <view tt:if="{{!reduced}}" class="jp-fx time" style="animation-duration:{{duration}}ms"></view>
+ </view>
+</view>

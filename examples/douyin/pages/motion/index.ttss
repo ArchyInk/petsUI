@@ -1,0 +1,11 @@
+@import "../../ui/theme.ttss";
+.lab{background:var(--jp-canvas);min-height:100vh;padding:16rpx 32rpx calc(62rpx + env(safe-area-inset-bottom));line-height:1.55}
+.between,.pair,.swatches,.like{display:flex;align-items:center;justify-content:space-between}
+.between{min-height:82rpx}
+.headline{font-size:40rpx;font-weight:700}.strong{font-size:32rpx;font-weight:600}
+.note{font-size:25rpx;color:var(--jp-subtle);margin:20rpx 0}
+.space,.section,.controls{margin-top:24rpx}
+.pair{gap:20rpx}.pair .action{flex:1;min-width:0}.swatches{gap:16rpx}
+.swatch{border-radius:50%;height:62rpx;width:62rpx;line-height:62rpx;color:#352a23;font-weight:700;text-align:center}
+.chosen{box-shadow:0 0 0 4rpx var(--jp-canvas),0 0 0 7rpx var(--jp-ink)}
+.like{gap:8rpx}.check-label{margin-left:14rpx}

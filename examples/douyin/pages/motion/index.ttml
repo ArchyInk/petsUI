@@ -1,0 +1,54 @@
+<view class="jp-root lab jp-{{palette.key}} {{reduced?'jp-still':''}}">
+ <view class="between">
+  <view class="headline">基础组件动效</view>
+  <view class="like">动效<jp-switch theme="{{palette.key}}" reduced="{{reduced}}" checked="{{!reduced}}" label="界面动效" bindchange="enable"/></view>
+ </view>
+ <view class="pair">
+  <jp-button class="action" theme="{{palette.key}}" reduced="{{reduced}}" variant="secondary" bindpress="reset">重置</jp-button>
+  <jp-button class="action" theme="{{palette.key}}" reduced="{{reduced}}" disabled="{{reduced}}" bindpress="play">{{playing?'停止播放':'播放一轮'}}</jp-button>
+ </view>
+ <view class="section"><jp-card theme="{{palette.key}}" reduced="{{reduced}}">
+  <view class="pair">
+   <jp-button class="action" theme="{{palette.key}}" reduced="{{reduced}}" paw="{{true}}" loading="{{status==='loading'}}" success="{{status==='success'}}" bindpress="save">{{status==='loading'?'保存中':status==='success'?'已保存':'保存'}}</jp-button>
+   <jp-button class="action" theme="{{palette.key}}" reduced="{{reduced}}" variant="outline" bindpress="dialog">打开弹窗</jp-button>
+  </view>
+  <view class="between controls">
+   <jp-checkbox theme="{{palette.key}}" reduced="{{reduced}}" label="勾选" checked="{{done}}" bindchange="check"><text class="check-label">勾选</text></jp-checkbox>
+   <jp-switch theme="{{palette.key}}" reduced="{{reduced}}" label="开关" checked="{{remind}}" bindchange="remind"/>
+   <view class="like"><jp-toggle theme="{{palette.key}}" reduced="{{reduced}}" label="收藏" checked="{{liked}}" bindchange="like"/><jp-number theme="{{palette.key}}" reduced="{{reduced}}" value="{{liked?100:99}}"/></view>
+  </view>
+  <jp-radio-group theme="{{palette.key}}" reduced="{{reduced}}" items="{{options}}" value="{{choice}}" bindchange="select"/>
+  <view class="space"><jp-tabs theme="{{palette.key}}" reduced="{{reduced}}" items="{{tabs}}" value="{{tab}}" bindchange="period"/></view>
+  <view class="between space"><text>份数</text><jp-stepper theme="{{palette.key}}" reduced="{{reduced}}" min="{{1}}" max="{{99}}" value="{{quantity}}" bindchange="count"/></view>
+  <view class="space"><jp-slider theme="{{palette.key}}" reduced="{{reduced}}" label="每份克数" color="{{palette.color}}" value="{{grams}}" step="{{5}}" bindstart="stop" bindchange="slide"/></view>
+  <view class="between">进度<view class="like"><jp-number theme="{{palette.key}}" reduced="{{reduced}}" value="{{score}}"/>%</view></view>
+  <jp-progress theme="{{palette.key}}" reduced="{{reduced}}" label="进度" value="{{score}}"/>
+  <view class="space"><jp-button theme="{{palette.key}}" reduced="{{reduced}}" variant="secondary" bindpress="collect">{{score===100?'清空进度':'增加 25%'}}</jp-button></view>
+ </jp-card></view>
+ <view class="between space"><text class="strong">{{palette.name}}</text>
+  <view class="swatches"><view tt:for="{{palettes}}" tt:key="key" class="swatch {{item.key===palette.key?'chosen':''}}" aria-role="button" aria-label="{{item.name}}" data-index="{{index}}" bindtap="choose" style="background:{{item.color}}">{{item.key===palette.key?'✓':''}}</view></view>
+ </view>
+ <view class="section"><jp-card theme="{{palette.key}}" reduced="{{reduced}}">
+  <view class="between"><text class="strong">文本输入</text><jp-badge theme="{{palette.key}}" reduced="{{reduced}}" variant="{{error?'alert':nickname?'positive':'plain'}}">{{error?'请检查':nickname?'已输入':'未填写'}}</jp-badge></view>
+  <jp-input theme="{{palette.key}}" reduced="{{reduced}}" label="宠物昵称" value="{{nickname}}" error="{{error}}" bindfocus="stop" bindchange="name" bindconfirm="validate"/>
+  <view class="space"><jp-button theme="{{palette.key}}" reduced="{{reduced}}" variant="outline" bindpress="validate">校验昵称</jp-button></view>
+  <view class="note">试填六位数字，查看逐格输入和完成反馈。</view>
+  <jp-input-otp theme="{{palette.key}}" reduced="{{reduced}}" value="{{code}}" bindchange="code"/>
+ </jp-card></view>
+ <view class="section"><jp-card theme="{{palette.key}}" reduced="{{reduced}}">
+  <view class="between"><view class="like"><jp-icon theme="{{palette.key}}" reduced="{{reduced}}" name="chart" animated="{{true}}"/><text class="strong">活动记录</text></view><jp-avatar theme="{{palette.key}}" reduced="{{reduced}}" kind="{{done?'dog':'cat'}}" label="小岛伙伴"/></view>
+  <view class="note">点击柱子查看选中状态。</view>
+  <jp-chart theme="{{palette.key}}" reduced="{{reduced}}" values="{{series[tab]}}" labels="{{days}}" label="每日活动时长"/>
+  <view class="space"><jp-button theme="{{palette.key}}" reduced="{{reduced}}" bindpress="drawer">打开底部抽屉</jp-button></view>
+  <jp-collapsible theme="{{palette.key}}" reduced="{{reduced}}" title="加载与空状态" open="{{expanded}}" bindchange="expand">
+   <view class="between">加载中<jp-spinner theme="{{palette.key}}" reduced="{{reduced}}"/></view>
+   <jp-skeleton theme="{{palette.key}}" reduced="{{reduced}}"/><jp-empty theme="{{palette.key}}" reduced="{{reduced}}" title="还没有相片" hint="记录在小岛的第一天"/>
+  </jp-collapsible>
+ </jp-card></view>
+ <view class="note">仅演示组件状态，不提交数据。</view>
+ <jp-dialog theme="{{palette.key}}" reduced="{{reduced}}" title="确认保存？" open="{{panel==='dialog'}}" bindclose="close" bindconfirm="confirm">确认后会展示一条成功提示。</jp-dialog>
+ <jp-drawer theme="{{palette.key}}" reduced="{{reduced}}" title="选择服务" open="{{panel==='drawer'}}" bindclose="close" bindconfirm="confirm">
+  <jp-radio-group theme="{{palette.key}}" reduced="{{reduced}}" items="{{options}}" value="{{choice}}" bindchange="select"/>
+ </jp-drawer>
+ <jp-toast duration="{{toastDuration}}" theme="{{palette.key}}" reduced="{{reduced}}" id="feedback" message="操作成功"/>
+</view>
