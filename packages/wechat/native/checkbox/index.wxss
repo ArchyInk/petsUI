@@ -1,6 +1,6 @@
 @import "../theme.wxss";
 .check{display:flex;align-items:center;justify-content:center;min-width:60rpx;min-height:84rpx}
-.box{width:38rpx;height:38rpx;border:3rpx solid var(--jp-line);border-radius:13rpx;position:relative;transition:transform .31s var(--jp-spring),border-radius .28s,background-color .21s,border-color .2s}
+.box{flex-shrink:0;width:38rpx;height:38rpx;border:3rpx solid var(--jp-line);border-radius:13rpx;position:relative;transition:transform .31s var(--jp-spring),border-radius .28s,background-color .21s,border-color .2s}
 .held .box{transform:scale(.8);border-radius:50%}
 .on .box{border-color:var(--jp-brand);background:var(--jp-brand);border-radius:10rpx}
 .halo{position:absolute;left:0;top:0;right:0;bottom:0;border:3rpx solid var(--jp-brand);border-radius:50%;opacity:0;animation:halo 440ms ease-out}

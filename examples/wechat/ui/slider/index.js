@@ -1,3 +1,10 @@
+const colors = {
+  "honey": "#ffbd55",
+  "mint": "#78d7ae",
+  "peach": "#ff9c92",
+  "sea": "#89cbf6",
+  "berry": "#d2adff"
+}
 function position(value, min, max) {
   return max > min
     ? Math.max(0, Math.min(100, (100 * (value - min)) / (max - min)))
@@ -12,11 +19,14 @@ Component({
     max: { type: Number, value: 100 },
     step: { type: Number, value: 1 },
     disabled: Boolean,
-    color: { type: String, value: '#f6bd59' },
+    color: String,
     label: String,
   },
-  data: { moving: false, shown: 0, percent: 0 },
+  data: { activeColor: colors.honey, moving: false, shown: 0, percent: 0 },
   observers: {
+    'theme,color'(theme, color) {
+      this.setData({ activeColor: color || colors[theme] || colors.honey })
+    },
     'value,min,max,disabled'(value, min, max, disabled) {
       this.setData({
         shown: value,

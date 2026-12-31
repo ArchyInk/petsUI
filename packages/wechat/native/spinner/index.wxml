@@ -1,1 +1,1 @@
-<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} spin" aria-label="{{label||'加载中'}}"><view class="paw"></view><view class="paw two"></view><view class="paw three"></view></view>
+<view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} spin" aria-label="{{label||'加载中'}}"><view class="jp-fx paw"></view><view class="jp-fx paw two"></view><view class="jp-fx paw three"></view></view>

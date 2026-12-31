@@ -1,5 +1,5 @@
 :host{display:inline-flex;vertical-align:middle}
 .pet{display:block}
-.bounce{animation:hello 2s ease-in-out infinite}
-@keyframes hello{0%,55%,100%{transform:translateY(0)}18%{transform:translateY(-9%) rotate(-7deg)}35%{transform:rotate(4deg)}}
+.bounce{animation:jp-icon-bounce 2s ease-in-out infinite}
+@keyframes jp-icon-bounce{0%,55%,100%{transform:translateY(0)}18%{transform:translateY(-9%) rotate(-7deg)}35%{transform:rotate(4deg)}}
 @media(prefers-reduced-motion:reduce){.bounce{animation:none}}

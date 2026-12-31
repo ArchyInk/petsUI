@@ -9,7 +9,7 @@ Component({
     animated: Boolean,
     label: String,
   },
-  data: { src: '' },
+  data: { src: 'data:image/svg+xml;base64,' + require('./drawings').paw[0] },
   observers: {
     'name,variant,mono'(name, variant, mono) {
       const drawings = require('./drawings')

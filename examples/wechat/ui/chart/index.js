@@ -21,15 +21,15 @@ Component({
   },
   observers: {
     'values,labels'(values, labels) {
-      const nums = (values || []).map((x) => Math.max(0, Number(x) || 0))
-      const max = Math.max(1, ...nums)
+      const nums = (values || []).map((x) => Number.isFinite(+x) ? Math.max(0, +x) : 0)
+      const max = nums.reduce((a, b) => Math.max(a, b), 1)
       this.setData({
         active: -1,
         columns: nums.map((value, i) => ({
           id: i + '-' + value,
           value,
           height: Math.round((value / max) * 152),
-          label: (labels || [])[i] || i + 1,
+          label: (labels || [])[i] ?? i + 1,
         })),
       })
     },

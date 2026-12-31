@@ -1,9 +1,9 @@
 <view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} {{disabled?'muted':''}}">
- <view class="box {{focused?'focus':''}} {{error?'invalid':''}}">
-  <view class="floating {{focused||value?'raised':''}}">{{label}}</view>
-  <input class="typing" aria-label="{{label}}" value="{{value}}" disabled="{{disabled}}" maxlength="{{maxlength}}" bindfocus="focus" bindblur="blur" bindinput="edit" bindconfirm="confirm"/>
-  <view wx:if="{{value&&!disabled}}" class="clear" catchtap="clear" aria-role="button" aria-label="清空">×</view>
-  <view class="underline"></view>
+ <view class="jp-fx box {{!disabled&&focused?'focus':''}} {{error?'invalid':''}}">
+  <view class="jp-fx floating {{(!disabled&&focused)||value?'raised':''}}">{{label}}</view>
+  <input class="jp-fx typing" aria-label="{{label}}" value="{{value}}" disabled="{{disabled}}" maxlength="{{maxlength}}" catchfocus="focus" catchblur="blur" bindinput="edit" catchconfirm="confirm"/>
+  <view wx:if="{{value&&!disabled}}" class="jp-fx clear" catchtap="clear" aria-role="button" aria-label="清空">×</view>
+  <view class="jp-fx underline"></view>
  </view>
- <view wx:if="{{error}}" class="error" aria-role="alert">{{error}}</view>
+ <view wx:if="{{error}}" class="jp-fx error" aria-role="alert">{{error}}</view>
 </view>

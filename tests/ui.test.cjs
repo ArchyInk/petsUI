@@ -317,3 +317,75 @@ test('native pet icons select the requested style and fall back on unknown names
     assert.equal(host.src, 'data:image/svg+xml;base64,' + data[key][index])
   }
 })
+
+test('default native icon is drawable before property observers run', () => {
+  const icon = nativeDefinition('icon')
+  const drawings = require('../examples/wechat/ui/icon/drawings')
+  assert.equal(icon.data.src, 'data:image/svg+xml;base64,' + drawings.paw[0])
+})
+
+test('native inputs reset focus on disable and OTP keeps leading zeroes', () => {
+  for (const name of ['input', 'input-otp']) {
+    const def = nativeDefinition(name)
+    const ctx = motionHost({ disabled: true, focused: true, value: '000013' })
+    def.observers.disabled.call(ctx, true)
+    def.methods.focus.call(ctx)
+    assert.equal(ctx.data.focused, false)
+    if (name === 'input-otp') {
+      const input = () => def.methods.input.call(ctx, { detail: { value: '00x12345' } })
+      assert.equal(input(), '000013')
+      assert.equal(ctx.events.length, 0)
+      ctx.data.disabled = false
+      assert.equal(input(), '001234')
+      assert.equal(ctx.events.length, 1)
+    }
+  }
+})
+
+test('slider uses the active theme unless given a custom color', () => {
+  const def = nativeDefinition('slider')
+  const ctx = motionHost({})
+  const { themes } = require('../design/controls.json')
+  for (const [theme, palette] of Object.entries(themes)) {
+    def.observers['theme,color'].call(ctx, theme, '')
+    assert.equal(ctx.data.activeColor, palette.primary)
+  }
+  def.observers['theme,color'].call(ctx, 'sea', '#123456')
+  assert.equal(ctx.data.activeColor, '#123456')
+})
+
+test('tabs and radio support repeated labels and stepper starts inside bounds', () => {
+  const stepper = nativeDefinition('stepper').properties
+  assert.equal(stepper.value.value, stepper.min.value)
+  for (const name of ['tabs','radio-group']) {
+    const ctx = motionHost({})
+    nativeDefinition(name).observers.items.call(ctx, ['同名', '同名'])
+    assert.deepEqual(ctx.data.options, [{id:0,label:'同名'}, {id:1,label:'同名'}])
+  }
+})
+
+test('WeChat component styles avoid tag and attribute selectors', () => {
+  const dir = 'examples/wechat/ui/'
+  for (const f of fs.readdirSync(dir, {recursive: true})) {
+    if (!f.endsWith('.wxss') || f === 'ui.wxss') continue
+    const css = read(dir + f).replace(/\/\*[\s\S]*?\*\//g, '')
+    for (const [, selectors] of css.matchAll(/([^{}]+)\{/g)) {
+      if (selectors.trim().startsWith('@')) continue
+      assert.doesNotMatch(selectors, /\[|(?:^|[\s,>+~])(?:view|image|button|text|input|slider)\b/, f)
+    }
+  }
+})
+
+test('forwarded native input and slider events stop at the inner control', () => {
+  for (const [name, events] of Object.entries({
+    input: ['focus', 'blur', 'confirm'],
+    slider: ['change'],
+  })) {
+    const markup = read('examples/wechat/ui/' + name + '/index.wxml')
+    for (const event of events) {
+      // Otherwise both the bubbling event and triggerEvent reach the page.
+      assert.ok(markup.includes('catch' + event + '='), name + ' ' + event)
+      assert.ok(!markup.includes('bind' + event + '='))
+    }
+  }
+})

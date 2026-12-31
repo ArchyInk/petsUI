@@ -6,6 +6,14 @@ Component({
     value: Number,
     disabled: Boolean,
   },
+  data: { options: [] },
+  observers: {
+    items(items) {
+      this.setData({
+        options: (items || []).map((label, id) => ({ id, label })),
+      })
+    },
+  },
   methods: {
     select(e) {
       const value = Number(e.currentTarget.dataset.index)

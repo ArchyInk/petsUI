@@ -1,12 +1,13 @@
 @import "../theme.wxss";
-.btn{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:12rpx;width:100%;min-height:var(--ui-control);line-height:1.35;padding:16rpx 30rpx;border-radius:var(--ui-corner);background:var(--jp-brand);font-weight:600;white-space:nowrap;transition:transform .32s var(--jp-spring),box-shadow .18s,background-color .26s,color .2s}
+.btn{box-sizing:border-box;min-width:0;margin:0!important;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:12rpx;width:100%!important;max-width:100%;min-height:var(--ui-control);line-height:1.35;padding:16rpx 24rpx!important;border-radius:var(--ui-corner);background:var(--jp-brand);font-weight:600;white-space:normal;transition:transform .32s var(--jp-spring),box-shadow .18s,background-color .26s,color .2s}
+.caption{min-width:0;word-break:break-all}
 .btn::after{border:0}
 .btn.default{color:var(--jp-onPrimary);box-shadow:0 5rpx 0 rgba(95,54,14,.16)}
 .btn.secondary{background:var(--jp-soft)}
 .btn.outline{border:2rpx solid var(--jp-line);background:var(--jp-surface)}
 .btn.destructive{background:var(--jp-alert);color:white}
 .btn.ghost{background:transparent}
-.btn[disabled]{opacity:.58;color:var(--jp-ink);background:var(--jp-soft);box-shadow:none}
+.btn.is-disabled{opacity:.58;color:var(--jp-ink);background:var(--jp-soft);box-shadow:none}
 .btn.pressed{transform:translateY(3rpx) scale(.955);box-shadow:none;transition-duration:.085s}
 .caption,.paw,.loader,.check{position:relative}
 .paw{width:36rpx;height:36rpx;background:var(--jp-paw) center/contain no-repeat;transition:transform .35s var(--jp-spring)}

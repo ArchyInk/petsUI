@@ -4,11 +4,11 @@
 .digit{animation:jp-digit var(--ui-roll-time) cubic-bezier(.22,.68,.35,1)}
 .digit.up{animation-name:digit-up}
 @keyframes digit-up{from{opacity:0;transform:translateY(.46em)}to{opacity:1;transform:translateY(0)}}
-.key{background:var(--jp-surface);border:0;color:var(--jp-ink);width:var(--ui-step);line-height:var(--ui-step);font-size:34rpx;margin:0;padding:0;border-radius:50%;transition:opacity .2s,background-color .2s,transform .23s var(--jp-spring)}
-.key.plus{background:var(--jp-brand);color:var(--jp-onPrimary)}
+.count .key{min-width:0;height:var(--ui-step);background:var(--jp-surface);border:0;color:var(--jp-ink);width:var(--ui-step)!important;max-width:var(--ui-step);flex:0 0 var(--ui-step);box-sizing:border-box;line-height:var(--ui-step);font-size:34rpx;margin:0!important;padding:0!important;border-radius:50%;transition:opacity .2s,background-color .2s,transform .23s var(--jp-spring)}
+.count .key.plus{background:var(--jp-brand);color:var(--jp-onPrimary)}
 .key::after{border:0}
-.key[disabled]{opacity:.35}
-.count .down{background:var(--jp-honey);transform:scale(.9)}
+.key.is-disabled{opacity:.35}
+.count .key.down{background:var(--jp-honey);transform:scale(.9)}
 .symbol{transition:transform .3s var(--jp-spring)}
 .plus.down .symbol{transform:rotate(90deg)}
 .minus.down .symbol{transform:scaleX(.6)}

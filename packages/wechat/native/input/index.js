@@ -9,6 +9,11 @@ Component({
     maxlength: { type: Number, value: 40 },
   },
   data: { focused: false },
+  observers: {
+    disabled(off) {
+      if (off && this.data.focused) this.setData({ focused: false })
+    },
+  },
   methods: {
     focus() {
       if (!this.data.disabled) {

@@ -1,9 +1,9 @@
 @import "../theme.wxss";
 .group,.item,.ring{display:flex;align-items:center}.group{flex-wrap:wrap;column-gap:28rpx}.item{min-height:84rpx;font-size:26rpx}.muted{opacity:.5}
-.ring{position:relative;justify-content:center;width:32rpx;height:32rpx;border-radius:50%;border:3rpx solid var(--jp-line);margin-right:10rpx;transition:border-color .23s,transform .27s var(--jp-spring)}
+.ring{flex-shrink:0;position:relative;justify-content:center;width:32rpx;height:32rpx;border-radius:50%;border:3rpx solid var(--jp-line);margin-right:10rpx;transition:border-color .23s,transform .27s var(--jp-spring)}
 .pressed .ring{transform:scale(.8)}
 .active .ring{border-color:var(--jp-brand)}
 .spot{height:22rpx;width:22rpx;border-radius:50%;background:var(--jp-brand);transform:scale(0);transition:transform .16s ease-in}
 .active .spot{transform:scale(1);transition:transform .35s cubic-bezier(.21,1.73,.46,1)}
-.pulse{position:absolute;width:36rpx;height:36rpx;background:var(--jp-brand);border-radius:50%;opacity:0;animation:pulse .42s ease-out}
+.pulse{position:absolute;top:50%;left:50%;margin:-18rpx 0 0 -18rpx;width:36rpx;height:36rpx;background:var(--jp-brand);border-radius:50%;opacity:0;animation:pulse .42s ease-out}
 @keyframes pulse{from{opacity:.5;transform:scale(.85)}to{opacity:0;transform:scale(1.92)}}

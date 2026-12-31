@@ -2,7 +2,9 @@
 .wrap{padding:8rpx;background:var(--jp-soft);border-radius:30rpx}
 .bar{display:flex;position:relative}
 .pill{position:absolute;left:0;top:0;height:100%;background:var(--jp-brand);border-radius:24rpx;transition:transform var(--ui-tab-time) var(--jp-spring)}
-.tab{flex:1;text-align:center;line-height:76rpx;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:26rpx}
+.muted{opacity:.5}
+.tab-name{overflow:hidden;text-overflow:ellipsis}
+.tab{min-width:0;flex:1;text-align:center;line-height:76rpx;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:26rpx}
 .active{color:var(--jp-onPrimary);font-weight:600}
 
 .active .tab-name{animation:tab-land .34s var(--jp-ease)}

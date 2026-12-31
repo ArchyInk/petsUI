@@ -3,6 +3,7 @@ Component({
     theme: String,
     value: {
       type: Number,
+      value: 1,
       observer(value, previous) {
         this.setData({ direction: value > previous ? 'up' : 'downward' })
       },

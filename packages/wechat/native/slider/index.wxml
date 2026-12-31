@@ -1,7 +1,7 @@
 <view class="jp-root jp-{{theme}} {{reduced?'jp-still':''}} slider {{moving?'moving':''}}">
- <view class="caption">{{label}}<view class="value">{{shown}}</view></view>
- <view class="axis">
-  <view class="pointer" style="transform:translateX({{percent}}%)"><view class="tip">{{shown}}</view></view>
+ <view class="jp-fx caption">{{label}}<view class="jp-fx value">{{shown}}</view></view>
+ <view class="jp-fx axis">
+  <view class="jp-fx pointer" style="transform:translateX({{percent}}%)"><view class="jp-fx tip">{{shown}}</view></view>
  </view>
- <slider class="native" aria-label="{{label}}" disabled="{{disabled}}" min="{{min}}" max="{{max}}" step="{{step}}" value="{{value}}" activeColor="{{color}}" block-size="22" bindchanging="drag" bindchange="commit" bindtouchcancel="cancel"/>
+ <slider class="jp-fx native" aria-label="{{label}}" disabled="{{disabled}}" min="{{min}}" max="{{max}}" step="{{step}}" value="{{value}}" activeColor="{{activeColor}}" block-size="22" bindchanging="drag" catchchange="commit" bindtouchcancel="cancel"/>
 </view>
