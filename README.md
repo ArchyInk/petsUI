@@ -63,7 +63,9 @@ verify 会构建两端并检查主题、组件映射、图标、事件与文档�
 
 先在每个包的 npm Settings → Trusted Publisher 中选择 GitHub Actions，填入 `ArchyInk`、`petsUI`、`publish.yml`，留空 Environment，允许直接执行 `npm publish`。详见 [npm 可信发布](https://docs.npmjs.com/trusted-publishers/)。
 
-更新目标包的版本与锁文件并合入 main 后，打开 [Publish PetsUI to npm](https://github.com/ArchyInk/petsUI/actions/workflows/publish.yml)，点 Run workflow，选择 main 和一个包。普通推送不会发版。工作流先构建、测试和打包，再通过 OIDC 发布，无需保存 npm 令牌。如果 H5 引用了新版图标，请先发布 icons。
+在准备版本时执行 `npm run version:sync -- 0.4.2`（换成目标版本），一次更新根版本、三个工作区、锁文件和 H5 的图标依赖。提交到 main 后，在 [Publish PetsUI to npm](https://github.com/ArchyInk/petsUI/actions/workflows/publish.yml) 点击 Run workflow 即可一次发布全部三个包。普通推送不会发布。
+
+版本不一致会中止构建。npm 按 icons、h5、wechat 顺序发布。若中途失败，请在原任务重跑失败的作业以复用同一批构建产物。脚本会跳过完整性一致的版本，遇到同版本不同内容则停止。三个包校验通过后，自动创建同版本的 GitHub Release。
 
 ## 维护
 

@@ -1,7 +1,7 @@
 {
   "name": "petsui-workspace",
   "private": true,
-  "version": "0.4.0",
+  "version": "0.4.2",
   "workspaces": [
     "packages/*"
   ],
@@ -11,8 +11,9 @@
   "scripts": {
     "build": "node scripts/controls.cjs && npm run build -w @petsui/icons && tsc -p tsconfig.json && node scripts/wechat.cjs && npm run build -w @petsui/h5 && node scripts/site.cjs",
     "test": "node --test packages/h5/kit.test.mjs tests/ui.test.cjs packages/icons/icons.test.mjs",
-    "verify": "npm run build && npm test",
-    "packages": "npm run verify && npm pack --workspaces"
+    "verify": "node scripts/version.cjs && npm run build && npm test",
+    "packages": "npm run verify && npm pack --workspaces",
+    "version:sync": "node scripts/version.cjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.13",

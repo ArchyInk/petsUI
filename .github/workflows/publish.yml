@@ -1,18 +1,11 @@
 name: Publish PetsUI to npm
-on:
-  workflow_dispatch:
-    inputs:
-      target:
-        description: Package to publish from main
-        type: choice
-        required: true
-        options: [wechat, h5, icons]
+on: workflow_dispatch
 
 permissions:
   contents: read
 
 concurrency:
-  group: petsui-npm-${{ inputs.target }}
+  group: petsui-npm
   cancel-in-progress: false
 
 jobs:
@@ -27,19 +20,10 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - run: npm run verify
-      - name: Package the selected workspace
-        env:
-          TARGET: ${{ inputs.target }}
-        run: |
-          case "$TARGET" in
-            wechat|h5|icons) ;;
-            *) exit 1 ;;
-          esac
-          npm pack --workspace "@petsui/$TARGET"
+      - run: npm run packages
       - uses: actions/upload-artifact@v4
         with:
-          name: package
+          name: packages
           path: petsui-*.tgz
           if-no-files-found: error
 
@@ -50,15 +34,40 @@ jobs:
       contents: read
       id-token: write
     steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
           package-manager-cache: false
       - uses: actions/download-artifact@v4
         with:
-          name: package
-      - name: Publish with npm trusted publishing
+          name: packages
+          path: artifacts
+      - run: node scripts/publish.cjs --publish
+
+  release:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: packages
+          path: artifacts
+      - name: Create a GitHub Release from the same archives
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          set -- ./petsui-*.tgz
-          test "$#" -eq 1
-          npm publish "$1" --ignore-scripts --access public --registry=https://registry.npmjs.org/
+          tag="v$(node -p 'require("./package.json").version')"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release download "$tag" --dir previous
+            for file in artifacts/*.tgz; do cmp "$file" "previous/${file##*/}"; done
+          else
+            gh release create "$tag" artifacts/*.tgz --target "$GITHUB_SHA" --title "PetsUI $tag" --generate-notes
+          fi
