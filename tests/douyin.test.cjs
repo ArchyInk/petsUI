@@ -33,6 +33,22 @@ test('All WeChat components registered, used and identical to the standalone lib
   }
 })
 
+test('Douyin npm aliases cover every preview component and point to complete files', () => {
+  const pkg = require('../packages/douyin/package.json')
+  assert.equal(pkg.miniprogramType, 'tt-npm')
+  assert.ok(pkg.files.includes(pkg.main))
+  assert.ok(pkg.files.includes('dist'))
+  const aliases = pkg.exports.components
+  assert.deepEqual(Object.keys(aliases).sort(), Object.keys(definitions).sort())
+  for (const [tag, entry] of Object.entries(aliases)) {
+    assert.equal(entry, 'dist/' + tag + '/index')
+    for (const ext of ['json','ttml','ttss','js']) {
+      const file = path.join(__dirname, '../packages/douyin', entry + '.' + ext)
+      assert.equal(fs.readFileSync(file,'utf8'), read(usingComponents['jp-'+tag] + '.' + ext))
+    }
+  }
+})
+
 test('TTML tags, attribute syntax, bindings and TTSS imports', () => {
   for (const file of fs.readdirSync(root,{recursive:true})) {
     if (file.endsWith('.ttss')) {

@@ -483,9 +483,9 @@ function Detail({ item, filter }: { item: Item; filter: string }) {
           <p>上方演示运行在 H5。下方代码取自
             <a className="dc-link" href={'https://github.com/ArchyInk/petsUI/tree/main/examples/' + (isDy ? 'douyin' : 'wechat') + '/pages/motion'}>{tab}预览页</a>，数据和事件处理函数见同目录的 index.js。
           </p>
-          <p>{isDy ? '将 @petsui/douyin 的 dist 目录复制到小程序根目录并改名为 ui。' : '在微信开发者工具中构建 npm。'}在页面 JSON 中注册组件。</p>
+          <p>{isDy ? '安装 @petsui/douyin ≥ 0.4.4，在抖音开发者工具执行「构建 npm」。' : '在微信开发者工具中构建 npm。'}在页面 JSON 中注册组件。</p>
           <Code title="页面 JSON" code={JSON.stringify({usingComponents: {
-            ['jp-' + api.tag]: (isDy ? '/ui/' : '@petsui/wechat/') + api.tag + '/index'
+            ['jp-' + api.tag]: isDy ? 'ext://@petsui/douyin/' + api.tag : '@petsui/wechat/' + api.tag + '/index'
           }}, null, 2)} />
         </>
       )}
@@ -655,7 +655,7 @@ function Library({ query, group }: { query: string; group: string }) {
               />
               <CopyButton code={snippet} />
               <code>{snippet}</code>
-              {!isWeb && <small>页面注册 jp-icon → {platform === '抖音小程序' ? '/ui/icon/index' : '@petsui/wechat/icon/index'}。小程序使用静态图形与原生弹跳动效。</small>}
+              {!isWeb && <small>页面注册 jp-icon → {platform === '抖音小程序' ? 'ext://@petsui/douyin/icon' : '@petsui/wechat/icon/index'}。小程序使用静态图形与原生弹跳动效。</small>}
             </div>
           </div>
           {iconGroups.map((c) => {
@@ -781,11 +781,12 @@ export function App() {
         }
       />
       <h2>3　抖音小程序接入</h2>
-      <Code title="Shell" code="npm install @petsui/douyin" />
-      <p>先看效果可用抖音开发者工具导入 node_modules/@petsui/douyin/preview。接入已有项目时，将 node_modules/@petsui/douyin/dist 整个复制到 app.json 同级目录并改名为 ui，保留共享样式和图标。</p>
-      <p>在使用组件的页面 JSON 中配置 usingComponents。已有其他组件时请合并注册项。</p>
+      <p>在小程序源码根目录（app.json 所在目录）安装运行依赖。原生 npm 组件导出从 0.4.4 开始支持。</p>
+      <Code title="Shell" code="npm install @petsui/douyin@^0.4.4" />
+      <p>在抖音开发者工具中执行「构建 npm」，确认生成 miniprogram_npm。升级依赖后重新构建。</p>
+      <p>在页面 JSON 的 usingComponents 中用 ext:// 加包名和组件别名注册。保留已有注册项，别名后无需加 /index。</p>
       <Code title="页面 JSON" code={JSON.stringify({usingComponents: {
-        'jp-icon': '/ui/icon/index', 'jp-stepper': '/ui/stepper/index'
+        'jp-icon': 'ext://@petsui/douyin/icon', 'jp-stepper': 'ext://@petsui/douyin/stepper'
       }}, null, 2)} />
       <Code title="TTML" code={'<jp-icon name="cat" size="{{32}}" animated="{{true}}" />\n<jp-stepper theme="mint" value="{{count}}" bindchange="onCount" />'} />
       <Code title="页面 JS" code={'Page({\n  data: { count: 1 },\n  onCount(e) {\n    this.setData({ count: e.detail.value })\n  }\n})'} />

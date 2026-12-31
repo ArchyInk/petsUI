@@ -1,6 +1,6 @@
 # PetsUI 抖音小程序版
 
-安装命令为 `npm install @petsui/douyin`。保留 24 个原生组件、5 个主题和 300 个图标。预览不需要 npm 安装或网络服务。
+从 0.4.4 开始支持抖音原生 npm 组件。保留 24 个原生组件、5 个主题和 300 个图标。预览不需要 npm 安装或网络服务。
 
 ## 直接预览
 
@@ -15,13 +15,19 @@
 
 ## 在其他抖音小程序中使用
 
-将安装包中的 `dist` 或仓库构建后的 `packages/douyin/dist` 整个目录复制到小程序源码根目录并命名为 `ui`。保留共享的主题、弹层和图标资源。在页面 JSON 中按需注册组件。
+在小程序 app.json 所在目录安装运行依赖，确保 package.json 位于 miniprogramRoot 内。
+
+```sh
+npm install @petsui/douyin@^0.4.4
+```
+
+在抖音开发者工具中执行「构建 npm」。首次安装或升级后检查 miniprogram_npm 是否已生成。在页面 JSON 中使用 `ext://@petsui/douyin/组件别名` 注册，路径不加 `/index`。
 
 ```json
 {
   "usingComponents": {
-    "jp-button": "/ui/button/index",
-    "jp-icon": "/ui/icon/index"
+    "jp-button": "ext://@petsui/douyin/button",
+    "jp-icon": "ext://@petsui/douyin/icon"
   }
 }
 ```
@@ -31,7 +37,7 @@
 <jp-icon name="cat" variant="thin" size="{{24}}" />
 ```
 
-在页面 JS 中定义 `save` 方法。主题可选 honey、mint、peach、sea、berry。支持动效的组件传入 `reduced="{{true}}"` 可减少动效。受控表单通过 `bindchange` 接收 `event.detail.value` 并回写页面数据。完整注册表与用法见预览项目的 pages/motion/index.json 和 pages/motion/index.ttml。
+在页面 JS 中定义 `save` 方法。主题可选 honey、mint、peach、sea、berry。支持动效的组件传入 `reduced="{{true}}"` 可减少动效。受控表单通过 `bindchange` 接收 `event.detail.value` 并回写页面数据。全部别名见 package.json 的 exports.components。独立预览自带本地组件，接入 npm 时请使用上面的 ext:// 路径。
 
 ## 本地维护
 

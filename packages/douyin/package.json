@@ -1,7 +1,7 @@
 {
   "name": "@petsui/douyin",
   "description": "PetsUI · Native Douyin Mini Program components and pet icons",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
@@ -31,6 +31,37 @@
     "docs",
     "preview",
     "NOTICE.md",
-    "LICENSE.shadcn.md"
-  ]
+    "LICENSE.shadcn.md",
+    "index.js"
+  ],
+  "miniprogramType": "tt-npm",
+  "main": "index.js",
+  "exports": {
+    "components": {
+      "icon": "dist/icon/index",
+      "input": "dist/input/index",
+      "button": "dist/button/index",
+      "badge": "dist/badge/index",
+      "card": "dist/card/index",
+      "empty": "dist/empty/index",
+      "skeleton": "dist/skeleton/index",
+      "stepper": "dist/stepper/index",
+      "switch": "dist/switch/index",
+      "checkbox": "dist/checkbox/index",
+      "toggle": "dist/toggle/index",
+      "tabs": "dist/tabs/index",
+      "radio-group": "dist/radio-group/index",
+      "number": "dist/number/index",
+      "progress": "dist/progress/index",
+      "spinner": "dist/spinner/index",
+      "avatar": "dist/avatar/index",
+      "slider": "dist/slider/index",
+      "chart": "dist/chart/index",
+      "collapsible": "dist/collapsible/index",
+      "input-otp": "dist/input-otp/index",
+      "dialog": "dist/dialog/index",
+      "drawer": "dist/drawer/index",
+      "toast": "dist/toast/index"
+    }
+  }
 }

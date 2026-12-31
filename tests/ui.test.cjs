@@ -26,7 +26,7 @@ test('Douyin docs use page registrations, actual TTML snippets and native bindin
     assert.doesNotMatch(snippet, /bind:|wx:/)
   }
   const stepper = JSON.parse(lookup('.', 'douyin', 'stepper'))
-  assert.equal(stepper.usingComponents['jp-stepper'], '/ui/stepper/index')
+  assert.equal(stepper.usingComponents['jp-stepper'], 'ext://@petsui/douyin/stepper')
   assert.match(stepper.snippet, /bindchange="count"/)
   assert.ok(stepper.events.includes('change'))
 })

@@ -22,7 +22,7 @@ node "<skill>/scripts/lookup.cjs" icons cat
 
 仅安装微信组件包时，图标索引只含英文名称。安装了独立图标包时也支持按中文名称或分类查询。
 
-抖音使用 @petsui/douyin，复制包内整个 dist 到小程序源码根目录并改名为 ui。在页面 JSON 注册 /ui/stepper/index 等路径，TTML 使用 bindchange，事件值通过 e.detail.value 回写。原生示例见 preview/pages/motion/index.ttml。可用抖音开发者工具导入 preview 验证。
+抖音使用 @petsui/douyin ≥ 0.4.4，在小程序源码根目录安装运行依赖，在抖音开发者工具中构建 npm。在页面 JSON 注册 ext://@petsui/douyin/stepper 等路径，TTML 使用 bindchange，事件值通过 e.detail.value 回写。原生示例见 preview/pages/motion/index.ttml。可用抖音开发者工具导入 preview 验证。
 
 ## 组合与视觉
 

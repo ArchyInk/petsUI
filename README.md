@@ -1,6 +1,6 @@
 # PetsUI
 
-[在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载四个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.3)
+[在线组件文档](https://archyink.github.io/petsUI/) · [图标库](https://archyink.github.io/petsUI/#icons) · [应用预览](https://archyink.github.io/petsUI/paw-preview.html) · [动效体验](https://archyink.github.io/petsUI/paw-preview.html#motion) · [下载四个安装包](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.4)
 
 一个 npm workspaces 仓库，包含 React H5、原生微信和抖音小程序、共享设计资源、组件文档和可交互预览。三端共用 5 套主题、演示时间线和 300 个图标的 1800 份 SVG 原稿。仓库根包是私有工作区，四个 npm 包可分别安装。
 
@@ -11,7 +11,9 @@
 | @petsui/wechat | [微信原生](packages/wechat) | [微信开发者工具示例](examples/wechat) |
 | @petsui/icons | [独立图标包](packages/icons) | [图标预览](https://archyink.github.io/petsUI/#icons) |
 
-## 0.4.3 抖音小程序
+## 0.4.4 抖音小程序 npm 接入
+
+在小程序 app.json 所在目录运行 `npm install @petsui/douyin@^0.4.4`，然后在抖音开发者工具中执行「构建 npm」。在页面 JSON 的 usingComponents 中注册 `"jp-button": "ext://@petsui/douyin/button"`。
 
 [快速上手](https://archyink.github.io/petsUI/#guide) 包含抖音项目导入、页面 JSON、TTML 和状态回写示例。在组件总览选择「抖音小程序」可查阅 24 个组件的原生用法。
 
@@ -40,12 +42,12 @@ npm install @petsui/douyin
 npm install @petsui/icons
 ```
 
-也可从 [GitHub Release](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.3) 下载离线包。H5 项目应同时安装图标包和 H5 包。
+也可从 [GitHub Release](https://github.com/ArchyInk/petsUI/releases/tag/v0.4.4) 下载离线包。H5 项目应同时安装图标包和 H5 包。
 
 ```sh
-npm install ./petsui-icons-0.4.3.tgz ./petsui-h5-0.4.3.tgz
-npm install ./petsui-douyin-0.4.3.tgz
-npm install ./petsui-wechat-0.4.3.tgz
+npm install ./petsui-icons-0.4.4.tgz ./petsui-h5-0.4.4.tgz
+npm install ./petsui-douyin-0.4.4.tgz
+npm install ./petsui-wechat-0.4.4.tgz
 ```
 
 ## 直接体验
@@ -72,7 +74,7 @@ verify 会构建三端并检查主题、组件映射、图标、事件与文档�
 
 先在每个包的 npm Settings → Trusted Publisher 中选择 GitHub Actions，填入 `ArchyInk`、`petsUI`、`publish.yml`，留空 Environment，允许直接执行 `npm publish`。详见 [npm 可信发布](https://docs.npmjs.com/trusted-publishers/)。
 
-在准备版本时执行 `npm run version:sync -- 0.4.3`（换成目标版本），一次更新根版本、四个工作区、锁文件和 H5 的图标依赖。提交到 main 后，在 [Publish PetsUI to npm](https://github.com/ArchyInk/petsUI/actions/workflows/publish.yml) 点击 Run workflow 即可一次发布全部四个包。普通推送不会发布。
+在准备版本时执行 `npm run version:sync -- 0.4.4`（换成目标版本），一次更新根版本、四个工作区、锁文件和 H5 的图标依赖。提交到 main 后，在 [Publish PetsUI to npm](https://github.com/ArchyInk/petsUI/actions/workflows/publish.yml) 点击 Run workflow 即可一次发布全部四个包。普通推送不会发布。
 
 版本不一致会中止构建。npm 按 icons、h5、wechat、douyin 顺序发布。若中途失败，请在原任务重跑失败的作业以复用同一批构建产物。脚本会跳过完整性一致的版本，遇到同版本不同内容则停止。四个包校验通过后，自动创建同版本的 GitHub Release。
 

@@ -50,7 +50,7 @@ if (target === 'icons' && ['@petsui/wechat', '@petsui/douyin'].includes(meta.nam
   if (!block) fail('Unknown documentation format. Inspect the installed package.')
   const docs = JSON.parse(block[1])
   const data = target === 'h5' ? docs.examples : target === 'douyin' ? docs.douyin || docs.native : docs.native
-  // The 0.4.3 tarball shipped before the separate Douyin docs index.
+  // Earlier packages shipped a standalone preview without tt-npm exports.
   if (target === 'douyin' && !docs.douyin) {
     const demo = read(path.join(base, 'preview/pages/motion/index.ttml'))
     for (const item of Object.values(data)) {
@@ -69,8 +69,10 @@ if (target === 'icons' && ['@petsui/wechat', '@petsui/douyin'].includes(meta.nam
   else if (target === 'h5') console.log(data[key])
   else {
     const item = data[key]
+    if (target === 'douyin' && (meta.miniprogramType !== 'tt-npm' || !meta.exports?.components?.[item.tag]))
+      fail('Upgrade @petsui/douyin to >=0.4.4 and rebuild npm in Douyin IDE.')
     console.log(JSON.stringify({ usingComponents: {
-      ['jp-' + item.tag]: (target === 'douyin' ? '/ui/' : '@petsui/wechat/') + item.tag + '/index'
+      ['jp-' + item.tag]: target === 'douyin' ? 'ext://@petsui/douyin/' + item.tag : '@petsui/wechat/' + item.tag + '/index'
     }, ...item }, null, 2))
   }
 }
